@@ -1,5 +1,9 @@
 # Global GitHub account rankings
 
+**Data period:** Q2 2026 (quarter ending 30 June 2026) for the same-quarter comparison. **Source:** GitHub Innovation Graph. **Last reviewed:** 13 December 2026.
+
+**Update and coverage notes:** Innovation Graph publishes quarterly, generally with a reporting lag. The observatory checks for new releases weekly and updates figures when new source data is available. Developer counts describe accounts contributing public activity under GitHub’s methodology, not all registered accounts, all private development, or a census of professional developers. Geographic attribution is not nationality. Historical or exploratory figures with different periods are explicitly identified below.
+
 Same-quarter comparison, Q2 2023–2026. Source: [GitHub Innovation Graph developers.csv](https://raw.githubusercontent.com/github/innovationgraph/main/data/developers.csv), accessed 13 December 2026. Exclude EU aggregate to avoid double counting; retain individually reported economies including territories. Rankings are by absolute account count, not active professional developers or population-adjusted activity.
 
 ![Saudi global rank history](../charts/saudi-rank-history.svg)
