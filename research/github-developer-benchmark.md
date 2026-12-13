@@ -8,7 +8,7 @@
 
 **Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count. Source: [1](#references), applicable to all rows.
 
-| Rank in sample | Economy | Accounts |
+| Rank | Economy | Accounts |
 |---:|---|---:|
 | 1 | United States | 35,064,239 |
 | 2 | India | 29,013,416 |
