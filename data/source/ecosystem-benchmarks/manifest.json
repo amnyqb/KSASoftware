@@ -1,0 +1,44 @@
+{
+  "source_url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx",
+  "landing_page": "https://www.wipo.int/en/web/global-innovation-index/2026/index",
+  "definitions_url": "https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html",
+  "retrieved": "2026-12-13",
+  "edition": "GII 2026",
+  "upstream_sha256": "bbce0a2da785d566992e8d0b7677f76da2a8399a08fc45fd7e7e5485dd4ffd73",
+  "extract_file": "wipo-gii-2026-selected.json",
+  "extract_sha256": "951c8471e7df849394ea989db8c68d2712e3ed4952a8dda76bbcc00b1329a0b6",
+  "source_sheet": "Data",
+  "selection": {
+    "ISO3": [
+      "ARE",
+      "EST",
+      "GBR",
+      "IND",
+      "IRL",
+      "ISR",
+      "SAU",
+      "USA"
+    ],
+    "NUM": [
+      "IN.4.2.2",
+      "IN.4.2.3",
+      "OUT.6.2.2",
+      "OUT.6.2.3"
+    ]
+  },
+  "source_header": [
+    "ISO3",
+    "ECONOMY_NAME",
+    "NUM",
+    "NAME",
+    "DATAYR",
+    "VALUE_SCREEN",
+    "SCORE",
+    "RANK",
+    "SW_OVERALL",
+    "SW_INCGRP",
+    "OUTDATED",
+    "DMC"
+  ],
+  "scope": "All-sector startup/venture indicators plus packaged software demand; not software-only startup outcomes"
+}

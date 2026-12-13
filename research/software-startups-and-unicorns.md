@@ -49,3 +49,7 @@ For each firm, the next useful public evidence is recurring software revenue sep
 A practical research recommendation is to follow a cohort of software-product firms alongside the broader venture market. Track first paid foreign customer, renewal, foreign software revenue share, survival, new-founder spinouts and realized exits over time. This would test whether funding growth produces durable capabilities; the current data alone cannot establish that causal link. See the [ecosystem framework](software-ecosystems.md).
 
 Reproduce activity charts with `python analysis/plot_startup_activity.py`; verify source facts, classifications, arithmetic and chart/table parity with `python analysis/verify_startup_evidence.py`. All charts use a separate original-source credit and exactly KSA Software as attribution. Tables are included in the [offline sortable viewer](../docs/tables.html).
+
+## Common-country ecosystem data
+
+See the [eight-country ecosystem benchmark](software-ecosystem-benchmarks.md) for WIPO’s common-edition venture-deal intensity, late-stage activity, private-unicorn valuation/GDP and purchased-software demand. Each indicator retains its own period and definition; broad startup measures are not relabeled as software-only.

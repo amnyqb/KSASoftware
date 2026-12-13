@@ -79,3 +79,7 @@ The remaining priority is a directly observed, activity-level Saudi GVA series a
 - `python analysis/plot_software_international.py` rebuilds the three current charts and three CSVs offline; `python analysis/verify_software_international.py` independently checks sources, calculations, missingness, visible values and bar scales.
 - The [archived edition](software-international-benchmark-legacy.md) is rebuilt/checked with `plot_software_international_legacy.py` and `verify_software_international_legacy.py`.
 - Run `python analysis/verify_charts.py` for every chart generator; rebuild/check `docs/tables.html` with `build_sortable_tables.py` / `verify_sortable_tables.py`. [Download the sortable companion](../docs/tables.html); GitHub Markdown tables remain static.
+
+## Common-country ecosystem data
+
+See the [eight-country ecosystem benchmark](software-ecosystem-benchmarks.md) for WIPO’s common-edition venture-deal intensity, late-stage activity, private-unicorn valuation/GDP and purchased-software demand. Each indicator retains its own period and definition; broad startup measures are not relabeled as software-only.

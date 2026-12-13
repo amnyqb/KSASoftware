@@ -42,6 +42,8 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 ## Latest findings
 
+- [Eight-country startup and ecosystem benchmarks](research/software-ecosystem-benchmarks.md) — common-source venture intensity, late-stage activity, private-unicorn valuation/GDP and purchased-software demand, with explicit periods and three charts.
+
 - [Unicorns and startup activity](research/software-startups-and-unicorns.md) — dated valuation evidence, software scaleups, 2021–2025 VC trends and sector distinctions.
 - [Software ecosystems](research/software-ecosystems.md) — talent, customers, capital, exports and exits; source-backed anchors, international measurement examples and explicit evidence gaps.
 
@@ -109,3 +111,5 @@ Please cite KSA Software, the relevant report title, its date and a stable GitHu
 **Last updated:** 13 December 2026.
 
 Generate startup charts with `python analysis/plot_startup_activity.py` and validate with `python analysis/verify_startup_evidence.py`. Ecosystem interpretations distinguish programs, financing inputs and measured commercial outcomes.
+
+Reproduce the eight-country ecosystem charts with `python analysis/plot_ecosystem_benchmarks.py` and check source fidelity, periods and scales with `python analysis/verify_ecosystem_benchmarks.py`.

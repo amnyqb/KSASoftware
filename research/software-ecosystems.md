@@ -45,3 +45,7 @@ These are mechanisms and measurement practices to investigate, not a ranking of 
 5. **Track feedback:** documented employee liquidity, operator spinouts, acquisitions and realized proceeds reinvested locally. Evaluate support programs with participant cohorts and credible comparison groups before attributing outcomes.
 
 Prioritize a small, repeatable public evidence register over an impressive-looking score. The [company watchlist](../data/saudi-software-company-watchlist.csv) is a starting sample. It is deliberately incomplete, records dated events and does not impute private financial metrics. The [sortable table companion](../docs/tables.html) includes the framework and company register; sources remain clickable offline.
+
+## Common-country ecosystem data
+
+See the [eight-country ecosystem benchmark](software-ecosystem-benchmarks.md) for WIPO’s common-edition venture-deal intensity, late-stage activity, private-unicorn valuation/GDP and purchased-software demand. Each indicator retains its own period and definition; broad startup measures are not relabeled as software-only.
