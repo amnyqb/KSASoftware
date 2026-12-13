@@ -1,19 +1,30 @@
 # KSA Software
 
-Independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.
+An independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.
 
-## Research question
-How effectively does Saudi Arabia convert its growing technical talent into domestically owned software, innovation, exports and economic value? What role might source-code sovereignty play?
+## Project objective
+
+To develop an evidence-based understanding of Saudi Arabia’s software industry, its evolving capabilities and international competitiveness, and its potential contribution to economic diversification.
+
+The project tracks the development of technical talent, software creation, entrepreneurship and domestically owned intellectual property. It benchmarks Saudi Arabia against international peers, examines opportunities and constraints, and investigates the role of software sovereignty in supporting a competitive domestic software economy.
 
 ## Trackers
+
 - [Developer activity and talent](research/baseline.md)
 - Software companies, startups and unicorns
 - Software output, exports and GDP contribution
 - Public-facing domestic code hosting and government support
 - International benchmarking: GCC, G7, India, Singapore, Malaysia, Indonesia, South Korea and Turkey; China as a separate case study with sensitivity checks.
 
-## Research standards
-Public sources only; no confidential or employer/government internal information. Independent personal-capacity research, not an institutional position. Distinguish observations, estimates and hypotheses. Record source, period, definition and retrieval date. Preserve permitted data and analysis scripts for each quantitative chart; link restricted data instead of republishing it. Correct errors transparently. Do not infer causation from correlation.
+## Disclaimer
+
+This is independent research conducted in a personal capacity. It does not represent the views or official positions of any employer, government entity or other institution.
+
+The project uses publicly available information only. No confidential, proprietary non-public, employer-internal or government-internal information is used or published. Findings are analytical and informational, not official statistics or policy positions. Preliminary findings may be revised as new evidence becomes available.
+
+## Research methodology
+
+Distinguish verified observations, estimates and hypotheses. Record sources, reporting periods, definitions and retrieval dates. Preserve permitted datasets and analysis scripts for each quantitative chart; link restricted data rather than republishing it. Correct errors transparently. Do not infer causation from correlation. Publish evidence regardless of whether it supports the original hypothesis.
 
 [Initial evidence and open questions](research/baseline.md) | [Research maintenance protocol](AGENTS.md)
 
