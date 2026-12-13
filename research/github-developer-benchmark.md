@@ -2,65 +2,65 @@
 
 ## Expanded comparison — Q2 2026
 
-**Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count.
+**Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count. Source: [1](#references), applicable to all rows.
 
-| Rank in sample | Economy | Accounts | Ref. |
-|---:|---|---:|---|
-| 1 | United States | 35,064,239 | [1](#references) |
-| 2 | India | 29,013,416 | [1](#references) |
-| 3 | China | 11,811,657 | [1](#references) |
-| 4 | Brazil | 9,110,073 | [1](#references) |
-| 5 | Japan | 6,235,551 | [1](#references) |
-| 6 | United Kingdom | 5,953,889 | [1](#references) |
-| 7 | Indonesia | 5,752,869 | [1](#references) |
-| 8 | Germany | 5,749,724 | [1](#references) |
-| 9 | Russia | 4,896,508 | [1](#references) |
-| 10 | France | 4,380,952 | [1](#references) |
-| 11 | Canada | 4,266,468 | [1](#references) |
-| 12 | South Korea | 3,500,099 | [1](#references) |
-| 13 | Spain | 3,054,326 | [1](#references) |
-| 14 | Türkiye | 2,748,151 | [1](#references) |
-| 15 | Australia | 2,570,949 | [1](#references) |
-| 16 | Singapore | 2,527,680 | [1](#references) |
-| 17 | Netherlands | 2,397,171 | [1](#references) |
-| 18 | Poland | 2,228,032 | [1](#references) |
-| 19 | Italy | 2,168,830 | [1](#references) |
-| 20 | Egypt | 1,796,799 | [1](#references) |
-| 21 | Malaysia | 1,257,073 | [1](#references) |
-| 22 | Sweden | 1,103,095 | [1](#references) |
-| **23** | **🇸🇦 Saudi Arabia** | **1,101,603** | [1](#references) |
-| 24 | Morocco | 996,646 | [1](#references) |
-| 25 | Romania | 867,978 | [1](#references) |
-| 26 | Switzerland | 853,115 | [1](#references) |
-| 27 | Belgium | 806,986 | [1](#references) |
-| 28 | Portugal | 804,546 | [1](#references) |
-| 29 | United Arab Emirates | 732,839 | [1](#references) |
-| 30 | Austria | 663,325 | [1](#references) |
-| 31 | Czechia | 657,897 | [1](#references) |
-| 32 | Algeria | 652,936 | [1](#references) |
-| 33 | Finland | 589,053 | [1](#references) |
-| 34 | Denmark | 578,859 | [1](#references) |
-| 35 | Norway | 547,499 | [1](#references) |
-| 36 | Ireland | 522,640 | [1](#references) |
-| 37 | Iraq | 505,765 | [1](#references) |
-| 38 | Hungary | 493,182 | [1](#references) |
-| 39 | Tunisia | 455,987 | [1](#references) |
-| 40 | Greece | 420,322 | [1](#references) |
-| 41 | Jordan | 271,015 | [1](#references) |
-| 42 | Lebanon | 179,345 | [1](#references) |
-| 43 | Yemen | 164,027 | [1](#references) |
-| 44 | Kuwait | 125,001 | [1](#references) |
-| 45 | Palestine | 122,905 | [1](#references) |
-| 46 | Qatar | 121,584 | [1](#references) |
-| 47 | Oman | 107,815 | [1](#references) |
-| 48 | Libya | 83,763 | [1](#references) |
-| 49 | Somalia | 81,655 | [1](#references) |
-| 50 | Syria | 77,767 | [1](#references) |
-| 51 | Bahrain | 68,372 | [1](#references) |
-| 52 | Sudan | 55,190 | [1](#references) |
-| 53 | Mauritania | 18,594 | [1](#references) |
-| 54 | Djibouti | 6,520 | [1](#references) |
-| 55 | Comoros | 1,363 | [1](#references) |
+| Rank in sample | Economy | Accounts |
+|---:|---|---:|
+| 1 | United States | 35,064,239 |
+| 2 | India | 29,013,416 |
+| 3 | China | 11,811,657 |
+| 4 | Brazil | 9,110,073 |
+| 5 | Japan | 6,235,551 |
+| 6 | United Kingdom | 5,953,889 |
+| 7 | Indonesia | 5,752,869 |
+| 8 | Germany | 5,749,724 |
+| 9 | Russia | 4,896,508 |
+| 10 | France | 4,380,952 |
+| 11 | Canada | 4,266,468 |
+| 12 | South Korea | 3,500,099 |
+| 13 | Spain | 3,054,326 |
+| 14 | Türkiye | 2,748,151 |
+| 15 | Australia | 2,570,949 |
+| 16 | Singapore | 2,527,680 |
+| 17 | Netherlands | 2,397,171 |
+| 18 | Poland | 2,228,032 |
+| 19 | Italy | 2,168,830 |
+| 20 | Egypt | 1,796,799 |
+| 21 | Malaysia | 1,257,073 |
+| 22 | Sweden | 1,103,095 |
+| **23** | **🇸🇦 Saudi Arabia** | **1,101,603** |
+| 24 | Morocco | 996,646 |
+| 25 | Romania | 867,978 |
+| 26 | Switzerland | 853,115 |
+| 27 | Belgium | 806,986 |
+| 28 | Portugal | 804,546 |
+| 29 | United Arab Emirates | 732,839 |
+| 30 | Austria | 663,325 |
+| 31 | Czechia | 657,897 |
+| 32 | Algeria | 652,936 |
+| 33 | Finland | 589,053 |
+| 34 | Denmark | 578,859 |
+| 35 | Norway | 547,499 |
+| 36 | Ireland | 522,640 |
+| 37 | Iraq | 505,765 |
+| 38 | Hungary | 493,182 |
+| 39 | Tunisia | 455,987 |
+| 40 | Greece | 420,322 |
+| 41 | Jordan | 271,015 |
+| 42 | Lebanon | 179,345 |
+| 43 | Yemen | 164,027 |
+| 44 | Kuwait | 125,001 |
+| 45 | Palestine | 122,905 |
+| 46 | Qatar | 121,584 |
+| 47 | Oman | 107,815 |
+| 48 | Libya | 83,763 |
+| 49 | Somalia | 81,655 |
+| 50 | Syria | 77,767 |
+| 51 | Bahrain | 68,372 |
+| 52 | Sudan | 55,190 |
+| 53 | Mauritania | 18,594 |
+| 54 | Djibouti | 6,520 |
+| 55 | Comoros | 1,363 |
 
 [Input CSV](../data/github-developers-2026q2.csv) · [Worldwide ranking and historical comparison](github-global-ranking.md)
 
