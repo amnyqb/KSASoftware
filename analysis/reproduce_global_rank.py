@@ -1,5 +1,7 @@
 """Reproduce GitHub comparisons offline from the pinned Q2 source snapshot. Python 3."""
 import csv
+import subprocess
+import sys
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -12,7 +14,7 @@ def write(path, fields, rows):
     with (root / path).open('w', encoding='utf-8', newline='') as f:
         w = csv.DictWriter(f, fieldnames=fields, lineterminator='\n')
         w.writeheader()
-        w.writerows(rows)
+        w.writerows({key: row[key] for key in fields} for row in rows)
 source = read('data/source/github-developers-q2-2023-2026.csv')
 series = {}
 for year in range(2023, 2027):
@@ -72,3 +74,5 @@ for i, r in enumerate(arab, 1):
     lines.append(f"| {i} | {NAMES[r['iso2_code']]} | {r['developers_2023']:,} | {r['developers_2026']:,} | {r['absolute_growth']:,} | +{float(r['growth_pct']):.1f}% |")
 p.write_text(text[:start]+'\n'.join(lines)+text[end:])
 print(f'Built {len(comparison)} economy comparisons; {sum(r["baseline_status"] == "reported" for r in comparison.values())} reported baselines; all {len(selected)} selected economies complete.')
+
+subprocess.run([sys.executable, str(root / "analysis/normalize_github.py")], check=True)

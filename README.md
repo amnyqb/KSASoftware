@@ -44,7 +44,7 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 - [Saudi growth versus leading Arab countries](research/github-expanded-2026q2.md) — all 22 Arab League members, with a chart comparing the largest peers.
 
-- [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — preliminary seven-country snapshot, with [CSV inputs](data/preliminary/github_accounts.csv) and [Python calculation](analysis/github_density.py).
+- [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — 55-economy comparison with complete 2023 baselines, growth and GitHub developers per 1,000 residents using matched UN 2026 population projections; earlier exploratory evidence remains separately labeled.
 - [Source-code sovereignty for the wider economy](research/source-code-sovereignty.md) — documented government initiatives and international verification queue.
 - [Initial research baseline](research/baseline.md) — evidence, limitations and open questions. The observatory is being developed incrementally; no comprehensive country ranking or causal conclusion has yet been established.
 

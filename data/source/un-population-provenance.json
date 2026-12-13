@@ -1,0 +1,20 @@
+{
+  "publisher": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024, Online Edition.",
+  "retrieved": "2026-12-13",
+  "license": "CC BY 3.0 IGO",
+  "population_unit": "thousands of persons",
+  "reference_date": "2026-07-01",
+  "scenario": "Medium projection",
+  "filter": "Time=2026; nonempty ISO2_code; Medium; original columns selected; Togo interim correction applied",
+  "sources": [
+    {
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc"
+    },
+    {
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/WPP2024_CSV_files_update.zip",
+      "sha256": "eb7846bf5d937ee15060198e1130e770b885e58c24035b314966681ed929ca9f"
+    }
+  ],
+  "snapshot_sha256": "817c61037d52559ffa951a8c0aec5173ce07af45859f18f61b14ad152ad86af0"
+}
