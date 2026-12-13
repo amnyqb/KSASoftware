@@ -8,7 +8,7 @@ Official [GitHub Innovation Graph CSV](https://raw.githubusercontent.com/github/
 
 ## Arab League comparison by absolute accounts
 
-| Rank within Arab League | Economy (ISO code) | Accounts |
+| Rank | Economy (ISO code) | Accounts |
 |---:|---|---:|
 | 1 | EG | 1,796,799 |
 | 2 | SA | 1,101,603 |
