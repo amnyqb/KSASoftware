@@ -38,6 +38,8 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 ## Latest findings
 
+- [Global top 20, Saudi rank history and regional peers](research/github-global-ranking.md) — Q2 account comparison.
+
 - [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — preliminary seven-country snapshot, with [CSV inputs](data/preliminary/github_accounts.csv) and [Python calculation](analysis/github_density.py).
 - [Source-code sovereignty for the wider economy](research/source-code-sovereignty.md) — documented government initiatives and international verification queue.
 - [Initial research baseline](research/baseline.md) — evidence, limitations and open questions. The observatory is being developed incrementally; no comprehensive country ranking or causal conclusion has yet been established.
