@@ -26,3 +26,7 @@ Compare GCC countries, G7, India, Singapore, Malaysia, Indonesia, South Korea, T
 
 ## Reproducibility and maintenance
 Each release should identify sources, retrieval dates, definitions, raw and processed data where permitted, calculation scripts and dependencies when needed, uncertainty and revision history. Weekly evidence checks are scheduled; data publication follows source release cycles rather than inventing weekly measurements. Publish substantive changes only. No confidential information or unverified claims. See [research baseline](baseline.md) and [agent protocol](../AGENTS.md).
+
+## Current evidence and remaining measurement
+
+The [software-economy baseline](software-economy.md), [export analysis](software-exports.md), [software-cluster shortlist](software-clusters.md) and [sourced code-platform comparison](source-code-sovereignty.md) are now available. They separate current observations, operator claims, illustrative scale assumptions and proposed opportunities. Remaining gaps include software-only domestic GVA, a consistent annual pure-software export series, citizen/expatriate developer occupations, and a firm-level cluster/IP/export register. Each finding should link to its controlling source; unknown values remain unknown.

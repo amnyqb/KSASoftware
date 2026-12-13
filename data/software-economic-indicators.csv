@@ -1,0 +1,13 @@
+metric_id,label,period,value,unit,definition,source_ids
+digital_economy_gdp_share,Digital economy share of GDP,2024,16.0,percent,Broad digital economy; not software GDP,GASTAT_DIGITAL
+core_digital_gdp_share,Core digital economy share of GDP,2024,2.7,percent,ICT-producing activities; broader than software,GASTAT_DIGITAL
+programming_revenue,Computer programming operating revenue,2024,31.1,SAR billion,Revenue; not value added,GASTAT_DIGITAL
+programming_consultancy_revenue,Programming consultancy and related activities revenue,2024,53.4,SAR billion,Broader activity grouping; not comparable/additive to narrow programming revenue,GASTAT_STRUCT
+programming_consultancy_compensation,Programming consultancy and related activities employee compensation,2024,6.8,SAR billion,Compensation; not total GVA,GASTAT_STRUCT
+ict_market_size,Communications and technology market size,2024,180,SAR billion,Market size; not GDP,CST_MARKET
+nominal_gdp,Revised Saudi nominal GDP,2024,4703,SAR billion,National GDP; fixed illustrative scenario denominator,GASTAT_GDP
+services_exports,Communications computer and information services exports,Q3 2025,2.418,SAR billion,Broad quarterly services category; not pure software exports,GASTAT_TRADE
+services_imports,Communications computer and information services imports,Q3 2025,3.392,SAR billion,Same broad quarterly category,GASTAT_TRADE
+telecom_export_share,Telecommunications share of category services exports,Q3 2025,51.4,percent,Component share; not developer/firm share,GASTAT_TRADE
+ict_goods_exports,ICT goods exports and re-exports,2024,25.8,SAR billion,Includes goods/re-exports; not software service exports,GASTAT_DIGITAL
+india_software_services_exports,India software services exports excluding foreign-affiliate sales,FY2025-26,221.4,USD billion,Includes ITES/BPO; not SaaS-only or Saudi forecast,RBI_EXPORT

@@ -1,23 +1,46 @@
 # Source-code sovereignty for the wider economy
 
-[Sortable table: download and open](../docs/tables.html).
+**Reviewed:** 13 December 2026. Scope: code hosting that ordinary developers, inventors, startups and private firms can use, including private repositories. Publicly readable government code and public eligibility to open an account are separate questions.
 
-Scope: domestic code hosting accessible to private developers, inventors and firms; government-only software repositories are contextual evidence, not qualifying alternatives.
+[Sortable table: download and open](../docs/tables.html) · [Platform evidence CSV](../data/source-code-platforms.csv) · [Source register](../data/research-sources.csv).
 
-## Documented government initiatives
-- Saudi Arabia: DGA national government software repository; government-agency software deposit service. Official 2023 statistics: 892 users, 203 deposited software products, 201 licenses issued. Does not establish a general-purpose private-sector code host. [National portal](https://my.gov.sa/en/content/182), [deposit service](https://my.gov.sa/en/services/25295).
-- Netherlands: government-wide self-hosted Forgejo pilot launched 27 April 2026, explicitly supporting digital sovereignty; intended for government bodies. Public contributions do not establish general private repository eligibility. [Official announcement](https://www.nldigitalgovernment.nl/news/soft-launch-for-government-open-source-code-platform/).
+## What the evidence establishes for Saudi Arabia
 
-## Prior research leads — not yet independently verified for this release
-| Economy | Lead | What must be checked |
-|---|---|---|
-| China | Gitee, government support announced in 2020 | Primary ministry evidence, public/private eligibility, hosting |
-| Russia | GitVerse, GitFlic, SourceCraft; national repository proposal | Official policy, implementation and eligibility |
-| Germany | Open CoDE | Government scope versus wider private hosting |
-| France, Canada, India, UAE, Malaysia | Government platforms including OpenForge and Git OSDeC | Eligibility and primary sources |
-| Japan, Korea | Backlog, NAVER SourceCommit | Hosting, domestic control, state support |
-| Turkey, Egypt, Indonesia, Singapore | Institutional or commercial hosting initiatives | Public eligibility, local storage, government backing |
-| Qatar, Kuwait, Bahrain, Oman | No verified wider-economy initiative in this release | Further search; absence of evidence is not absence of initiative |
+DGA's [FOSS adoption guideline](https://dga.gov.sa/sites/default/files/2024-04/Guideline%20for%20Free%20and%20Open%20Source%20Software%20Adoption%20OSS%20-%20V1.0_0.pdf) describes a repository for government-agency source-code deposit and reuse. Its [2024 Basic Standards, section 5.11.4](https://dga.gov.sa/sites/default/files/2024-07/Digital%20Transformation%20Basic%20Standards%20-V3.0.pdf#page=63) address source-code delivery and rights for government reuse. This verifies a government-software initiative. Neither reviewed document establishes unrestricted hosting for citizens' inventions or private-company repositories, the physical location of all infrastructure, or confidentiality guarantees for general business users.
 
-## Research hypothesis
-Developer density and absolute scale may relate to government support for domestic code hosting. No statistical relationship has yet been demonstrated. Distinguish domestic hosting, ownership, confidentiality and IP rights; localization alone does not guarantee protection. Evaluate availability and government support separately, without assuming mandatory localization is desirable.
+The [DGA 2023 annual report, printed page 32](https://dga.gov.sa/sites/default/files/2025-04/Annual%20Report%20of%20the%20Digital%20Government%20Authority%202023.pdf#page=33) reports more than 700 government contributors, more than 140 deposited source codes and more than 170 government entities receiving a software licence. These are differently defined indicators. Earlier figures in this page (892 users, 203 products and 201 licences, linked to national-portal pages) could not be reconciled during this review; they are no longer used as a verified adoption series. The original [portal lead](https://my.gov.sa/en/content/182) and [deposit-service lead](https://my.gov.sa/en/services/25295) remain references for follow-up, not proof of public-sector-wide or private-sector access.
+
+**Finding:** a Saudi government repository is documented; a generally available, Saudi-resident private-code-hosting alternative remains **unverified in this review**. This is not a finding that no such service exists.
+
+## International evidence, with a source on every row
+
+Read each row as a bounded finding, not a sovereignty score or security certification. Documentation is evidence of offered features; we did not create accounts, upload code or audit infrastructure. “Not established” is not “unavailable.”
+
+| Economy / platform | Public or business eligibility | Local hosting / control evidence | Government support / classification | Primary sources |
+|---|---|---|---|---|
+| Saudi Arabia: DGA government software repository | Not verified for public/private-sector self-service. Government-agency deposit/reuse documented; ordinary citizen or private-company hosting eligibility not established. | Hosting geography not established by reviewed guidance | Government initiative | [Digital Government Authority](https://dga.gov.sa/sites/default/files/2024-04/Guideline%20for%20Free%20and%20Open%20Source%20Software%20Adoption%20OSS%20-%20V1.0_0.pdf); [Digital Government Authority](https://dga.gov.sa/sites/default/files/2024-07/Digital%20Transformation%20Basic%20Standards%20-V3.0.pdf#page=63) |
+| India: OpenForge | Wider public/business users explicitly listed. Official page explicitly lists open-source developers, startups/businesses and professional corporations as users. | Domestic server location not independently established | MeitY / National eGovernance Division | [MeitY / National eGovernance Division](https://openforge.gov.in/) |
+| Germany: Codeberg | Public FLOSS use; commercial private hosting excluded by FAQ. Open to non-members for free/libre projects; not a general service for proprietary private repositories. | Operator says most services use its hardware in Berlin | Nonprofit; government support not established here | [Codeberg e.V.](https://docs.codeberg.org/getting-started/faq/); [Codeberg e.V.](https://docs.codeberg.org/getting-started/what-is-codeberg/) |
+| Germany: openCode | Public-administration purpose; unrestricted private hosting not established. Public-administration development and reuse platform; access to published code is different from eligibility to host any private business project. | Not independently established in this review | ZenDiS on behalf of the federal digital ministry | [ZenDiS / openCode](https://opencode.de/en) |
+| China: Gitee | Commercial developer/business service documented. Operator documents a code-hosting collaboration platform and enterprise services. | Physical server residency and contractual scope require separate evidence | OSCHINA operator; specific state-support claim not verified | [OSCHINA / Gitee](https://gitee.com/about_us?skip_mobile=true) |
+| Russia: GitFlic | Business collaboration features documented; practical signup not tested. Operator documentation describes company accounts and public/private visibility. | Local server residency not verified by cited pages | Specific government backing not established | [GitFlic](https://docs.gitflic.ru/latest/company/create/) |
+| South Korea: NAVER SourceCommit | Commercial self-service documented. Managed private Git repositories available by subscription. | Korea region available; Japan/Singapore also available, so region selection matters | Commercial provider; government support not established | [NAVER Cloud](https://guide.ncloud-docs.com/docs/en/sourcecommit-overview) |
+| France: code.gouv.fr | Public government code; not itself a general domestic code host. Government publication guidance/source discovery; recommends forges including GitHub, GitLab and SourceHut. | External forge choice means no automatic domestic residency | DINUM government initiative | [DINUM](https://code.gouv.fr/documentation/) |
+| Canada: Open Resource Exchange | Public resources; general private hosting not established. Government portal for sharing/discovering open resources; portal existence does not prove a domestic repository service. | Not established | Government of Canada | [Government of Canada](https://code.open.canada.ca/en/index.html) |
+| United Kingdom: GDS open-source guidance | Public reuse policy, not a national hosting service. Government guidance recommends public internet repositories and gives GitHub as an example. | Domestic hosting not established; GitHub publication explicitly contemplated | Government publication policy | [UK Government Digital Service](https://www.gov.uk/service-manual/technology/making-source-code-open-and-reusable) |
+| Japan: Backlog / Nulab | Commercial product; specific code-host eligibility needs service documentation. Commercial collaboration product is documented; this product page alone does not establish Japan-resident Git storage. | Not established in reviewed product page | Commercial operator; government support not established | [Nulab](https://nulab.com/backlog/) |
+| Netherlands: Government forge pilot (earlier lead) | Unknown on this recheck. The linked official announcement returned a bot-verification page on this review. Earlier pilot details have not been freshly verified. | Unknown on this recheck | Earlier government-announcement lead, not a new verified finding | [Netherlands Digital Government](https://www.nldigitalgovernment.nl/news/soft-launch-for-government-open-source-code-platform/) |
+
+India is a useful correction to the earlier grouped leads: the reviewed OpenForge page explicitly includes startups and businesses, rather than describing only government agencies. Codeberg is a domestic public-FLOSS example with an important private-hosting limitation. NAVER shows why the selected cloud region matters. A government catalogue or open-source policy does not by itself establish domestic hosting.
+
+## Saudi opportunity: a public-facing developer infrastructure service
+
+**Proposal, not an existing programme or proven market:** evaluate a Saudi-operated hosted forge, or qualified local deployment of existing forge software, with clear individual/business eligibility; both public and private repositories; published storage/backup/support-access locations; transparent pricing; export/mirroring and disaster recovery; auditable access controls; and explicit IP ownership and licensing terms. Public open-source discovery can coexist with private commercial storage. Government reuse, procurement and education could support demand without making one platform mandatory.
+
+Test willingness to pay, operating cost, adoption and migration friction before proposing public expenditure. Local hosting alone does not prove confidentiality or IP protection, and public hosting alone does not create software exports. These are analytical requirements for evaluation, not assertions about the named services' legal protections.
+
+## Remaining research coverage
+
+UAE, Malaysia (including the earlier OSDeC lead), Turkey, Egypt, Indonesia and other GCC peers remain unclassified for general-public domestic hosting until eligibility, hosting, ownership and policy sources can be verified separately. No absence-of-policy conclusion is drawn. The Netherlands row explicitly preserves an access-limited lead rather than repeating its earlier launch date as verified.
+
+For each future addition record operator identity, account eligibility, private-code support, selected storage/backup region, ownership/control, government support, terms URL and evidence date in the platform CSV. See the [research roadmap](roadmap.md) and [economic opportunity analysis](software-economy.md).

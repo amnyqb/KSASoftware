@@ -1,0 +1,4 @@
+assumed_gdp_percentage_points,required_additional_gva_sar_bn,baseline_gdp_sar_bn,baseline_year,status,source_ids
+0.1,4.703,4703,2024,Illustrative scale assumption; not a forecast,GASTAT_GDP
+0.5,23.515,4703,2024,Illustrative scale assumption; not a forecast,GASTAT_GDP
+1.0,47.030,4703,2024,Illustrative scale assumption; not a forecast,GASTAT_GDP

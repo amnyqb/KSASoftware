@@ -57,6 +57,15 @@ Saudi Arabia is second among Arab League members by reported accounts, after Egy
 
 The normalized leaders are the UAE (63.3), Bahrain (40.8), Qatar (38.3), Tunisia (36.7) and Saudi Arabia (31.3). The table’s first rank remains its Arab absolute-count position; the separate Arab density column ranks the same 22 countries by developers per 1,000 residents.
 
+
+## Expatriate talent and national capability
+
+**Interpretation hypothesis:** the UAE's and Bahrain's high GitHub developer density may partly reflect their ability to attract expatriate technical talent. This is consistent with an international labour-market context: [UAE MoHRE](https://mohre.gov.ae/en/media-center/news/11/9/2024/uae-showcases-its-labour-market-policies-to-enhance-workforce-competitiveness-and-wellbeing-at-the-1) described a workforce spanning around 200 nationalities in September 2024, and [Bahrain LMRA's Q2 2023 indicators](https://lmra.gov.bh/files/cms/shared/lmra-quarterly-newsletter-q2-2023-eng.pdf) separately report foreign and Bahraini employment. Those sources describe whole labour markets in their stated periods, not GitHub users in Q2 2026.
+
+[GitHub's methodology](https://github.com/github/innovationgraph/blob/main/docs/datasheet.md) assigns developers by IP-based mode daily location, not citizenship, birthplace or place of training. The data do **not** establish whether expatriates account for most developers, how large their contribution is, or whether migration caused the density difference. Both the developer count and resident-population denominator can include expatriates, so migration alone does not mechanically imply higher density. The figures describe location-based ecosystems, not citizen-only software capability.
+
+Egypt leads the absolute-count comparison, but that does not establish an Egyptian-national or locally trained developer total. The nationality limitation also applies to Saudi Arabia and every other economy. A citizen/expatriate developer comparison would require a compatible occupational or business survey; no shares are imputed here.
+
 ## Population normalization
 
 Normalization = Q2 2026 GitHub developers ÷ projected population at 1 July 2026 × 1,000. All denominators use United Nations, Department of Economic and Social Affairs, Population Division (2024), World Population Prospects 2024, Online Edition, medium scenario (including the January 2026 Togo correction). These are population projections, not census counts. [UN population inputs](../data/source/un-wpp2024-population-2026.csv) · [Source and reproduction notes](../data/source/README.md).

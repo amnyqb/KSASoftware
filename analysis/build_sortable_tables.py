@@ -3,6 +3,7 @@ import csv
 import hashlib
 from html import escape
 import re
+import posixpath
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def plain(value):
@@ -10,6 +11,21 @@ def plain(value):
     value=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',value)
     return re.sub(r'[*`]', '', value).replace('\\|','|').strip()
 def cells(line):return [v.strip() for v in re.split(r'(?<!\\)\|',line.strip().strip('|'))]
+def inline(value,source_path):
+    value=re.sub(r'!\[([^\]]*)\]\([^)]*\)',r'\1',value)
+    parts=[];cursor=0
+    for m in re.finditer(r'\[([^\]]+)\]\(([^)]+)\)',value):
+        parts.append(escape(re.sub(r'[*`]', '', value[cursor:m.start()]).replace('\\|','|')))
+        url=m.group(2)
+        if not re.match(r'^[a-zA-Z][a-zA-Z0-9+.-]*:',url):
+            url='https://github.com/amnyqb/KSASoftware/blob/main/'+posixpath.normpath(posixpath.join(posixpath.dirname(source_path),url))
+        if url.startswith(('https://','http://')):
+            parts.append(f'<a href="{escape(url,quote=True)}">{escape(plain(m.group(1)))}</a>')
+        else:parts.append(escape(plain(m.group(1))))
+        cursor=m.end()
+    parts.append(escape(re.sub(r'[*`]', '', value[cursor:]).replace('\\|','|')))
+    return ''.join(parts) or '—'
+
 def numeric(value):
     v=plain(value).strip()
     if v in ('','—','–','-','N/A'):return ''
@@ -39,6 +55,7 @@ def render(item):
     source=f"https://github.com/amnyqb/KSASoftware/blob/main/{item['path']}#L{item['line']}"
     out=[f'<section id="{ident}" data-table="{escape(item["path"])}"><h2>{escape(item["title"])}</h2><p class="source"><a href="{escape(source)}">Source: {escape(item["path"])}</a></p>']
     note='Earlier exploratory snapshot: mixed reporting periods; not a current ranking.' if 'earlier' in item['title'].lower() else 'Read the source document for definitions, evidence, dates and limitations.'
+    if item['path']=='research/github-expanded-2026q2.md':note+=' Expatriate talent may partly contribute to UAE/Bahrain density (hypothesis); developer nationality shares are unknown. See the linked report for sources.'
     if item['path'].endswith('.csv'):note='Q2 2026 GitHub developers; UN projected resident population at 1 July 2026. EU aggregate excluded. Density ranks cover 229 economies; AX and AQ remain unknown. Arab ranks cover all 22 League members. Rank values never change when sorting or filtering.'
     out += [f'<p class="context">{escape(note)}</p><div class="filter"><div><label for="filter-{ident}">Filter rows</label><input id="filter-{ident}" type="search" placeholder="Search this table"></div></div><p class="count" aria-live="polite"></p><div class="scroll" tabindex="0" role="region" aria-label="{escape(item["title"])}"><table><caption>{escape(item["title"])} — click a column to sort</caption><thead><tr>']
     for i,h in enumerate(hs):
@@ -52,7 +69,7 @@ def render(item):
             if types[i]=='number' and item.get('sort_rows'):
                 raw=numeric(item['sort_rows'][order][i])
             if plain(value) in ('','—','–','-','N/A'):raw=''
-            out.append(f'<td class="{types[i]}" data-sort="{escape(raw or "")}">{escape(plain(value) or "—")}</td>')
+            out.append(f'<td class="{types[i]}" data-sort="{escape(raw or "")}">{inline(value,item["path"])}</td>')
         out.append('</tr>')
     out += ['</tbody></table></div><p class="empty" hidden>No matching rows. Clear the filter to show all rows.</p></section>']
     return ''.join(out)

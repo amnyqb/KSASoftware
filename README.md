@@ -16,8 +16,8 @@ To develop an evidence-based understanding of Saudi Arabia’s software industry
 |---|---|---|
 | [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
 | Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
-| Software economics | Domestic output, exports and GDP contribution | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
-| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) |
+| [Software economics](research/software-economy.md) | Domestic output, value added, exports and GDP contribution | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
+| [Software sovereignty](research/source-code-sovereignty.md) | Public/private eligibility, local hosting, ownership and documented government support | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) |
 | International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
 
 Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat) documented and reviewed findings available.
@@ -42,6 +42,11 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 ## Latest findings
 
+- [Software contribution to the economy](research/software-economy.md) — measured revenue/sector scope, missing software-only GDP share, and a reproducible illustrative value-added scale calculator.
+- [Software and services exports](research/software-exports.md) — verified quarterly trade, product/service/hardware distinctions, an international benchmark and Saudi export hypotheses.
+- [Software clusters and Saudi potential](research/software-clusters.md) — sourced existing anchors in Riyadh, the Eastern Province, KAUST/Thuwal and the nationwide cloud network; proposed specializations and validation criteria.
+
+
 - [Technical talent and education](research/talent-and-education.md) — annual AI-related graduates and GCC ICT graduate shares, with charts, CSVs and reproduction code.
 
 - [Global top 20, Saudi rank history and regional peers](research/github-global-ranking.md) — complete Q2 2023–2026 counts and growth comparisons.
@@ -51,8 +56,8 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 - [Saudi growth versus leading Arab countries](research/github-expanded-2026q2.md) — all 22 Arab League members, with a chart comparing the largest peers.
 
 - [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — 55-economy comparison with complete 2023 baselines, growth and GitHub developers per 1,000 residents using matched UN 2026 population projections; earlier exploratory evidence remains separately labeled.
-- [Source-code sovereignty for the wider economy](research/source-code-sovereignty.md) — documented government initiatives and international verification queue.
-- [Initial research baseline](research/baseline.md) — evidence, limitations and open questions. The observatory is being developed incrementally; no comprehensive country ranking or causal conclusion has yet been established.
+- [Source-code sovereignty for the wider economy](research/source-code-sovereignty.md) — primary-source links on every platform row, explicit public/business access and hosting limits, and a Saudi public-facing service proposal.
+- [Initial research baseline](research/baseline.md) — evidence, limitations and open questions. The original baseline is preserved; subsequent pages report scoped GitHub rankings without inferring professional workforce, nationality or causality.
 
 ## Update policy
 
@@ -60,7 +65,7 @@ The observatory is designed for continuous research. Weekly checks look for mate
 
 ## Data and methodology
 
-Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Every chart, including legacy assets in `charts/` and new assets in `images/`, must display exactly **KSA Software** as its standalone attribution. Keep the original data source separately credited inside each image; keep dates and other metadata separate from the attribution. Apply this rule to all chart generators. Use charts with visible values and concise interpretation; omit tables that repeat the same data, retaining tables only for detailed lookup or precise comparisons. Reproduce the original five charts with `python analysis/plot_github_benchmark.py`, `python analysis/plot_talent.py`, and `python analysis/plot_rank_history.py`; run `python analysis/reproduce_global_rank.py` to rebuild the historical comparisons, `python analysis/plot_github_growth.py` to render the global and Arab growth comparisons, and `python analysis/verify_charts.py` plus `python analysis/verify_github_growth.py` to verify branding, calculations and reproducibility. Generate the global/Arab ranking charts with `python analysis/plot_github_rankings.py`, then rebuild and check the sortable viewer with `python analysis/build_sortable_tables.py` and `python analysis/verify_sortable_tables.py`. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
+Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Every chart, including legacy assets in `charts/` and new assets in `images/`, must display exactly **KSA Software** as its standalone attribution. Keep the original data source separately credited inside each image; keep dates and other metadata separate from the attribution. Apply this rule to all chart generators. Use charts with visible values and concise interpretation; omit tables that repeat the same data, retaining tables only for detailed lookup or precise comparisons. Reproduce the original five charts with `python analysis/plot_github_benchmark.py`, `python analysis/plot_talent.py`, and `python analysis/plot_rank_history.py`; run `python analysis/reproduce_global_rank.py` to rebuild the historical comparisons, `python analysis/plot_github_growth.py` to render the global and Arab growth comparisons, and `python analysis/verify_charts.py` plus `python analysis/verify_github_growth.py` to verify branding, calculations and reproducibility. Generate the global/Arab ranking charts with `python analysis/plot_github_rankings.py`, then rebuild and check the sortable viewer with `python analysis/build_sortable_tables.py` and `python analysis/verify_sortable_tables.py`. For economic charts run `python analysis/plot_software_economy.py`; source claims and assumptions are recorded in `data/research-sources.csv` and checked by `python analysis/verify_research_evidence.py`. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
 
 ## Funding
 
