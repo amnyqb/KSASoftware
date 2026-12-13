@@ -15,7 +15,7 @@ def chart(csv_name, label, value, title, subtitle, source, filename, approximate
         color = "#087e62" if name == "Saudi Arabia" or label == "year" else "#527c9c"
         shown = f"~{val:g}%" if approximate else f"{val:,.0f}"
         parts.append(f'<text x="30" y="{y+21}" font-size="16">{escape(name)}</text><rect x="190" y="{y}" width="{w:.1f}" height="29" rx="3" fill="{color}"/><text x="{200+w:.1f}" y="{y+21}" font-size="16">{shown}</text>')
-    parts.append(f'<text x="30" y="{height-48}" font-size="13" fill="#64748b">{escape(source)}</text><text x="30" y="{height-23}" font-size="13" font-weight="bold" fill="#087e62">Analysis and visualization: KSA Software Research Observatory</text></g></svg>')
+    parts.append(f'<text x="30" y="{height-48}" font-size="13" fill="#64748b">{escape(source)}</text><text x="30" y="{height-23}" font-size="13" font-weight="bold" fill="#087e62">KSA Software</text></g></svg>')
     (root / "images").mkdir(exist_ok=True)
     (root / "images" / filename).write_text("".join(parts), encoding="utf-8")
 chart("ai-related-graduates.csv","year","graduates","AI-related graduates in Saudi Arabia","Annual counts | 2019–2023 | broader computing disciplines included","Source: SDAIA, State of AI in Saudi Arabia (2024), pp. 40–42","ai-related-graduates.svg")

@@ -15,7 +15,7 @@ def draw(index, title, unit, maximum, filename):
         color = "#087e62" if country=="Saudi Arabia" else "#a3aeb8" if country=="China" else "#527c9c"
         label = f"{value/1e6 if index==1 else value:.1f}{unit}"
         parts.append(f'<text x="32" y="{y+22}" font-size="17">{country}</text><rect x="190" y="{y}" width="{w:.2f}" height="30" rx="3" fill="{color}"/><text x="{200+w:.2f}" y="{y+22}" font-size="16">{label}</text>')
-    parts.append('<text x="32" y="460" font-size="13" fill="#64748b">Sources: preliminary CSV; GitHub Innovation Graph / Octoverse and 2026 population estimates.</text><text x="32" y="481" font-size="13" fill="#64748b">China: platform coverage differs. Saudi observation is a series maximum, not a matched quarter.</text><text x="32" y="503" font-size="13" font-weight="bold" fill="#087e62">KSA SOFTWARE  /  December 2026</text></g></svg>')
+    parts.append('<text x="32" y="460" font-size="13" fill="#64748b">Sources: preliminary CSV; GitHub Innovation Graph / Octoverse and 2026 population estimates.</text><text x="32" y="481" font-size="13" fill="#64748b">China: platform coverage differs. Saudi observation is a series maximum, not a matched quarter.</text><text x="32" y="503" font-size="13" font-weight="bold" fill="#087e62">KSA Software</text></g></svg>')
     (root / "charts").mkdir(exist_ok=True)
     (root / "charts" / filename).write_text("".join(parts), encoding="utf-8")
 draw(1,"GitHub developer accounts","m",32000000,"github-accounts.svg")
