@@ -15,10 +15,10 @@ To develop an evidence-based understanding of Saudi Arabia’s software industry
 | Research area | Scope | Status |
 |---|---|---|
 | [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
-| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
+| [Software companies and unicorns](research/software-startups-and-unicorns.md) | Dated company evidence, software scaleups and venture activity | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
 | [Software economics](research/software-economy.md) | Domestic output, value added, exports and GDP contribution | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
 | [Software sovereignty](research/source-code-sovereignty.md) | Public/private eligibility, local hosting, ownership and documented government support | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) |
-| [International competitiveness](research/software-international-benchmark.md) | Matched export and historical IT-services production comparisons; China studied separately | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
+| [International competitiveness](research/software-international-benchmark.md) | Computer-service exports and newer analytical IT-production comparisons; China studied separately | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
 
 Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat) documented and reviewed findings available.
 
@@ -42,7 +42,10 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 ## Latest findings
 
-- [Saudi software-related international comparison](research/software-international-benchmark.md) — matched 2024 ICT exports and historical 2020 IT-services value added; absolute totals, GDP ratios and USD per resident, with separately scoped charts and sources.
+- [Unicorns and startup activity](research/software-startups-and-unicorns.md) — dated valuation evidence, software scaleups, 2021–2025 VC trends and sector distinctions.
+- [Software ecosystems](research/software-ecosystems.md) — talent, customers, capital, exports and exits; source-backed anchors, international measurement examples and explicit evidence gaps.
+
+- [Saudi software-related international comparison](research/software-international-benchmark.md) — 2025 computer-services exports excluding telecom and 2023 OECD analytical programming/information-services value added; absolute totals, GDP ratios and USD per resident, with separately scoped charts and sources.
 
 - [Software contribution to the economy](research/software-economy.md) — measured revenue/sector scope, missing software-only GDP share, and a reproducible illustrative value-added scale calculator.
 - [Software and services exports](research/software-exports.md) — verified quarterly trade, product/service/hardware distinctions, an international benchmark and Saudi export hypotheses.
@@ -69,7 +72,7 @@ The observatory is designed for continuous research. Weekly checks look for mate
 
 Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Every chart, including legacy assets in `charts/` and new assets in `images/`, must display exactly **KSA Software** as its standalone attribution. Keep the original data source separately credited inside each image; keep dates and other metadata separate from the attribution. Apply this rule to all chart generators. Use charts with visible values and concise interpretation; omit tables that repeat the same data, retaining tables only for detailed lookup or precise comparisons. Reproduce the original five charts with `python analysis/plot_github_benchmark.py`, `python analysis/plot_talent.py`, and `python analysis/plot_rank_history.py`; run `python analysis/reproduce_global_rank.py` to rebuild the historical comparisons, `python analysis/plot_github_growth.py` to render the global and Arab growth comparisons, and `python analysis/verify_charts.py` plus `python analysis/verify_github_growth.py` to verify branding, calculations and reproducibility. Generate the global/Arab ranking charts with `python analysis/plot_github_rankings.py`, then rebuild and check the sortable viewer with `python analysis/build_sortable_tables.py` and `python analysis/verify_sortable_tables.py`. For economic charts run `python analysis/plot_software_economy.py`; source claims and assumptions are recorded in `data/research-sources.csv` and checked by `python analysis/verify_research_evidence.py`. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
 
-For international comparisons run `python analysis/plot_software_international.py` and `python analysis/verify_software_international.py`; keep the 2024 broad export panel separate from historical 2020 IT-services value added.
+For international comparisons run `python analysis/plot_software_international.py` and `python analysis/verify_software_international.py`; retain the model-based 2023 caveat and preserve WTO computer/telecom/information boundaries.
 
 ## Funding
 
@@ -104,3 +107,5 @@ Please cite KSA Software, the relevant report title, its date and a stable GitHu
 [Research maintenance protocol](AGENTS.md)
 
 **Last updated:** 13 December 2026.
+
+Generate startup charts with `python analysis/plot_startup_activity.py` and validate with `python analysis/verify_startup_evidence.py`. Ecosystem interpretations distinguish programs, financing inputs and measured commercial outcomes.

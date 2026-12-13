@@ -1,0 +1,13 @@
+iso3,year,category_code,category,value_usd_million,source_flag,source_ids
+SAU,2023,SI,"Telecommunications, computer, and information services",2070,No estimate flag,WTO_COMPUTER
+SAU,2023,SI1,Telecommunications services,1201,No estimate flag,WTO_COMPUTER
+SAU,2023,SI2,Computer services,517,No estimate flag,WTO_COMPUTER
+SAU,2023,SI3,Information services,352,No estimate flag,WTO_COMPUTER
+SAU,2024,SI,"Telecommunications, computer, and information services",2166,No estimate flag,WTO_COMPUTER
+SAU,2024,SI1,Telecommunications services,1120,No estimate flag,WTO_COMPUTER
+SAU,2024,SI2,Computer services,652,No estimate flag,WTO_COMPUTER
+SAU,2024,SI3,Information services,394,No estimate flag,WTO_COMPUTER
+SAU,2025,SI,"Telecommunications, computer, and information services",2509,No estimate flag,WTO_COMPUTER
+SAU,2025,SI1,Telecommunications services,1290,No estimate flag,WTO_COMPUTER
+SAU,2025,SI2,Computer services,730,No estimate flag,WTO_COMPUTER
+SAU,2025,SI3,Information services,489,No estimate flag,WTO_COMPUTER

@@ -40,4 +40,4 @@ See [software and services exports](software-exports.md), [public code infrastru
 
 ## Matched international comparison
 
-See the [Saudi and selected leading examples benchmark](software-international-benchmark.md) for same-year 2024 ICT service exports and separately scoped historical 2020 IT-services value added, with absolute totals, GDP and population normalization. The export series includes telecom; historical IT value added is not a current software-only GDP estimate.
+See the [Saudi and selected leading examples benchmark](software-international-benchmark.md) for same-year 2025 computer-service exports and separately scoped 2023 OECD analytical programming/information-services value added, with absolute totals, GDP and population normalization. The headline export series excludes telecom and information services. The production series uses projected 2023 ICIO tables and is not an official software-only GDP estimate.

@@ -1,0 +1,42 @@
+[
+  {
+    "file": "wto-services-selected-2023-2025.json",
+    "url": "https://stats.wto.org/assets/UserGuide/services_annual_dataset.zip",
+    "retrieved": "2026-12-13",
+    "sha256": "b1dfade468c941f233885e56fd91b234cb3ba2f3fae3bd76e1b4fad20128c973",
+    "download_sha256": "cc734f7ee9f8af1d040029953411f329db4e123774a901f928bf0a715465e547"
+  },
+  {
+    "file": "oecd-amne-it-2023.json",
+    "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services/analytical-amne/2026/aamne-xvem.csv",
+    "retrieved": "2026-12-13",
+    "sha256": "27a54bfee8be2c36649c36d6edbec9ee4ce685b7ea4756ce5c4ed13ce1791a6d",
+    "download_sha256": "4e80473b9f6918bfc45b2326f5a4a178399610fedd15f073ffb65d2c283d8dc0"
+  },
+  {
+    "file": "oecd-tiva-it-2022.json",
+    "url": "https://stats.oecd.org/wbos/fileview2.aspx?IDFile=7c1d8d13-fb8f-4fa3-b238-a71f9d1f54be",
+    "retrieved": "2026-12-13",
+    "sha256": "b215dbbaec23e63c0f8f1119c1e22187e293d44c2e7a2cca2ef678ec396dd139",
+    "download_sha256": "5e6a57ded7ea4131ac4eb61fa48cb2ba5d2047eac7ed23c81ed3f3a275bc7c89"
+  },
+  {
+    "file": "wdi-gdp-2023-2025.json",
+    "url": "https://api.worldbank.org/v2/country/SAU;IND;IRL;ISR;GBR;USA;EST;ARE/indicator/NY.GDP.MKTP.CD?date=2023:2025&format=json&per_page=1000",
+    "retrieved": "2026-12-13",
+    "sha256": "b0f5603ed49d5167d4e7751267a65ee0748416be2b44b221ecc55d4fb70f2ecf"
+  },
+  {
+    "file": "wdi-pop-2023-2025.json",
+    "url": "https://api.worldbank.org/v2/country/SAU;IND;IRL;ISR;GBR;USA;EST;ARE/indicator/SP.POP.TOTL?date=2023:2025&format=json&per_page=1000",
+    "retrieved": "2026-12-13",
+    "sha256": "eee248fa56cf525863274cac2570df137052e12a7bf828bb8e3c0716d12d095e"
+  },
+  {
+    "file": "oecd-methods.json",
+    "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services/analytical-amne/2026/readme-aamne.xlsx",
+    "retrieved": "2026-12-13",
+    "sha256": "e4ebf77f399190078ab9c725d580cf89d832bbbfff26ef3cb115c55111234354",
+    "download_sha256": "ef00d4d039cf9939838ddf4dccc81f933cec1071e4bdea6d77c0b1b5fce5c201"
+  }
+]

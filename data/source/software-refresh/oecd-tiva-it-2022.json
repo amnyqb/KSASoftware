@@ -1,0 +1,98 @@
+[
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "ARE",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "5614.744",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "EST",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "1748.909",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "GBR",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "90899.102",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "IND",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "164588.88",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "IRL",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "39806.345",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "ISR",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "40548.324",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "SAU",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "6360.093",
+    "UNIT_MULT": "6"
+  },
+  {
+    "DATAFLOW": "OECD.STI.PIE:DSD_TIVA_MAINLV@DF_MAINLV(1.1)",
+    "MEASURE": "VALU",
+    "REF_AREA": "USA",
+    "ACTIVITY": "J62_63",
+    "COUNTERPART_AREA": "W",
+    "UNIT_MEASURE": "USD",
+    "FREQ": "A",
+    "TIME_PERIOD": "2022",
+    "OBS_VALUE": "842777.96",
+    "UNIT_MULT": "6"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "publication": "OECD Analytical AMNE 2026 release",
+  "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services/analytical-amne/2026/readme-aamne.xlsx",
+  "unit": "Million current USD",
+  "industry": "ISIC Rev 4 J62T63: computer programming consultancy and related activities; information service activities",
+  "ownership": {
+    "D": "Domestic-owned",
+    "F": "Foreign-owned (50% or more foreign ownership)"
+  },
+  "flags": {
+    "e": "Estimated based on foreign AMNE statistics",
+    "a": "Adjusted based on other official country / mirror statistics",
+    "": "No estimation/adjustment flag in the source"
+  },
+  "notes": [
+    "Analytical harmonized estimates and gap filling; not all observations are direct national official statistics",
+    "2023 ICIO is based on projections; dataset will be revised as updated 2023 tables become available",
+    "Source readme describes GVA as including taxes minus subsidies on products; retain its terminology and do not treat it as pure software GDP",
+    "Domestic-owned is not a measure of citizen employees or local source-code/IP ownership"
+  ]
+}

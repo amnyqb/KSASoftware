@@ -1,0 +1,99 @@
+{
+  "source_url": "https://svc.com.sa/wp-content/uploads/FY_2025_Saudi_Arabia_Venture_Capital_Report_EN.pdf",
+  "retrieved": "2026-12-13",
+  "scope": "MAGNiTT Saudi VC universe; all sectors, not software-only; funding transactions not company formations",
+  "source_pdf_sha256": "f24c5c241900ae90e15d3e0af23449d2eb1e3a9842396578a5720a4477a4f398",
+  "annual_page": 9,
+  "annual": [
+    {
+      "year": 2021,
+      "funding_usd_million": 613,
+      "deals": 162
+    },
+    {
+      "year": 2022,
+      "funding_usd_million": 1061,
+      "deals": 167
+    },
+    {
+      "year": 2023,
+      "funding_usd_million": 1368,
+      "deals": 160
+    },
+    {
+      "year": 2024,
+      "funding_usd_million": 701,
+      "deals": 177
+    },
+    {
+      "year": 2025,
+      "funding_usd_million": 1720,
+      "deals": 257
+    }
+  ],
+  "regional_pages": [
+    11,
+    12
+  ],
+  "regional": [
+    {
+      "country": "Saudi Arabia",
+      "funding_usd_million": 1720,
+      "deals": 257
+    },
+    {
+      "country": "United Arab Emirates",
+      "funding_usd_million": 1578,
+      "deals": 231
+    },
+    {
+      "country": "Egypt",
+      "funding_usd_million": 304,
+      "deals": 69
+    }
+  ],
+  "industry_page": 15,
+  "industry": [
+    {
+      "industry": "FinTech",
+      "deals": 55,
+      "reported_yoy_percent": 77
+    },
+    {
+      "industry": "Enterprise Software",
+      "deals": 40,
+      "reported_yoy_percent": 111
+    },
+    {
+      "industry": "E-commerce/Retail",
+      "deals": 25,
+      "reported_yoy_percent": 56
+    },
+    {
+      "industry": "IT Solutions",
+      "deals": 20,
+      "reported_yoy_percent": 33
+    },
+    {
+      "industry": "Transport & Logistics",
+      "deals": 19,
+      "reported_yoy_percent": -5
+    }
+  ],
+  "concentration": {
+    "total_funding_usd_million": 1720,
+    "mega_funding_usd_million": 571,
+    "nonmega_funding_usd_million": 1149,
+    "top_five_funding_usd_million": [
+      254,
+      160,
+      157,
+      72,
+      54
+    ]
+  },
+  "exits_page": 22,
+  "ma_2025": 10,
+  "vc_backed_ipo_2025": 1,
+  "revision_note": "Full-year report supersedes Jan 4 SPA preliminary announcement of USD1660m and 254 deals; do not combine their totals or claim methodology-equivalent revisions."
+}

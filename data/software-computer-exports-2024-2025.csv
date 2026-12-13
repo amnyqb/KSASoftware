@@ -1,0 +1,17 @@
+iso3,country,year,scope,value_current_usd,source_flag,gdp_current_usd,population,percent_of_gdp,usd_per_resident,denominator_status,source_ids
+SAU,Saudi Arabia,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,652000000,No estimate flag,1254140800000,35300280,0.051988,18.470108,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+IND,India,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,118238000000,Estimate,3760813470500.86,1450935791,3.143947,81.490856,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+IRL,Ireland,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,297293000000,No estimate flag,609157459747.205,5395790,48.803966,55097.214680,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+ISR,Israel,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,33739000000,Estimate,542284494490.778,10002200,6.221642,3373.157905,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+GBR,United Kingdom,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,37026000000,No estimate flag,3695539513534.15,69281000,1.001911,534.432240,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+USA,United States,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,71339000000,Estimate,29298013000000,340003797,0.243494,209.818245,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+EST,Estonia,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,2863000000,No estimate flag,43130419829.35,1372341,6.638006,2086.216181,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+ARE,United Arab Emirates,2024,EBOPS 2010 SI2 Computer services; telecom and information excluded,6267000000,Estimate,552324919095.872,10986400,1.134658,570.432535,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+SAU,Saudi Arabia,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,730000000,No estimate flag,1276942933333.33,36973555,0.057168,19.743841,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+IND,India,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,133084000000,Estimate,3956067115771.63,1463865525,3.364048,90.912722,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+IRL,Ireland,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,342503000000,Estimate,721701359046.313,5484367,47.457719,62450.780555,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+ISR,Israel,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,37670000000,Estimate,610777842873.595,10122800,6.167545,3721.302406,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+GBR,United Kingdom,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,41190000000,No estimate flag,4002587541846.01,69487000,1.029084,592.772749,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+USA,United States,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,81252000000,No estimate flag,30769700000000,341784857,0.264065,237.728496,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+EST,Estonia,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,3179000000,Estimate,47030833798.5866,1366475,6.759395,2326.423828,Matched year,WTO_COMPUTER;WDI_GDP;WDI_POP
+ARE,United Arab Emirates,2025,EBOPS 2010 SI2 Computer services; telecom and information excluded,6350000000,Estimate,,11513149,,551.543283,GDP not available; population matched,WTO_COMPUTER;WDI_GDP;WDI_POP

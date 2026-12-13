@@ -1,84 +1,81 @@
-# Saudi software-related exports and economic contribution: international comparison
+# Saudi software-related international comparison: newer production and computer-service exports
 
-**Evidence checked: 13 December 2026.** This comparison uses the same measure, calendar year and currency within each panel. It answers two different questions: how much an economy exports in software-related services, and how much domestic value its IT-services sector produces. A current, harmonized **software-only** export or GDP series covering Saudi Arabia and every peer was not established in this review.
+**Updated 13 December 2026.** The headline export chart now uses **computer services alone in calendar 2025**, excluding telecom and information services. The contribution chart now uses **2023 programming and information-services value added**, replacing the old 2020 headline. Definitions are consistent within each panel, but exports and value added measure different things.
 
-The closest common evidence is **2024 ICT service exports** (broader than software) and **2020 IT-services value added** (historical, software-related production). Neither is a measure of Saudi-owned software intellectual property. Do not combine these two years into an export/value-added ratio or read the historical production estimate as Saudi Arabia’s current software GDP.
+The newer production numbers are **OECD analytical estimates based on projected 2023 input-output tables**, published in the July 2026 AMNE release. They are not a newly observed Saudi software-only national-accounts figure. The dataset also permits a domestic/foreign ownership split. Eight peers are covered in both panels. The [first edition](software-international-benchmark-legacy.md), its 2020 inputs and broad 2024 ICT chart remain an explicitly historical evidence trail; the revisions are not a measured 2020–2023 growth series.
 
-## Definitions and coverage
+## Scope and source choices
 
-| Comparison | Common period and boundary | What the number means | Limit |
-|---|---|---|---|
-| [ICT service exports — WDI / IMF](https://data.worldbank.org/indicator/BX.GSR.CCIS.CD) | Calendar 2024; same indicator BX.GSR.CCIS.CD for eight economies | Balance-of-payments cross-border export receipts in current USD; computer, communications and information services | Includes telecom; WDI metadata also lists postal/courier and information agency services. Not pure software, hardware exports or overseas-affiliate sales |
-| [IT-services value added — World Bank ICTD](https://www.worldbank.org/en/data/interactive/2024/03/04/digital-progress-and-trends-report-interactive-charts-digital-sector-development) | Calendar 2020; same published IT-services chart for seven economies | Domestic production less intermediate purchases; original chart unit is million current USD | Historical compiled sector estimates; broader than software products. UAE is absent from this chart, not zero |
-| [GDP denominator — WDI](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) | Same calendar year as each numerator; current USD | Exports/GDP is export intensity; value added/GDP is an indicative sector contribution ratio | 2026 WDI vintage differs from the 2024 publication vintage of historical IT value added; derived ratios are not an official software GDP release |
-| [Population denominator — WDI](https://data.worldbank.org/indicator/SP.POP.TOTL) | Same calendar year as each numerator | USD per resident, including all residents | Not per developer, worker or citizen; nominal USD, not purchasing-power-adjusted |
+| Measure | Definition and source | Common year | Interpretation and limits |
+|---|---|---:|---|
+| Computer-service exports | [WTO annual commercial services dataset](https://data.wto.org/dataset/bulkdownload), ITS_CS_AX6, EBOPS 2010 **SI2**, world partner, million USD | 2025 | Software and related computer services; excludes SI1 telecom and SI3 information. Includes consulting/implementation and other IT services, not just SaaS. Preserve WTO estimate flags |
+| Export components and matched ratios | Same WTO source, SI / SI1 / SI2 / SI3; [WDI GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) and [population](https://data.worldbank.org/indicator/SP.POP.TOTL) | 2024–2025 | Same-year normalization only. UAE 2025 GDP unavailable in the pinned WDI response; its ratio stays blank. All eight have population |
+| Programming/information-services value added | [OECD Analytical AMNE 2026](https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html), **ISIC J62T63**, sum resident domestic-owned and foreign-owned GVA | 2023 | Computer programming/consultancy plus information services; excludes J61 telecom and J58 publishing. Analytical, harmonized, projected-year estimates, not pure software-product GDP |
+| Earlier harmonized reference | [OECD TiVA 2025 edition](https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html), VALU / J62_63 | 2022 | Eight matched observations retained in CSV as a reference. Do not splice with the old World Bank 2020 extract to infer growth |
 
-The [World Bank report](https://documents1.worldbank.org/curated/en/099031924192524293/pdf/P180107173682d0431bf651fded74199f10.pdf) separates IT services from telecommunications and publishing/broadcasting/audiovisual activity (figure 2.1). Its IT-services boundary encompasses software and related activities such as consulting, outsourcing and data/cloud services. The appendix (printed page 107) explains that ICTD combines national sources, with data availability and classification limits. Treat this as a harmonized research benchmark, not perfectly identical national survey instruments.
+[IMF BPM6](https://data.imf.org/-/media/iData/External-Storage/Documents/73FBCD5B6CDE4D289C60B9B0CAA40622/en/2-bpm6.pdf), paragraphs 10.143–10.145, describes the computer-services boundary. It includes software and related services such as hardware/software consultancy, implementation and data processing. It excludes goods and some intellectual-property transactions classified elsewhere. Neither software-product exports nor Saudi-owned IP can be inferred directly from SI2.
 
-Peers are deliberately selected examples: US for scale; India for services exports; Ireland for a multinational export hub; Israel and Estonia for smaller technology-intensive economies; UK for a large diversified services economy; UAE as a regional comparator. Saudi Arabia is the subject economy. This is **not a global ranking**, an exhaustive list of leaders or evidence that any one development model will transfer to Saudi Arabia. China remains outside this selected comparison, consistent with the repository’s separate-study convention.
+Peer selection is unchanged: US and UK for scale/diversified services; India for IT services; Ireland for an export hub with multinational production; Israel and Estonia for smaller technology-intensive economies; UAE for a regional comparator. This is a selected-peer comparison, **not a global ranking**. China remains a separate research track. All monetary figures are nominal current USD, not purchasing-power- or inflation-adjusted.
 
-## Exports: one common 2024 measure
+## Computer services exported: 2025
 
-![ICT services exports: total and export intensity](../images/software-international-exports.svg)
+![Computer service exports, excluding telecom and information](../images/software-international-exports.svg)
 
-Saudi Arabia records **$2.166 billion**, equal to **0.173% of GDP** and **$61 per resident**. Among these selected peers, UAE records $8.316 billion / 1.506% / $757 per resident; India records $177.745 billion / 4.726% / $123 per resident. The US has a large $89.876 billion total but a much lower 0.307% export/GDP ratio than smaller export-intensive economies. Scale and specialization answer different questions. [Underlying WDI series](https://data.worldbank.org/indicator/BX.GSR.CCIS.CD), [precise data and denominators](../data/software-international-exports-2024.csv).
+Saudi Arabia exported **$730 million** of computer services in 2025: **$19.74 per resident** and **0.057% of GDP**. The same category was $652 million in 2024, so nominal growth is **12.0%**. These are cross-border service receipts, not domestic value added, gross merchandise value or foreign-affiliate sales. [Pinned WTO observations](../data/source/software-refresh/wto-services-selected-2023-2025.json), [derived comparison](../data/software-computer-exports-2024-2025.csv).
 
-Ireland’s 50.017% ratio does **not** mean ICT exports contribute 50.017% to GDP. Export receipts include intermediate inputs; GDP measures value added. Nor do resident-economy exports establish domestic ownership, Saudi-style addressable demand or benefits retained by citizens. Ireland’s [CSO national accounts](https://www.cso.ie/en/releasesandpublications/ep/p-ana/annualnationalaccounts2024/gdpbyincomes/grossvalueaddedbyactivity/) separately identify multinational-dominated activity, including information and communication. Its scale is a comparator to interpret, not a direct Saudi target.
+### Detailed export lookup: absolute, GDP and population normalization
 
-### Detailed export lookup and normalization
+| Economy | Computer exports 2025 (USD bn) | Exports / GDP 2025 (%) | Exports per resident 2025 (USD) | WTO 2025 status | Computer exports 2024 (USD bn) | Exports / GDP 2024 (%) |
+|---|---:|---:|---:|---|---:|---:|
+| Ireland | 342.503 | 47.458 | 62,450.78 | Estimate | 297.293 | 48.804 |
+| India | 133.084 | 3.364 | 90.91 | Estimate | 118.238 | 3.144 |
+| United States | 81.252 | 0.264 | 237.73 | No estimate flag | 71.339 | 0.243 |
+| United Kingdom | 41.190 | 1.029 | 592.77 | No estimate flag | 37.026 | 1.002 |
+| Israel | 37.670 | 6.168 | 3,721.30 | Estimate | 33.739 | 6.222 |
+| United Arab Emirates | 6.350 | — | 551.54 | Estimate | 6.267 | 1.135 |
+| Estonia | 3.179 | 6.759 | 2,326.42 | Estimate | 2.863 | 6.638 |
+| Saudi Arabia | 0.730 | 0.057 | 19.74 | No estimate flag | 0.652 | 0.052 |
 
-The table retains exact comparisons and the per-resident normalization that the paired chart does not show. All rows use 2024. Original precision and denominators are in the CSV. Tables can be sorted in the [downloadable offline viewer](../docs/tables.html); GitHub Markdown remains static.
+Source for every row: [WTO annual services data](https://stats.wto.org/assets/UserGuide/services_annual_dataset.zip), retrieved 13 December 2026; WDI GDP/population snapshot updated 11 November 2026. “No estimate flag” means the source flag is blank, not that the figure is audited or unrevisable. Blank GDP ratio means unavailable, not zero. Exports/GDP is **export intensity**, not GDP contribution. The archived WDI broad ICT series and WTO series differ in vintage, detail and estimation; no old WDI total is used to back-solve the new computer-services figures.
 
-| Economy | ICT service exports 2024 (USD bn) | Exports / GDP 2024 (%) | Exports per resident 2024 (USD) |
-|---|---:|---:|---:|
-| Ireland | 304.682 | 50.017 | 56,466.59 |
-| India | 177.745 | 4.726 | 122.50 |
-| United States | 89.876 | 0.307 | 264.34 |
-| United Kingdom | 59.890 | 1.621 | 864.45 |
-| Israel | 51.808 | 9.554 | 5,179.67 |
-| United Arab Emirates | 8.316 | 1.506 | 756.90 |
-| Estonia | 3.561 | 8.256 | 2,594.78 |
-| Saudi Arabia | 2.166 | 0.173 | 61.37 |
+## Saudi computer services versus telecom
 
-Source for every row: [WDI ICT service exports](https://data.worldbank.org/indicator/BX.GSR.CCIS.CD), [GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) and [population](https://data.worldbank.org/indicator/SP.POP.TOTL); pinned extraction retrieved 13 December 2026. All eight observations are 2024; later country observations are not substituted selectively. This is a common-year benchmark, not a claim that 2024 is the latest published observation for every economy.
+![Saudi service-export categories separated](../images/saudi-computer-telecom-exports.svg)
 
-## Economic contribution: historical 2020 IT-services value added
+In 2025, the broad $2.509bn total consists of **$1.290bn telecom + $0.730bn computer + $0.489bn information services**. Computer services are **29.1%** of that total. Subtracting telecom alone would give $1.219bn, which still includes information services; it would overstate computer-service exports by $489m. The [2023–2025 component CSV](../data/saudi-services-export-components.csv) reproduces each category and aggregate from WTO, without deriving Saudi computer services from a quarterly telecom percentage.
 
-![Historical IT services value added: total and GDP share](../images/software-international-value-added.svg)
+## Economic contribution: 2023 analytical estimates
 
-For **2020**, the World Bank’s published IT-services chart reports Saudi value added of **$1.731 billion**. Dividing by WDI’s same-year GDP gives an indicative **0.225%**; population normalization gives **$55 per resident**. By the same calculation, India is 4.390%, Estonia 4.704%, Israel 6.484% and Ireland 7.130%. These show a historical gap in measured sector production, subject to national-source comparability and later revisions. They do not establish Saudi Arabia’s current software share or the size of an achievable gain. [World Bank official interactive charts](https://www.worldbank.org/en/data/interactive/2024/03/04/digital-progress-and-trends-report-interactive-charts-digital-sector-development), [selected original observations](../data/source/software-international/wb-it-value-added-2020.json), [derived data](../data/software-international-value-added-2020.csv).
+![Programming and information services value added in 2023](../images/software-international-value-added.svg)
 
-The original interactive scatter chart includes a separate input-intensity field. **Input intensity is not value added or GDP share** and is not used here. Its GDP bubble-size column has ambiguous displayed units; it is also not used. GDP ratios are recomputed from the separately documented WDI USD series.
+The OECD release estimates Saudi J62T63 value added at **$6.404bn in 2023**, approximately **0.525% of same-year GDP** and **$190 per resident**. Its 2022 TiVA reference is $6.360bn. The estimates put Saudi value-added intensity below every selected peer, including UAE (1.143%), and below India (4.843%), Estonia (4.947%) and Israel (7.885%). This is a comparison of the specified IT-related activities, not an estimate of all software made inside banks, industrial firms or other industries. [OECD dataset and release notes](https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html), [derived data with source flags](../data/software-it-value-added-2023.csv).
 
-### Detailed historical production lookup and normalization
+### Detailed production lookup and ownership context
 
-| Economy | IT-services value added 2020 (USD bn) | Indicative value added / GDP 2020 (%) | Value added per resident 2020 (USD) |
-|---|---:|---:|---:|
-| United States | 674.549 | 3.156 | 2,034.36 |
-| India | 117.436 | 4.390 | 83.73 |
-| United Kingdom | 80.542 | 2.957 | 1,206.80 |
-| Ireland | 31.086 | 7.130 | 6,168.17 |
-| Israel | 26.642 | 6.484 | 2,891.12 |
-| Saudi Arabia | 1.731 | 0.225 | 54.86 |
-| Estonia | 1.497 | 4.704 | 1,125.97 |
+| Economy | J62T63 value added 2023 (USD bn; model-based) | Indicative value added / GDP 2023 (%) | Value added per resident 2023 (USD) | Foreign-owned share of sector value added 2023 (%) | TiVA 2022 reference (USD bn) |
+|---|---:|---:|---:|---:|---:|
+| United States | 951.719 | 3.422 | 2,826.15 | 5.04 | 842.778 |
+| India | 169.553 | 4.843 | 117.90 | 12.20 | 164.589 |
+| United Kingdom | 97.453 | 2.849 | 1,422.13 | 50.70 | 90.899 |
+| Ireland | 49.141 | 8.661 | 9,251.72 | 95.24 | 39.806 |
+| Israel | 40.481 | 7.885 | 4,110.21 | 27.15 | 40.548 |
+| Saudi Arabia | 6.404 | 0.525 | 190.00 | 27.89 | 6.360 |
+| United Arab Emirates | 5.974 | 1.143 | 569.86 | 35.44 | 5.615 |
+| Estonia | 2.052 | 4.947 | 1,497.25 | 51.56 | 1.749 |
 
-Source for every row: World Bank *Digital Progress and Trends Report 2023*, ICTD [official embedded chart data](https://public.flourish.studio/visualisation/16466800/visualisation.json), published 16 January 2024; [WDI GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD) and [population](https://data.worldbank.org/indicator/SP.POP.TOTL) for 2020, retrieved 13 December 2026. Value added is rounded to million USD in the original. UAE is unavailable in this historical source; no value is imputed. GDP shares use current WDI historical revisions and should be read approximately, despite additional digits for reproducibility.
+Source for every row: OECD AMNE 2026, [GVA extract](../data/source/software-refresh/oecd-amne-it-2023.json), [method notes](../data/source/software-refresh/oecd-methods.json), [TiVA reference](../data/source/software-refresh/oecd-tiva-it-2022.json), same-year WDI GDP/population. All 2023 observations inherit the projected-ICIO caveat even when an ownership-row flag is blank. Saudi, India, Israel and UAE rows carry `e` flags; UK rows carry `e,a`; US, Ireland and Estonia rows are unflagged. `e` denotes estimated ownership data and `a` adjustment from official/mirror statistics. The source readme describes this GVA field as including taxes minus subsidies on products; the ratio is an indicative OECD-derived contribution measure, not a Saudi official software GDP release.
 
-## Implications for Saudi Arabia
+The ownership split helps interpret ecosystem models: OECD estimates foreign-owned firms account for **95.24%** of Ireland’s J62T63 value added, against **27.89%** in Saudi Arabia. This concerns corporate control of resident firms, not the nationality of developers, domestic source-code ownership, locally retained profits or a causal effect of FDI. Do not add the D and F rows to another sector-total row or infer citizen/expatriate employment from them.
 
-**Measured finding:** Saudi Arabia has lower 2024 broad ICT export intensity than every selected peer, and lower historical 2020 IT-services value added/GDP than the seven-economy group. These are selected-peer comparisons, not world ranks. A large domestic technology market or high digital adoption is not, by itself, evidence of high software exports or domestic software value capture.
+## Why this does not claim a 2024–2025 software GDP figure
 
-**Research interpretation:** India illustrates why a large export total should be tested against population and GDP; Ireland illustrates why an export hub must be examined for multinational structures and local value retention; Israel and Estonia provide smaller-economy specialization comparators; the US and UK show that absolute scale and export intensity can differ. The data alone do not identify the policies that caused these outcomes.
+The reviewed [Saudi 2024 structural business release](https://www.stats.gov.sa/documents/20117/2435267/Structural%2BBusiness%2BStatistics%2Bfor%2BInformation%2Band%2BCommunication%2BActivities%2B2024_EN%2B%281%29.pdf/e50bd5fb-a8fc-51b6-9239-19711be9662d?t=1767072164752) reports programming/consultancy revenue and expenditure, not a harmonized software GVA figure. Revenue minus a headline expense subtotal is not substituted for national-accounts value added. OECD’s 2026 PYP-ICIO release reaches 2024, but explicitly uses projected 2023–2024 tables; its matrix download returned an HTTP 403 browser challenge in this review, so the 2024 extraction was not validated. Thus **2023 is the newest validated common production year here**, with 2022 retained as a reference. A later publication date does not make an observation a 2026 measurement.
 
-**Saudi opportunity hypothesis, not forecast:** test exportable Arabic/regulated-workflow software, industrial software and productized public-sector solutions against repeat foreign customer revenue. Track resident-sector value added and Saudi-owned IP separately, rather than setting targets by copying another economy’s export/GDP ratio. See [software export hypotheses](software-exports.md) and [cluster proposals](software-clusters.md).
+The remaining priority is a directly observed, activity-level Saudi GVA series and a software/SaaS breakdown. Current evidence supports an export and IT-production gap relative to these peers, not an achievable Saudi forecast or an explanation of which policy caused it. See [unicorns and startup activity](software-startups-and-unicorns.md), [ecosystem mechanisms and measurements](software-ecosystems.md), and [cluster hypotheses](software-clusters.md).
 
-The next evidence priority is a Saudi annual series for **computer services separately from telecom and information**, with matching imports, and national-accounts value added for programming/consultancy and information services with a stable activity concordance. A product/SaaS breakdown, resident versus overseas-affiliate sales and ownership/IP indicators would support a narrower software benchmark. Until then, leave software-only fields unknown. The [2024 Saudi programming revenue](software-economy.md) and [Q3 2025 broad services trade](software-exports.md) remain separately dated evidence; neither is inserted into these matched panels. India’s RBI fiscal-year software-plus-ITES survey is also kept separate.
+## Reproduce and inspect
 
-## Reproduction and source audit
-
-- Inputs and their original units: [pinned source directory](../data/source/software-international/README.md), [checksums and retrieval URLs](../data/source/software-international/manifest.json).
-- Build both CSVs and charts offline: `python analysis/plot_software_international.py` (Python 3 standard library).
-- Independently check source hashes, periods, coverage, arithmetic, table/chart values and regeneration: `python analysis/verify_software_international.py`.
-- Rebuild sortable tables: `python analysis/build_sortable_tables.py`; check with `python analysis/verify_sortable_tables.py`. Verify all chart generators with `python analysis/verify_charts.py`.
-
-All monetary figures are nominal current USD for their stated year. No inflation-adjusted growth, causal impact, net domestic export value or forecast is inferred. WDI is reused under CC BY 4.0; selected World Bank report-chart observations under CC BY 3.0 IGO. Source credit is separate from chart attribution.
+- [New-source manifest and checksums](../data/source/software-refresh/manifest.json), [extraction notes](../data/source/software-refresh/README.md); original units and source flags are preserved.
+- `python analysis/plot_software_international.py` rebuilds the three current charts and three CSVs offline; `python analysis/verify_software_international.py` independently checks sources, calculations, missingness, visible values and bar scales.
+- The [archived edition](software-international-benchmark-legacy.md) is rebuilt/checked with `plot_software_international_legacy.py` and `verify_software_international_legacy.py`.
+- Run `python analysis/verify_charts.py` for every chart generator; rebuild/check `docs/tables.html` with `build_sortable_tables.py` / `verify_sortable_tables.py`. [Download the sortable companion](../docs/tables.html); GitHub Markdown tables remain static.
