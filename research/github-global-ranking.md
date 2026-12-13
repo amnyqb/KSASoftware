@@ -8,7 +8,7 @@ Same-quarter comparison, Q2 2023–2026. Source: [GitHub Innovation Graph develo
 
 ![Saudi global rank history](../charts/saudi-rank-history.svg)
 
-| Year (Q2) | Saudi accounts | Global economy rank |
+| Year (Q2) | Saudi accounts | Rank |
 |---|---:|---:|
 | 2023 | 452,266 | 39 |
 | 2024 | 569,919 | 38 |
@@ -47,7 +47,7 @@ Saudi accounts grew 143.6% from Q2 2023 to Q2 2026; rank improved three places.
 
 Sorted by absolute account count. These are regional comparison positions within the listed economies, not global ranks. Turkey is already in the global top 20.
 
-| Position in selection | Economy | Q2 2026 accounts |
+| Rank | Economy | Q2 2026 accounts |
 |---:|---|---:|
 | 1 | Türkiye | 2,748,151 |
 | 2 | Egypt | 1,796,799 |
