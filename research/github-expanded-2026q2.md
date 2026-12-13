@@ -1,5 +1,9 @@
 # Expanded GitHub developer benchmark — Q2 2026
 
+**Data period:** Q2 2026 (quarter ending 30 June 2026) for the same-quarter comparison. **Source:** GitHub Innovation Graph. **Last reviewed:** 13 December 2026.
+
+**Update and coverage notes:** Innovation Graph publishes quarterly, generally with a reporting lag. The observatory checks for new releases weekly and updates figures when new source data is available. Developer counts describe accounts contributing public activity under GitHub’s methodology, not all registered accounts, all private development, or a census of professional developers. Geographic attribution is not nationality. Historical or exploratory figures with different periods are explicitly identified below.
+
 Official [GitHub Innovation Graph CSV](https://raw.githubusercontent.com/github/innovationgraph/main/data/developers.csv), retrieved 13 December 2026. The [selected-economy CSV](../data/github-developers-2026q2.csv) includes 55 economies, including all 22 Arab League members, G7 and additional European and Asian peers. Counts are platform accounts, not professional workforce counts. The EU aggregate is excluded to avoid double counting.
 
 ## Arab League comparison by absolute accounts
