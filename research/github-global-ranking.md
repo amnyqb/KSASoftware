@@ -8,42 +8,39 @@ Same-quarter comparison, Q2 2023–2026. Source: [GitHub Innovation Graph develo
 
 ![Saudi global rank history](../charts/saudi-rank-history.svg)
 
-| Year (Q2) | Saudi accounts | Rank |
-|---|---:|---:|
-| 2023 | 452,266 | 39 |
-| 2024 | 569,919 | 38 |
-| 2025 | 721,658 | 38 |
-| 2026 | 1,101,603 | 36 |
-
 Saudi accounts grew 143.6% from Q2 2023 to Q2 2026; rank improved three places.
 
 ## Global top 20 plus Saudi Arabia, Q2 2026
 
-All account counts refer to Q2 of the indicated year. A dash denotes data not yet integrated; it is not zero. Growth = (2026 / 2023 − 1) × 100. Density uses preliminary 2026 population estimates already recorded in the [input data](../data/preliminary/github_accounts.csv); full harmonization is pending.
+![Q2 2023 and Q2 2026 developer counts and growth](../charts/github-top20-growth.svg)
+
+[Comparison CSV](../data/github-top20-2026q2.csv) · [Chart generator](../analysis/plot_github_growth.py). The table below supports exact country lookup.
+
+All account counts refer to Q2 of the indicated year. Every displayed economy now has a reported 2023 baseline. A dash in the density column means a matched population denominator has not been integrated; it is not zero. Growth = (2026 / 2023 − 1) × 100. Density uses preliminary 2026 population estimates already recorded in the [input data](../data/preliminary/github_accounts.csv); full harmonization is pending.
 
 | Rank | Flag | Country / economy | 2026 | 2023 | Growth (%) | Per 1,000 residents (2026) |
 |---:|:---:|---|---:|---:|---:|---:|
-| 1 | 🇺🇸 | United States | 35,064,239 | — | — | — |
-| 2 | 🇮🇳 | India | 29,013,416 | — | — | 19.6 |
-| 3 | 🇨🇳 | China | 11,811,657 | — | — | 8.4 |
-| 4 | 🇧🇷 | Brazil | 9,110,073 | — | — | — |
-| 5 | 🇯🇵 | Japan | 6,235,551 | — | — | 50.9 |
-| 6 | 🇬🇧 | United Kingdom | 5,953,889 | — | — | — |
-| 7 | 🇮🇩 | Indonesia | 5,752,869 | — | — | 20.0 |
-| 8 | 🇩🇪 | Germany | 5,749,724 | — | — | 68.7 |
-| 9 | 🇷🇺 | Russia | 4,896,508 | — | — | 34.1 |
-| 10 | 🇫🇷 | France | 4,380,952 | — | — | — |
-| 11 | 🇨🇦 | Canada | 4,266,468 | — | — | — |
-| 12 | 🇭🇰 | Hong Kong | 3,680,934 | — | — | — |
-| 13 | 🇰🇷 | South Korea | 3,500,099 | — | — | — |
-| 14 | 🇻🇳 | Vietnam | 3,244,777 | — | — | — |
-| 15 | 🇲🇽 | Mexico | 3,122,763 | — | — | — |
-| 16 | 🇵🇭 | Philippines | 3,062,326 | — | — | — |
-| 17 | 🇪🇸 | Spain | 3,054,326 | — | — | — |
-| 18 | 🇵🇰 | Pakistan | 2,786,507 | — | — | — |
-| 19 | 🇹🇷 | Turkey | 2,748,151 | — | — | — |
-| 20 | 🇦🇺 | Australia | 2,570,949 | — | — | — |
-| **36** | 🇸🇦 | **Saudi Arabia** | **1,101,603** | **452,266** | **↑ 143.6%** | **31.3** |
+| 1 | 🇺🇸 | United States | 35,064,239 | 19,338,656 | +81.3% | — |
+| 2 | 🇮🇳 | India | 29,013,416 | 12,258,702 | +136.7% | 19.6 |
+| 3 | 🇨🇳 | China | 11,811,657 | 9,032,875 | +30.8% | 8.4 |
+| 4 | 🇧🇷 | Brazil | 9,110,073 | 4,024,727 | +126.4% | — |
+| 5 | 🇯🇵 | Japan | 6,235,551 | 2,697,353 | +131.2% | 50.9 |
+| 6 | 🇬🇧 | United Kingdom | 5,953,889 | 3,278,228 | +81.6% | — |
+| 7 | 🇮🇩 | Indonesia | 5,752,869 | 2,712,048 | +112.1% | 20.0 |
+| 8 | 🇩🇪 | Germany | 5,749,724 | 2,834,959 | +102.8% | 68.7 |
+| 9 | 🇷🇺 | Russia | 4,896,508 | 2,926,677 | +67.3% | 34.1 |
+| 10 | 🇫🇷 | France | 4,380,952 | 2,271,129 | +92.9% | — |
+| 11 | 🇨🇦 | Canada | 4,266,468 | 2,370,776 | +80.0% | — |
+| 12 | 🇭🇰 | Hong Kong | 3,680,934 | 1,561,463 | +135.7% | — |
+| 13 | 🇰🇷 | South Korea | 3,500,099 | 1,824,580 | +91.8% | — |
+| 14 | 🇻🇳 | Vietnam | 3,244,777 | 1,430,601 | +126.8% | — |
+| 15 | 🇲🇽 | Mexico | 3,122,763 | 1,504,115 | +107.6% | — |
+| 16 | 🇵🇭 | Philippines | 3,062,326 | 1,271,474 | +140.8% | — |
+| 17 | 🇪🇸 | Spain | 3,054,326 | 1,453,100 | +110.2% | — |
+| 18 | 🇵🇰 | Pakistan | 2,786,507 | 1,004,140 | +177.5% | — |
+| 19 | 🇹🇷 | Turkey | 2,748,151 | 1,396,972 | +96.7% | — |
+| 20 | 🇦🇺 | Australia | 2,570,949 | 1,366,384 | +88.2% | — |
+| **36** | 🇸🇦 | **Saudi Arabia** | **1,101,603** | **452,266** | **+143.6%** | **31.3** |
 
 ## Middle East and North Africa — selected economies, Q2 2026
 
@@ -51,21 +48,21 @@ Sorted by absolute account count. These are regional comparison positions within
 
 | Rank | Flag | Country / economy | 2026 | 2023 | Growth (%) | Per 1,000 residents (2026) |
 |---:|:---:|---|---:|---:|---:|---:|
-| 1 | 🇹🇷 | Türkiye | 2,748,151 | — | — | — |
-| 2 | 🇪🇬 | Egypt | 1,796,799 | — | — | — |
-| **3** | 🇸🇦 | **Saudi Arabia** | **1,101,603** | **452,266** | **↑ 143.6%** | **31.3** |
-| 4 | 🇲🇦 | Morocco | 996,646 | — | — | — |
-| 5 | 🇦🇪 | United Arab Emirates | 732,839 | — | — | — |
-| 6 | 🇩🇿 | Algeria | 652,936 | — | — | — |
-| 7 | 🇮🇶 | Iraq | 505,765 | — | — | — |
-| 8 | 🇹🇳 | Tunisia | 455,987 | — | — | — |
-| 9 | 🇯🇴 | Jordan | 271,015 | — | — | — |
-| 10 | 🇱🇧 | Lebanon | 179,345 | — | — | — |
-| 11 | 🇰🇼 | Kuwait | 125,001 | — | — | — |
-| 12 | 🇶🇦 | Qatar | 121,584 | — | — | — |
-| 13 | 🇴🇲 | Oman | 107,815 | — | — | — |
-| 14 | 🇧🇭 | Bahrain | 68,372 | — | — | — |
+| 1 | 🇹🇷 | Türkiye | 2,748,151 | 1,396,972 | +96.7% | — |
+| 2 | 🇪🇬 | Egypt | 1,796,799 | 737,955 | +143.5% | — |
+| **3** | 🇸🇦 | **Saudi Arabia** | **1,101,603** | **452,266** | **+143.6%** | **31.3** |
+| 4 | 🇲🇦 | Morocco | 996,646 | 421,084 | +136.7% | — |
+| 5 | 🇦🇪 | United Arab Emirates | 732,839 | 287,270 | +155.1% | — |
+| 6 | 🇩🇿 | Algeria | 652,936 | 256,873 | +154.2% | — |
+| 7 | 🇮🇶 | Iraq | 505,765 | 193,560 | +161.3% | — |
+| 8 | 🇹🇳 | Tunisia | 455,987 | 220,399 | +106.9% | — |
+| 9 | 🇯🇴 | Jordan | 271,015 | 107,162 | +152.9% | — |
+| 10 | 🇱🇧 | Lebanon | 179,345 | 85,077 | +110.8% | — |
+| 11 | 🇰🇼 | Kuwait | 125,001 | 56,922 | +119.6% | — |
+| 12 | 🇶🇦 | Qatar | 121,584 | 49,462 | +145.8% | — |
+| 13 | 🇴🇲 | Oman | 107,815 | 40,126 | +168.7% | — |
+| 14 | 🇧🇭 | Bahrain | 68,372 | 29,282 | +133.5% | — |
 
 Source: [Committed Q2 2026 selected-economy dataset](../data/github-developers-2026q2.csv), attributed to GitHub Innovation Graph. This selection is not an exhaustive regional ranking; additional economies require verification.
 
-[Historical CSV](../data/saudi-github-rank-history.csv) · [Top 20 CSV](../data/github-top20-2026q2.csv) · [Ranking reproduction script](../analysis/reproduce_global_rank.py). The script fetches the live dataset and may reflect subsequent source revisions. Chart generated separately; chart generator pending. Population-normalized global rankings require a complete, matched population dataset and are not claimed here.
+[Historical CSV](../data/saudi-github-rank-history.csv) · [Top 20 CSV](../data/github-top20-2026q2.csv) · [Ranking reproduction script](../analysis/reproduce_global_rank.py). The script reproduces comparisons offline from the [pinned source snapshot](../data/source/github-developers-q2-2023-2026.csv); see [source provenance and formulas](../data/source/README.md). [Rank chart generator](../analysis/plot_rank_history.py) · [Comparison chart generator](../analysis/plot_github_growth.py). [All 231 economy comparisons](../data/github-growth-2023-2026.csv) contain 227 reported baselines; AQ, FK, MS and NR have no reported Q2 2023 value, so growth is unavailable for those four entries. They are never treated as zero. Population-normalized global rankings require a complete, matched population dataset and are not claimed here.

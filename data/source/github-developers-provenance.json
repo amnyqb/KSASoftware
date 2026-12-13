@@ -1,0 +1,7 @@
+{
+  "source_url": "https://raw.githubusercontent.com/github/innovationgraph/c8b595d6901196db5e155c48f65b346615737ceb/data/developers.csv",
+  "source_commit": "c8b595d6901196db5e155c48f65b346615737ceb",
+  "retrieved": "2026-12-13",
+  "filter": "quarter = 2 and year in (2023, 2024, 2025, 2026); original row order and EU aggregate retained in snapshot",
+  "snapshot_sha256": "058781b1275ef95ec77b4b7fb358431e74b31eddc1175a36a95a4e30303c8aff"
+}

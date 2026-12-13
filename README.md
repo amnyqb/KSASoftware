@@ -40,7 +40,9 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 - [Technical talent and education](research/talent-and-education.md) — annual AI-related graduates and GCC ICT graduate shares, with charts, CSVs and reproduction code.
 
-- [Global top 20, Saudi rank history and regional peers](research/github-global-ranking.md) — Q2 account comparison.
+- [Global top 20, Saudi rank history and regional peers](research/github-global-ranking.md) — complete Q2 2023–2026 counts and growth comparisons.
+
+- [Saudi growth versus leading Arab countries](research/github-expanded-2026q2.md) — all 22 Arab League members, with a chart comparing the largest peers.
 
 - [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — preliminary seven-country snapshot, with [CSV inputs](data/preliminary/github_accounts.csv) and [Python calculation](analysis/github_density.py).
 - [Source-code sovereignty for the wider economy](research/source-code-sovereignty.md) — documented government initiatives and international verification queue.
@@ -52,7 +54,7 @@ The observatory is designed for continuous research. Weekly checks look for mate
 
 ## Data and methodology
 
-Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Every chart, including legacy assets in `charts/` and new assets in `images/`, must display exactly **KSA Software** as its standalone attribution. Keep the original data source separately credited inside each image; keep dates and other metadata separate from the attribution. Apply this rule to all chart generators. Use charts with visible values and concise interpretation; omit tables that repeat the same data, retaining tables only for detailed lookup or precise comparisons. Reproduce all five charts with `python analysis/plot_github_benchmark.py`, `python analysis/plot_talent.py`, and `python analysis/plot_rank_history.py`; run `python analysis/verify_charts.py` to verify branding and reproducibility. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
+Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Every chart, including legacy assets in `charts/` and new assets in `images/`, must display exactly **KSA Software** as its standalone attribution. Keep the original data source separately credited inside each image; keep dates and other metadata separate from the attribution. Apply this rule to all chart generators. Use charts with visible values and concise interpretation; omit tables that repeat the same data, retaining tables only for detailed lookup or precise comparisons. Reproduce the original five charts with `python analysis/plot_github_benchmark.py`, `python analysis/plot_talent.py`, and `python analysis/plot_rank_history.py`; run `python analysis/reproduce_global_rank.py` to rebuild the historical comparisons, `python analysis/plot_github_growth.py` to render the global and Arab growth comparisons, and `python analysis/verify_charts.py` plus `python analysis/verify_github_growth.py` to verify branding, calculations and reproducibility. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
 
 ## Funding
 
