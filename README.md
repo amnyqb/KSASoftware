@@ -2,7 +2,7 @@
 
 **An independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.**
 
-![Independent research](https://img.shields.io/badge/Independent_research-0366d6?style=flat-square) ![Public sources only](https://img.shields.io/badge/Public_sources_only-287d55?style=flat-square) ![Active observatory](https://img.shields.io/badge/Active_observatory-287d55?style=flat-square) ![No external funding](https://img.shields.io/badge/No_external_funding-64748b?style=flat-square)
+[![GitHub stars](https://img.shields.io/github/stars/amnyqb/KSASoftware?style=flat&logo=github)](https://github.com/amnyqb/KSASoftware/stargazers) [![Contributors](https://img.shields.io/github/contributors/amnyqb/KSASoftware?style=flat&logo=github)](https://github.com/amnyqb/KSASoftware/graphs/contributors) [![Research active](https://img.shields.io/badge/research-active-287d55?style=flat)](#research--trackers) [![Funding independent](https://img.shields.io/badge/funding-independent-64748b?style=flat)](#funding) [![Sponsorship inquiries welcome](https://img.shields.io/badge/sponsorship-inquiries_welcome-0366d6?style=flat)](#sponsorship) [![Update schedule weekly](https://img.shields.io/badge/update_schedule-weekly-0366d6?style=flat)](#latest-findings)
 
 [Research baseline](research/baseline.md) · [Contribute](https://github.com/amnyqb/KSASoftware/issues) · [Research protocol](AGENTS.md)
 
@@ -14,13 +14,13 @@ To develop an evidence-based understanding of Saudi Arabia’s software industry
 
 | Research area | Scope | Status |
 |---|---|---|
-| [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat-square) |
-| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
-| Software economics | Domestic output, exports and GDP contribution | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
-| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat-square) |
-| International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
+| [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) |
+| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
+| Software economics | Domestic output, exports and GDP contribution | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
+| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) |
+| International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) |
 
-Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat-square) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat-square) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat-square) documented and reviewed findings available.
+Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat) documented and reviewed findings available.
 
 ## Latest findings
 
@@ -38,9 +38,19 @@ Use public primary sources wherever possible; record definitions, reporting peri
 
 **Current sponsors: none.** Expressions of interest in supporting data collection, benchmarking and research publication are welcome. Any future arrangements must preserve editorial independence, disclose support and comply with applicable requirements. Sponsors will not control findings or conclusions. No donation or payment mechanism is currently established.
 
-## Contributing and contact
+## Community
 
-Researchers, developers and other interested readers are welcome to suggest public datasets, identify errors or propose research topics through [GitHub Issues](https://github.com/amnyqb/KSASoftware/issues). Sponsorship inquiries may be directed to the maintainer through GitHub; avoid posting sensitive information publicly.
+KSA Software welcomes researchers, developers, economists, students and anyone interested in understanding the Saudi software economy. Participate by suggesting public datasets, checking findings, reproducing analysis or contributing research through [GitHub Issues](https://github.com/amnyqb/KSASoftware/issues) and [pull requests](https://github.com/amnyqb/KSASoftware/pulls).
+
+### Contributors
+
+[![GitHub contributor avatars](https://contrib.rocks/image?repo=amnyqb/KSASoftware)](https://github.com/amnyqb/KSASoftware/graphs/contributors)
+
+The avatar panel reflects GitHub-recorded contributions. Research, data and review contributions outside GitHub may also be acknowledged with the contributor's consent. Organizations may be acknowledged by name or logo with permission; inclusion does not imply endorsement or sponsorship.
+
+### Contact
+
+Research suggestions and corrections are welcome through GitHub Issues. Sponsorship inquiries may be directed to the maintainer through GitHub; avoid posting sensitive information publicly.
 
 ## Disclaimer
 
