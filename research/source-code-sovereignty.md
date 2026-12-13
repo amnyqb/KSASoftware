@@ -1,5 +1,7 @@
 # Source-code sovereignty for the wider economy
 
+[Sortable table: download and open](../docs/tables.html).
+
 Scope: domestic code hosting accessible to private developers, inventors and firms; government-only software repositories are contextual evidence, not qualifying alternatives.
 
 ## Documented government initiatives

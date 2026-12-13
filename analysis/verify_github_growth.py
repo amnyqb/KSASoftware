@@ -52,12 +52,12 @@ for path,count in [('data/github-developers-2026q2.csv',55),('data/github-top20-
 for path in ['research/github-global-ranking.md','research/github-expanded-2026q2.md','research/github-developer-benchmark.md']:
     for line in (root/path).read_text().splitlines():
         cells=[x.strip().replace('**','') for x in line.split('|')[1:-1]]
-        if len(cells)==7 and len(cells[1])==2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in cells[1]):
+        if len(cells)>=7 and len(cells[1])==2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in cells[1]):
             code=''.join(chr(ord(c)-0x1F1E6+65) for c in cells[1])
             r=allrows[code]
             assert cells[3]==f"{int(r['developers_2026']):,}" and cells[4]==f"{int(r['developers_2023']):,}"
             assert cells[5]==f"+{float(r['growth_pct']):.1f}%"
-        elif len(cells)==7 and cells[0].isdigit():
+        elif len(cells)>=7 and cells[0].isdigit():
             r=next(r for r in read('data/github-arab-growth-2023-2026.csv') if r['economy']==cells[1])
             assert cells[2:6]==[f"{int(r['developers_2023']):,}",f"{int(r['developers_2026']):,}",f"{int(r['absolute_growth']):,}",f"+{float(r['growth_pct']):.1f}%"]
 arab=read('data/github-arab-growth-2023-2026.csv')
@@ -97,14 +97,63 @@ for name in ['data/github-growth-2023-2026.csv','data/github-developers-2026q2.c
 for path in ['research/github-global-ranking.md','research/github-developer-benchmark.md']:
     for line in (root/path).read_text().splitlines():
         c=[x.strip().replace('**','') for x in line.split('|')[1:-1]]
-        if len(c)==7 and len(c[1])==2 and all(0x1F1E6<=ord(x)<=0x1F1FF for x in c[1]):
+        if len(c)>=7 and len(c[1])==2 and all(0x1F1E6<=ord(x)<=0x1F1FF for x in c[1]):
             code=''.join(chr(ord(x)-0x1F1E6+65) for x in c[1])
             assert c[6]==f"{float(Decimal(lookup[code,'2026'])/population[code]):.1f}"
 for line in (root/'research/github-expanded-2026q2.md').read_text().splitlines():
     c=[x.strip() for x in line.split('|')[1:-1]]
-    if len(c)==7 and c[0].isdigit():
+    if len(c)>=7 and c[0].isdigit():
         r=next(r for r in arab if r['economy']==c[1])
         assert c[6]==f"{float(Decimal(lookup[r['iso2_code'],'2026'])/population[r['iso2_code']]):.1f}"
+# Rank independently by cross-multiplying raw integer counts and population units.
+rawpop={c: p*1000 for c,p in population.items()}
+arab_codes={r['iso2_code'] for r in arab}
+for path in ['data/github-growth-2023-2026.csv','data/github-developers-2026q2.csv','data/github-top20-2026q2.csv','data/github-arab-growth-2023-2026.csv']:
+    for r in read(path):
+        c=r['iso2_code'];n=lookup[c,'2026']
+        assert int(r['global_absolute_rank_2026'])==1+sum(v>n for (k,y),v in lookup.items() if y=='2026')
+        if c in rawpop:
+            expected=1+sum(Decimal(lookup[k,'2026'])*rawpop[c]>Decimal(n)*rawpop[k] for k in allrows if k in rawpop)
+            assert int(r['global_density_rank_2026'])==expected
+        else:assert r['global_density_rank_2026']==''
+        if c in arab_codes:
+            assert int(r['arab_absolute_rank_2026'])==1+sum(lookup[k,'2026']>n for k in arab_codes)
+            assert int(r['arab_density_rank_2026'])==1+sum(Decimal(lookup[k,'2026'])*rawpop[c]>Decimal(n)*rawpop[k] for k in arab_codes)
+        else:assert r['arab_absolute_rank_2026']==r['arab_density_rank_2026']==''
+for path in ['research/github-global-ranking.md','research/github-developer-benchmark.md']:
+    for line in (root/path).read_text().splitlines():
+        c=[x.strip().replace('**','') for x in line.split('|')[1:-1]]
+        if len(c)==11 and len(c[1])==2 and all(0x1F1E6<=ord(x)<=0x1F1FF for x in c[1]):
+            code=''.join(chr(ord(x)-0x1F1E6+65) for x in c[1]);r=allrows[code]
+            assert c[7:]==[r[k] or '—' for k in ['global_absolute_rank_2026','global_density_rank_2026','arab_absolute_rank_2026','arab_density_rank_2026']]
+for line in (root/'research/github-expanded-2026q2.md').read_text().splitlines():
+    c=[x.strip() for x in line.split('|')[1:-1]]
+    if len(c)==10 and c[0].isdigit():
+        r=next(r for r in arab if r['economy']==c[1])
+        assert c[7:]==[r[k] for k in ['global_absolute_rank_2026','global_density_rank_2026','arab_density_rank_2026']]
+sa=allrows['SA']
+assert [sa[k] for k in ['developers_2026','global_absolute_rank_2026','global_density_rank_2026','arab_absolute_rank_2026','arab_density_rank_2026']]==['1101603','36','96','2','5']
+for name in ['saudi-github-rankings.svg','github-arab-density.svg']:
+    labels=[''.join(t.itertext()) for t in ET.parse(root/'charts'/name).getroot().iter('{http://www.w3.org/2000/svg}text')]
+    if name.startswith('saudi'):
+        assert all(x in labels for x in ['1,101,603','31.3','#36 / 231','#96 / 229','#2 / 22','#5 / 22'])
+    else:
+        for r in arab:
+            assert f"#{r['arab_density_rank_2026']} {r['economy']}" in labels
+            assert f"{int(r['developers_2026']):,} developers" in labels
+            assert f"Global density #{r['global_density_rank_2026']} / 229" in labels
+density_svg=ET.parse(root/'charts/github-arab-density.svg').getroot()
+bars=list(density_svg.iter('{http://www.w3.org/2000/svg}rect'))[1:]
+assert len(bars)==44
+ordered=sorted(arab,key=lambda r:Decimal(r['developers_2026'])/Decimal(r['population_2026']),reverse=True)
+for i,r in enumerate(ordered):
+    a,b=bars[2*i:2*i+2]
+    assert a.attrib['x']=='300' and b.attrib['x']=='840' and a.attrib['y']==b.attrib['y']
+    expected_density=Decimal(lookup[r['iso2_code'],'2026'])/population[r['iso2_code']]
+    assert abs(Decimal(a.attrib['width'])-expected_density*400/70)<Decimal('0.01')
+    assert abs(Decimal(b.attrib['width'])-Decimal(lookup[r['iso2_code'],'2026'])*380/2000000)<Decimal('0.01')
+print('PASS aligned density/absolute bar pairs and independent zero-based scale calculations')
+print('PASS all global/Arab ranks, report ranking cells and chart totals/ranks')
 print('PASS normalization units, joins, all exported densities and every report density cell')
 outputs=['research/github-developer-benchmark.md','data/github-growth-2023-2026.csv','data/github-developers-2026q2.csv','data/github-top20-2026q2.csv','data/github-arab-growth-2023-2026.csv','research/github-global-ranking.md','research/github-expanded-2026q2.md','research/github-developer-benchmark.md']
 with tempfile.TemporaryDirectory() as tmp:

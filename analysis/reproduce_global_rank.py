@@ -40,7 +40,7 @@ text = p.read_text()
 lines = []
 for line in text.splitlines():
     cells = [c.strip() for c in line.split('|')[1:-1]]
-    if len(cells) == 7 and len(cells[1]) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in cells[1]):
+    if len(cells) >= 7 and len(cells[1]) == 2 and all(0x1F1E6 <= ord(c) <= 0x1F1FF for c in cells[1]):
         code = ''.join(chr(ord(c)-0x1F1E6+65) for c in cells[1])
         item = comparison[code]
         assert int(cells[3].replace('*','').replace(',','')) == item['developers_2026']
@@ -57,7 +57,7 @@ top = read('data/github-top20-2026q2.csv')
 name_to_code = {}
 for line in text.splitlines():
     c = [v.strip().replace('**','') for v in line.split('|')[1:-1]]
-    if len(c) == 7 and len(c[1]) == 2 and all(0x1F1E6 <= ord(x) <= 0x1F1FF for x in c[1]):
+    if len(c) >= 7 and len(c[1]) == 2 and all(0x1F1E6 <= ord(x) <= 0x1F1FF for x in c[1]):
         name_to_code[c[2]] = ''.join(chr(ord(x)-0x1F1E6+65) for x in c[1])
 for row in top:
     code = name_to_code[row['economy']]
