@@ -38,6 +38,8 @@ See the [detailed research roadmap](research/roadmap.md) for definitions, propos
 
 ## Latest findings
 
+- [Technical talent and education](research/talent-and-education.md) — annual AI-related graduates and GCC ICT graduate shares, with charts, CSVs and reproduction code.
+
 - [Global top 20, Saudi rank history and regional peers](research/github-global-ranking.md) — Q2 account comparison.
 
 - [GitHub developer activity and population-normalized benchmark](research/github-developer-benchmark.md) — preliminary seven-country snapshot, with [CSV inputs](data/preliminary/github_accounts.csv) and [Python calculation](analysis/github_density.py).
@@ -50,7 +52,7 @@ The observatory is designed for continuous research. Weekly checks look for mate
 
 ## Data and methodology
 
-Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets, analysis scripts and dependencies for quantitative charts. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
+Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets in `data/`, chart-generation scripts in `analysis/`, and rendered SVG images in `images/` for new quantitative charts. Credit KSA Software Research Observatory and identify the underlying data source inside each image. Existing `charts/` assets remain available. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
 
 ## Funding
 
