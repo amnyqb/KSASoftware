@@ -18,9 +18,15 @@ The project tracks the development of technical talent, software creation, entre
 
 ## Disclaimer
 
-This is independent research conducted in a personal capacity. It does not represent the views or official positions of any employer, government entity or other institution.
+This is independent research conducted in a personal capacity. The project is currently unsponsored and receives no external funding. It does not represent the views or official positions of any employer, government entity or other institution.
 
 The project uses publicly available information only. No confidential, proprietary non-public, employer-internal or government-internal information is used or published. Findings are analytical and informational, not official statistics or policy positions. Preliminary findings may be revised as new evidence becomes available.
+
+## Support independent research
+
+We welcome expressions of interest from individuals, foundations, research institutions and businesses interested in supporting this open research initiative. Potential support could help expand data collection, international benchmarking and publication of reproducible analysis.
+
+Any future funding or sponsorship will be publicly disclosed, subject to applicable requirements, and must preserve editorial independence. Supporters will not determine research conclusions. Interested parties may contact the project maintainer through GitHub. No donation mechanism is currently established.
 
 ## Research methodology
 
