@@ -13,7 +13,7 @@ Same-quarter comparison, Q2 2023–2026. Source: [GitHub Innovation Graph develo
 
 Saudi accounts grew 143.6% from Q2 2023 to Q2 2026; rank improved three places.
 
-## Top 20 economies plus Saudi Arabia, Q2 2026
+## Global top 20 plus Saudi Arabia, Q2 2026
 
 | Rank | Economy | Accounts |
 |---:|---|---:|
@@ -37,6 +37,29 @@ Saudi accounts grew 143.6% from Q2 2023 to Q2 2026; rank improved three places.
 | 18 | Pakistan | 2,786,507 |
 | 19 | Turkey | 2,748,151 |
 | 20 | Australia | 2,570,949 |
-| 36 | Saudi Arabia | 1,101,603 |
+| **36** | **🇸🇦 Saudi Arabia** | **1,101,603** |
+
+## Middle East and North Africa — selected economies, Q2 2026
+
+Sorted by absolute account count. These are regional comparison positions within the listed economies, not global ranks. Turkey is already in the global top 20.
+
+| Position in selection | Economy | Accounts | Ref. |
+|---:|---|---:|---|
+| 1 | Türkiye | 2,748,151 | [1] |
+| 2 | Egypt | 1,796,799 | [1] |
+| **3** | **🇸🇦 Saudi Arabia** | **1,101,603** | [1] |
+| 4 | Morocco | 996,646 | [1] |
+| 5 | United Arab Emirates | 732,839 | [1] |
+| 6 | Algeria | 652,936 | [1] |
+| 7 | Iraq | 505,765 | [1] |
+| 8 | Tunisia | 455,987 | [1] |
+| 9 | Jordan | 271,015 | [1] |
+| 10 | Lebanon | 179,345 | [1] |
+| 11 | Kuwait | 125,001 | [1] |
+| 12 | Qatar | 121,584 | [1] |
+| 13 | Oman | 107,815 | [1] |
+| 14 | Bahrain | 68,372 | [1] |
+
+[1]: [Committed Q2 2026 selected-economy dataset](../data/github-developers-2026q2.csv), attributed to GitHub Innovation Graph. This selection is not an exhaustive regional ranking; additional economies require verification.
 
 [Historical CSV](../data/saudi-github-rank-history.csv) · [Top 20 CSV](../data/github-top20-2026q2.csv) · [Ranking reproduction script](../analysis/reproduce_global_rank.py). The script fetches the live dataset and may reflect subsequent source revisions. Chart generated separately; chart generator pending. Population-normalized global rankings require a matched population dataset and are not claimed here.
