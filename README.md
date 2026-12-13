@@ -4,7 +4,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/amnyqb/KSASoftware?style=flat&logo=github)](https://github.com/amnyqb/KSASoftware/stargazers) [![Contributors](https://img.shields.io/github/contributors/amnyqb/KSASoftware?style=flat&logo=github)](https://github.com/amnyqb/KSASoftware/graphs/contributors) [![Research active](https://img.shields.io/badge/research-active-287d55?style=flat)](#research--trackers) [![Funding independent](https://img.shields.io/badge/funding-independent-64748b?style=flat)](#funding) [![Sponsorship inquiries welcome](https://img.shields.io/badge/sponsorship-inquiries_welcome-0366d6?style=flat)](#sponsorship) [![Update schedule weekly](https://img.shields.io/badge/update_schedule-weekly-0366d6?style=flat)](#latest-findings)
 
-[Research baseline](research/baseline.md) · [Contribute](https://github.com/amnyqb/KSASoftware/issues) · [Research protocol](AGENTS.md)
+[Research baseline](research/baseline.md) · [Research roadmap](research/roadmap.md) · [Contribute](https://github.com/amnyqb/KSASoftware/issues) · [Research protocol](AGENTS.md)
 
 ## Project objective
 
@@ -22,9 +22,27 @@ To develop an evidence-based understanding of Saudi Arabia’s software industry
 
 Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat) documented and reviewed findings available.
 
+## Research roadmap
+
+Our research follows the progression from **technical talent → software creation → domestic enterprises and IP → economic contribution**. International benchmarking and software sovereignty are cross-cutting themes, not assumed causes of competitiveness.
+
+| Indicator | What we measure |
+|---|---|
+| Technical talent | Annual computing and AI-related graduates, growth and graduates per capita |
+| Developer activity | GitHub accounts, code activity, growth and accounts per 1,000 residents |
+| Software companies | Saudi product companies, startups, disclosed unicorn valuations and international expansion |
+| Economic contribution | Software value added, exports and GDP contribution, where comparable |
+| Sovereignty | Publicly accessible domestic code hosting, ownership and documented government support |
+
+See the [detailed research roadmap](research/roadmap.md) for definitions, proposed sources, country coverage and the publishing sequence.
+
 ## Latest findings
 
 See the [initial research baseline](research/baseline.md) for evidence, limitations and open questions. The observatory is being developed incrementally; no comprehensive country ranking or causal conclusion has yet been established.
+
+## Update policy
+
+The observatory is designed for continuous research. Weekly checks look for material new evidence; statistics are updated according to their original publication cycles. Each research release will retain source dates, definitions and revision history. The first scheduled automated check has not yet run.
 
 ## Data and methodology
 
