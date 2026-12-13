@@ -6,65 +6,65 @@
 
 ## Expanded comparison — Q2 2026
 
-**Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count. Source: [1](#references), applicable to all rows.
+**Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count. Source: [1](#references), applicable to all rows. Both years refer to Q2. Growth = (2026 / 2023 − 1) × 100. Density uses the 2026 population estimates in [3](#references) and the same-quarter 2026 numerator; available denominators are preliminary. A dash means data not yet integrated, not zero.
 
-| Rank | Economy | Accounts |
-|---:|---|---:|
-| 1 | United States | 35,064,239 |
-| 2 | India | 29,013,416 |
-| 3 | China | 11,811,657 |
-| 4 | Brazil | 9,110,073 |
-| 5 | Japan | 6,235,551 |
-| 6 | United Kingdom | 5,953,889 |
-| 7 | Indonesia | 5,752,869 |
-| 8 | Germany | 5,749,724 |
-| 9 | Russia | 4,896,508 |
-| 10 | France | 4,380,952 |
-| 11 | Canada | 4,266,468 |
-| 12 | South Korea | 3,500,099 |
-| 13 | Spain | 3,054,326 |
-| 14 | Türkiye | 2,748,151 |
-| 15 | Australia | 2,570,949 |
-| 16 | Singapore | 2,527,680 |
-| 17 | Netherlands | 2,397,171 |
-| 18 | Poland | 2,228,032 |
-| 19 | Italy | 2,168,830 |
-| 20 | Egypt | 1,796,799 |
-| 21 | Malaysia | 1,257,073 |
-| 22 | Sweden | 1,103,095 |
-| **23** | **🇸🇦 Saudi Arabia** | **1,101,603** |
-| 24 | Morocco | 996,646 |
-| 25 | Romania | 867,978 |
-| 26 | Switzerland | 853,115 |
-| 27 | Belgium | 806,986 |
-| 28 | Portugal | 804,546 |
-| 29 | United Arab Emirates | 732,839 |
-| 30 | Austria | 663,325 |
-| 31 | Czechia | 657,897 |
-| 32 | Algeria | 652,936 |
-| 33 | Finland | 589,053 |
-| 34 | Denmark | 578,859 |
-| 35 | Norway | 547,499 |
-| 36 | Ireland | 522,640 |
-| 37 | Iraq | 505,765 |
-| 38 | Hungary | 493,182 |
-| 39 | Tunisia | 455,987 |
-| 40 | Greece | 420,322 |
-| 41 | Jordan | 271,015 |
-| 42 | Lebanon | 179,345 |
-| 43 | Yemen | 164,027 |
-| 44 | Kuwait | 125,001 |
-| 45 | Palestine | 122,905 |
-| 46 | Qatar | 121,584 |
-| 47 | Oman | 107,815 |
-| 48 | Libya | 83,763 |
-| 49 | Somalia | 81,655 |
-| 50 | Syria | 77,767 |
-| 51 | Bahrain | 68,372 |
-| 52 | Sudan | 55,190 |
-| 53 | Mauritania | 18,594 |
-| 54 | Djibouti | 6,520 |
-| 55 | Comoros | 1,363 |
+| Rank | Flag | Economy | 2026 | 2023 | Growth (%) | Per 1,000 residents |
+|---:|:---:|---|---:|---:|---:|---:|
+| 1 | 🇺🇸 | United States | 35,064,239 | — | — | — |
+| 2 | 🇮🇳 | India | 29,013,416 | — | — | 19.6 |
+| 3 | 🇨🇳 | China | 11,811,657 | — | — | 8.4 |
+| 4 | 🇧🇷 | Brazil | 9,110,073 | — | — | — |
+| 5 | 🇯🇵 | Japan | 6,235,551 | — | — | 50.9 |
+| 6 | 🇬🇧 | United Kingdom | 5,953,889 | — | — | — |
+| 7 | 🇮🇩 | Indonesia | 5,752,869 | — | — | 20.0 |
+| 8 | 🇩🇪 | Germany | 5,749,724 | — | — | 68.7 |
+| 9 | 🇷🇺 | Russia | 4,896,508 | — | — | 34.1 |
+| 10 | 🇫🇷 | France | 4,380,952 | — | — | — |
+| 11 | 🇨🇦 | Canada | 4,266,468 | — | — | — |
+| 12 | 🇰🇷 | South Korea | 3,500,099 | — | — | — |
+| 13 | 🇪🇸 | Spain | 3,054,326 | — | — | — |
+| 14 | 🇹🇷 | Türkiye | 2,748,151 | — | — | — |
+| 15 | 🇦🇺 | Australia | 2,570,949 | — | — | — |
+| 16 | 🇸🇬 | Singapore | 2,527,680 | — | — | — |
+| 17 | 🇳🇱 | Netherlands | 2,397,171 | — | — | — |
+| 18 | 🇵🇱 | Poland | 2,228,032 | — | — | — |
+| 19 | 🇮🇹 | Italy | 2,168,830 | — | — | — |
+| 20 | 🇪🇬 | Egypt | 1,796,799 | — | — | — |
+| 21 | 🇲🇾 | Malaysia | 1,257,073 | — | — | — |
+| 22 | 🇸🇪 | Sweden | 1,103,095 | — | — | — |
+| **23** | 🇸🇦 | **Saudi Arabia** | **1,101,603** | **452,266** | **↑ 143.6%** | **31.3** |
+| 24 | 🇲🇦 | Morocco | 996,646 | — | — | — |
+| 25 | 🇷🇴 | Romania | 867,978 | — | — | — |
+| 26 | 🇨🇭 | Switzerland | 853,115 | — | — | — |
+| 27 | 🇧🇪 | Belgium | 806,986 | — | — | — |
+| 28 | 🇵🇹 | Portugal | 804,546 | — | — | — |
+| 29 | 🇦🇪 | United Arab Emirates | 732,839 | — | — | — |
+| 30 | 🇦🇹 | Austria | 663,325 | — | — | — |
+| 31 | 🇨🇿 | Czechia | 657,897 | — | — | — |
+| 32 | 🇩🇿 | Algeria | 652,936 | — | — | — |
+| 33 | 🇫🇮 | Finland | 589,053 | — | — | — |
+| 34 | 🇩🇰 | Denmark | 578,859 | — | — | — |
+| 35 | 🇳🇴 | Norway | 547,499 | — | — | — |
+| 36 | 🇮🇪 | Ireland | 522,640 | — | — | — |
+| 37 | 🇮🇶 | Iraq | 505,765 | — | — | — |
+| 38 | 🇭🇺 | Hungary | 493,182 | — | — | — |
+| 39 | 🇹🇳 | Tunisia | 455,987 | — | — | — |
+| 40 | 🇬🇷 | Greece | 420,322 | — | — | — |
+| 41 | 🇯🇴 | Jordan | 271,015 | — | — | — |
+| 42 | 🇱🇧 | Lebanon | 179,345 | — | — | — |
+| 43 | 🇾🇪 | Yemen | 164,027 | — | — | — |
+| 44 | 🇰🇼 | Kuwait | 125,001 | — | — | — |
+| 45 | 🇵🇸 | Palestine | 122,905 | — | — | — |
+| 46 | 🇶🇦 | Qatar | 121,584 | — | — | — |
+| 47 | 🇴🇲 | Oman | 107,815 | — | — | — |
+| 48 | 🇱🇾 | Libya | 83,763 | — | — | — |
+| 49 | 🇸🇴 | Somalia | 81,655 | — | — | — |
+| 50 | 🇸🇾 | Syria | 77,767 | — | — | — |
+| 51 | 🇧🇭 | Bahrain | 68,372 | — | — | — |
+| 52 | 🇸🇩 | Sudan | 55,190 | — | — | — |
+| 53 | 🇲🇷 | Mauritania | 18,594 | — | — | — |
+| 54 | 🇩🇯 | Djibouti | 6,520 | — | — | — |
+| 55 | 🇰🇲 | Comoros | 1,363 | — | — | — |
 
 [Input CSV](../data/github-developers-2026q2.csv) · [Worldwide ranking and historical comparison](github-global-ranking.md)
 
