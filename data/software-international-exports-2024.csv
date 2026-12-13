@@ -1,0 +1,9 @@
+iso3,country,year,scope,value_current_usd,gdp_current_usd,population,percent_of_gdp,usd_per_resident,source_ids
+SAU,Saudi Arabia,2024,ICT service exports (BoP); includes telecom and information services,2166288253.6,1254140800000,35300280,0.172731,61.367452,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+IND,India,2024,ICT service exports (BoP); includes telecom and information services,177745449130.557,3760813470500.86,1450935791,4.726250,122.504008,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+IRL,Ireland,2024,ICT service exports (BoP); includes telecom and information services,304681844435.647,609157459747.205,5395790,50.016927,56466.586809,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+ISR,Israel,2024,ICT service exports (BoP); includes telecom and information services,51808100000,542284494490.778,10002200,9.553675,5179.670472,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+GBR,United Kingdom,2024,ICT service exports (BoP); includes telecom and information services,59890153451.3341,3695539513534.15,69281000,1.620606,864.452786,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+USA,United States,2024,ICT service exports (BoP); includes telecom and information services,89876000000,29298013000000,340003797,0.306765,264.338224,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+EST,Estonia,2024,ICT service exports (BoP); includes telecom and information services,3560916549.03578,43130419829.35,1372341,8.256160,2594.775314,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP
+ARE,United Arab Emirates,2024,ICT service exports (BoP); includes telecom and information services,8315643294.75833,552324919095.872,10986400,1.505571,756.903380,WDI_ICT_EXPORTS;WDI_GDP;WDI_POP

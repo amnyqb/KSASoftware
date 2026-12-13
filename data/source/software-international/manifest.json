@@ -1,0 +1,30 @@
+[
+  {
+    "file": "wb-ict-exports-2024.json",
+    "url": "https://api.worldbank.org/v2/country/SAU;IND;IRL;ISR;GBR;USA;EST;ARE/indicator/BX.GSR.CCIS.CD?date=2024&format=json&per_page=100",
+    "retrieved": "2026-12-13",
+    "sha256": "004502ed1d9ff4ac65598f024632b61e386b49d347bfbb11a4d3428c403a41bf",
+    "license": "World Bank WDI CC BY 4.0"
+  },
+  {
+    "file": "wb-SP.POP.TOTL.json",
+    "url": "https://api.worldbank.org/v2/country/SAU;IND;IRL;ISR;GBR;USA;EST;ARE/indicator/SP.POP.TOTL?date=2020:2024&format=json&per_page=1000",
+    "retrieved": "2026-12-13",
+    "sha256": "45675c3bf0edbfab1d83028745d0567fc29a7e8b4f3a5872cfed3204a8648dec",
+    "license": "World Bank WDI CC BY 4.0"
+  },
+  {
+    "file": "wb-NY.GDP.MKTP.CD.json",
+    "url": "https://api.worldbank.org/v2/country/SAU;IND;IRL;ISR;GBR;USA;EST;ARE/indicator/NY.GDP.MKTP.CD?date=2020:2024&format=json&per_page=1000",
+    "retrieved": "2026-12-13",
+    "sha256": "050ff6b8dd587109fd0ea42ee68136cec598461b87ba5b692576a1eaf5715fe8",
+    "license": "World Bank WDI CC BY 4.0"
+  },
+  {
+    "file": "wb-it-value-added-2020.json",
+    "url": "https://public.flourish.studio/visualisation/16466800/visualisation.json",
+    "retrieved": "2026-12-13",
+    "sha256": "7e2223ae8df97c203b7fb0943fdcd71fe382c9e09e24ed668ce35af7f8617297",
+    "license": "World Bank Digital Progress and Trends Report 2023 CC BY 3.0 IGO; selected chart observations"
+  }
+]

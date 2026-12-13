@@ -37,3 +37,7 @@ Prioritize repeatable products around demonstrated customer needs rather than as
 To estimate an achievable contribution, obtain software-relevant activity-level GVA and intermediate consumption; separate software publishing from programming/consulting; distinguish products, services and resale; match business-employment data; and collect foreign-customer revenue and IP ownership. Track domestic GVA, export receipts, recurring revenue, R&D, employee compensation and repeat overseas customers. No employment multiplier, 2030 software-GDP forecast or implied causal effect of GitHub growth is claimed.
 
 See [software and services exports](software-exports.md), [public code infrastructure](source-code-sovereignty.md), and [source definitions](../data/research-sources.csv).
+
+## Matched international comparison
+
+See the [Saudi and selected leading examples benchmark](software-international-benchmark.md) for same-year 2024 ICT service exports and separately scoped historical 2020 IT-services value added, with absolute totals, GDP and population normalization. The export series includes telecom; historical IT value added is not a current software-only GDP estimate.

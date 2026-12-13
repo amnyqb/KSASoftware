@@ -1,0 +1,79 @@
+{
+  "title": "IT services value added and input intensity",
+  "published_at": "2024-01-16T15:54:02.403Z",
+  "source": "World Bank Digital Progress and Trends Report 2023; official interactive chart",
+  "columns": [
+    "Region",
+    "Region",
+    "Country name",
+    "GDP (current US$)",
+    "Year",
+    "IT services value added (mn USD)",
+    "IT Services Input Intensity"
+  ],
+  "rows": [
+    [
+      "Europe and Central Asia",
+      "Europe and Central Asia",
+      "Estonia",
+      "31",
+      "2020",
+      "1497",
+      "4.84"
+    ],
+    [
+      "Europe and Central Asia",
+      "Europe and Central Asia",
+      "United Kingdom",
+      "2705",
+      "2020",
+      "80542",
+      "2.51"
+    ],
+    [
+      "South Asia",
+      "South Asia",
+      "India",
+      "2672",
+      "2020",
+      "117436",
+      "1.04"
+    ],
+    [
+      "Europe and Central Asia",
+      "Europe and Central Asia",
+      "Ireland",
+      "426",
+      "2020",
+      "31086",
+      "3.83"
+    ],
+    [
+      "Middle East and North Africa",
+      "Middle East and North Africa",
+      "Israel",
+      "413",
+      "2020",
+      "26642",
+      "3.07"
+    ],
+    [
+      "Middle East and North Africa",
+      "Middle East and North Africa",
+      "Saudi Arabia",
+      "734",
+      "2020",
+      "1731",
+      "0.76"
+    ],
+    [
+      "North America",
+      "North America",
+      "United States",
+      "21060",
+      "2020",
+      "674549",
+      "3.23"
+    ]
+  ]
+}

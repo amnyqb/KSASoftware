@@ -13,6 +13,7 @@ generators = {
     "plot_talent.py": {"images/ai-related-graduates.svg", "images/gcc-ict-graduates.svg"},
     "plot_github_growth.py": {"charts/github-top20-growth.svg", "charts/github-arab-growth.svg"},
     "plot_github_rankings.py": {"charts/saudi-github-rankings.svg", "charts/github-arab-density.svg"},
+    "plot_software_international.py": {"images/software-international-exports.svg", "images/software-international-value-added.svg"},
     "plot_software_economy.py": {"charts/software-gdp-scale.svg", "charts/software-related-services-trade.svg"},
     "plot_rank_history.py": {"charts/saudi-rank-history.svg"},
 }

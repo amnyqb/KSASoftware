@@ -1,0 +1,8 @@
+iso3,country,year,scope,value_current_usd,gdp_current_usd,population,percent_of_gdp,usd_per_resident,source_ids
+SAU,Saudi Arabia,2020,IT services value added; historical World Bank ICTD estimate,1731000000,767951200000,31552510,0.225405,54.860929,WB_IT_VA;WDI_GDP;WDI_POP
+IND,India,2020,IT services value added; historical World Bank ICTD estimate,117436000000,2674851578587.27,1402617695,4.390374,83.726307,WB_IT_VA;WDI_GDP;WDI_POP
+IRL,Ireland,2020,IT services value added; historical World Bank ICTD estimate,31086000000,436009027818.948,5039747,7.129669,6168.166775,WB_IT_VA;WDI_GDP;WDI_POP
+ISR,Israel,2020,IT services value added; historical World Bank ICTD estimate,26642000000,410908899711.272,9215100,6.483676,2891.124350,WB_IT_VA;WDI_GDP;WDI_POP
+GBR,United Kingdom,2020,IT services value added; historical World Bank ICTD estimate,80542000000,2724001478304.59,66740000,2.956753,1206.802517,WB_IT_VA;WDI_GDP;WDI_POP
+USA,United States,2020,IT services value added; historical World Bank ICTD estimate,674549000000,21375281000000,331578104,3.155743,2034.359301,WB_IT_VA;WDI_GDP;WDI_POP
+EST,Estonia,2020,IT services value added; historical World Bank ICTD estimate,1497000000,31820771493.8974,1329522,4.704474,1125.968581,WB_IT_VA;WDI_GDP;WDI_POP

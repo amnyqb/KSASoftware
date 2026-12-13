@@ -31,3 +31,7 @@ Measure receipts from non-resident customers for software subscriptions, softwar
 - Use export-promotion and cluster programmes to support customer discovery, reference projects and distribution. Trade-fair attendance, funding and memoranda of understanding are not realized exports.
 
 The next measurement priority is a consistent annual Saudi computer-services series plus a business survey splitting product licences, SaaS, engineering/BPO, resale and overseas-affiliate sales. Track geography, contract value actually earned, renewals and domestic value capture. No pure-software export total or numerical Saudi export forecast is invented here.
+
+## Matched international comparison
+
+See the [Saudi and selected leading examples benchmark](software-international-benchmark.md) for same-year 2024 ICT service exports and separately scoped historical 2020 IT-services value added, with absolute totals, GDP and population normalization. The export series includes telecom; historical IT value added is not a current software-only GDP estimate.
