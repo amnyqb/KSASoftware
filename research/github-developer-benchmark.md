@@ -1,5 +1,9 @@
 # GitHub developer activity and population-normalized penetration
 
+**Data period:** Q2 2026 (quarter ending 30 June 2026) for the same-quarter comparison. **Source:** GitHub Innovation Graph. **Last reviewed:** 13 December 2026.
+
+**Update and coverage notes:** Innovation Graph publishes quarterly, generally with a reporting lag. The observatory checks for new releases weekly and updates figures when new source data is available. Developer counts describe accounts contributing public activity under GitHub’s methodology, not all registered accounts, all private development, or a census of professional developers. Geographic attribution is not nationality. Historical or exploratory figures with different periods are explicitly identified below.
+
 ## Expanded comparison — Q2 2026
 
 **Saudi Arabia: 1,101,603 accounts, 23rd among the 55 selected economies.** This is a selected-economy rank, not a worldwide rank. The comparison includes all 22 Arab League members, European economies and Asian peers. Sorted by absolute account count. Source: [1](#references), applicable to all rows.
