@@ -2,6 +2,10 @@
 
 **An independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.**
 
+![Independent research](https://img.shields.io/badge/Independent_research-0366d6?style=flat-square) ![Public sources only](https://img.shields.io/badge/Public_sources_only-287d55?style=flat-square) ![Active observatory](https://img.shields.io/badge/Active_observatory-287d55?style=flat-square) ![No external funding](https://img.shields.io/badge/No_external_funding-64748b?style=flat-square)
+
+[Research baseline](research/baseline.md) · [Contribute](https://github.com/amnyqb/KSASoftware/issues) · [Research protocol](AGENTS.md)
+
 ## Project objective
 
 To develop an evidence-based understanding of Saudi Arabia’s software industry, its evolving capabilities and international competitiveness, and its potential contribution to economic diversification.
@@ -10,11 +14,13 @@ To develop an evidence-based understanding of Saudi Arabia’s software industry
 
 | Research area | Scope | Status |
 |---|---|---|
-| [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | Initial evidence |
-| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | Planned |
-| Software economics | Domestic output, exports and GDP contribution | Planned |
-| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | Initial research |
-| International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | Planned |
+| [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat-square) |
+| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
+| Software economics | Domestic output, exports and GDP contribution | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
+| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat-square) |
+| International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) |
+
+Status guide: ![Planned](https://img.shields.io/badge/Planned-64748b?style=flat-square) not started · ![In progress](https://img.shields.io/badge/In_progress-0366d6?style=flat-square) research underway · ![Preliminary evidence](https://img.shields.io/badge/Preliminary_evidence-d97706?style=flat-square) findings require further validation · ![Published](https://img.shields.io/badge/Published-287d55?style=flat-square) documented and reviewed findings available.
 
 ## Latest findings
 
