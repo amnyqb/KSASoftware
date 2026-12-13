@@ -1,37 +1,49 @@
 # KSA Software
 
-An independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.
+**An independent, living research observatory on Saudi Arabia’s software economy and international competitiveness.**
 
 ## Project objective
 
 To develop an evidence-based understanding of Saudi Arabia’s software industry, its evolving capabilities and international competitiveness, and its potential contribution to economic diversification.
 
-The project tracks the development of technical talent, software creation, entrepreneurship and domestically owned intellectual property. It benchmarks Saudi Arabia against international peers, examines opportunities and constraints, and investigates the role of software sovereignty in supporting a competitive domestic software economy.
+## Research & trackers
 
-## Trackers
+| Research area | Scope | Status |
+|---|---|---|
+| [Developer activity and talent](research/baseline.md) | Developer density, computing and AI graduates | Initial evidence |
+| Software companies and unicorns | Domestic products, entrepreneurship, funding and international expansion | Planned |
+| Software economics | Domestic output, exports and GDP contribution | Planned |
+| Software sovereignty | Domestic code hosting for citizens and businesses, IP ownership and government response | Initial research |
+| International competitiveness | GCC, G7, India and selected Asian peers; China studied separately | Planned |
 
-- [Developer activity and talent](research/baseline.md)
-- Software companies, startups and unicorns
-- Software output, exports and GDP contribution
-- Public-facing domestic code hosting and government support
-- International benchmarking: GCC, G7, India, Singapore, Malaysia, Indonesia, South Korea and Turkey; China as a separate case study with sensitivity checks.
+## Latest findings
+
+See the [initial research baseline](research/baseline.md) for evidence, limitations and open questions. The observatory is being developed incrementally; no comprehensive country ranking or causal conclusion has yet been established.
+
+## Data and methodology
+
+Use public primary sources wherever possible; record definitions, reporting periods and retrieval dates. Separate facts, estimates and hypotheses. Preserve permitted datasets, analysis scripts and dependencies for quantitative charts. Where redistribution is restricted, provide source links and retrieval instructions. Publish corrections and contradictory evidence transparently.
+
+## Funding
+
+**Current status: no external funding.** The project is independently initiated and maintained. No external research grants or funding have been received.
+
+## Sponsorship
+
+**Current sponsors: none.** Expressions of interest in supporting data collection, benchmarking and research publication are welcome. Any future arrangements must preserve editorial independence, disclose support and comply with applicable requirements. Sponsors will not control findings or conclusions. No donation or payment mechanism is currently established.
+
+## Contributing and contact
+
+Researchers, developers and other interested readers are welcome to suggest public datasets, identify errors or propose research topics through [GitHub Issues](https://github.com/amnyqb/KSASoftware/issues). Sponsorship inquiries may be directed to the maintainer through GitHub; avoid posting sensitive information publicly.
 
 ## Disclaimer
 
-This is independent research conducted in a personal capacity. The project is currently unsponsored and receives no external funding. It does not represent the views or official positions of any employer, government entity or other institution.
+This is independent research conducted in a personal capacity. It does not represent the views or official positions of any employer, government entity or institution. Only publicly available information is used; no confidential, proprietary non-public or internal institutional information is used or published. Findings are informational and may be revised as new evidence becomes available.
 
-The project uses publicly available information only. No confidential, proprietary non-public, employer-internal or government-internal information is used or published. Findings are analytical and informational, not official statistics or policy positions. Preliminary findings may be revised as new evidence becomes available.
+## Citation and licensing
 
-## Support independent research
+Please cite KSA Software, the relevant report title, its date and a stable GitHub commit or release URL. A formal research license is pending; third-party material remains subject to its original terms.
 
-We welcome expressions of interest from individuals, foundations, research institutions and businesses interested in supporting this open research initiative. Potential support could help expand data collection, international benchmarking and publication of reproducible analysis.
+[Research maintenance protocol](AGENTS.md)
 
-Any future funding or sponsorship will be publicly disclosed, subject to applicable requirements, and must preserve editorial independence. Supporters will not determine research conclusions. Interested parties may contact the project maintainer through GitHub. No donation mechanism is currently established.
-
-## Research methodology
-
-Distinguish verified observations, estimates and hypotheses. Record sources, reporting periods, definitions and retrieval dates. Preserve permitted datasets and analysis scripts for each quantitative chart; link restricted data rather than republishing it. Correct errors transparently. Do not infer causation from correlation. Publish evidence regardless of whether it supports the original hypothesis.
-
-[Initial evidence and open questions](research/baseline.md) | [Research maintenance protocol](AGENTS.md)
-
-Status: initial baseline, 13 December 2026. No comprehensive country ranking or causal conclusion yet.
+**Last updated:** 13 December 2026.
