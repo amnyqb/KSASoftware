@@ -1,5 +1,6 @@
 """Verify source coverage, quantitative scope, scenario arithmetic and new chart values."""
 import csv
+from datetime import date
 from decimal import Decimal
 from pathlib import Path
 import re
@@ -14,7 +15,7 @@ def read(name):
 sources=read('data/research-sources.csv');lookup={r['source_id']:r for r in sources}
 assert len(lookup)==len(sources)
 for r in sources:
-    assert r['url'].startswith('https://') and r['retrieved']=='2026-12-13'
+    assert r['url'].startswith('https://') and date.fromisoformat(r['retrieved']).isoformat()==r['retrieved']
     assert r['publisher'] and r['period'] and r['scope']
 platforms=read('data/source-code-platforms.csv')
 assert len(platforms)==12

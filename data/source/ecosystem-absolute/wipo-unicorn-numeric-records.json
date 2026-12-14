@@ -1,0 +1,8612 @@
+[
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,24",
+    "RANK": "48",
+    "WORLD_RANK": "1316"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "1",
+    "RANK": "5",
+    "WORLD_RANK": "1636"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,3",
+    "RANK": "228",
+    "WORLD_RANK": "393"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "557",
+    "WORLD_RANK": "1042"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,250000017",
+    "RANK": "667",
+    "WORLD_RANK": "1290"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1737",
+    "RANK": "731",
+    "WORLD_RANK": "1408"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,5",
+    "RANK": "37",
+    "WORLD_RANK": "1003"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "598",
+    "WORLD_RANK": "1158"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,1",
+    "RANK": "67",
+    "WORLD_RANK": "1492"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,740999945",
+    "RANK": "457",
+    "WORLD_RANK": "853"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,299999996",
+    "RANK": "660",
+    "WORLD_RANK": "1267"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,5",
+    "RANK": "71",
+    "WORLD_RANK": "120"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,2",
+    "RANK": "77",
+    "WORLD_RANK": "129"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,5",
+    "RANK": "139",
+    "WORLD_RANK": "255"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,04143644",
+    "RANK": "162",
+    "WORLD_RANK": "295"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "251",
+    "WORLD_RANK": "460"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,59",
+    "RANK": "304",
+    "WORLD_RANK": "551"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,3",
+    "RANK": "335",
+    "WORLD_RANK": "611"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "446",
+    "WORLD_RANK": "828"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "556",
+    "WORLD_RANK": "1041"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000012",
+    "RANK": "835",
+    "WORLD_RANK": "1622"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,2",
+    "RANK": "43",
+    "WORLD_RANK": "67"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,25",
+    "RANK": "56",
+    "WORLD_RANK": "85"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,299999996",
+    "RANK": "112",
+    "WORLD_RANK": "199"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "124",
+    "WORLD_RANK": "231"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,000000002",
+    "RANK": "164",
+    "WORLD_RANK": "298"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,60000002",
+    "RANK": "200",
+    "WORLD_RANK": "347"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,900000259",
+    "RANK": "280",
+    "WORLD_RANK": "496"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,9",
+    "RANK": "281",
+    "WORLD_RANK": "497"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,79",
+    "RANK": "286",
+    "WORLD_RANK": "512"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,500000019",
+    "RANK": "305",
+    "WORLD_RANK": "557"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "482",
+    "WORLD_RANK": "892"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,694",
+    "RANK": "484",
+    "WORLD_RANK": "894"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,57",
+    "RANK": "520",
+    "WORLD_RANK": "959"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "533",
+    "WORLD_RANK": "1018"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "545",
+    "WORLD_RANK": "1030"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "603",
+    "WORLD_RANK": "1163"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "649",
+    "WORLD_RANK": "1256"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,277549993",
+    "RANK": "664",
+    "WORLD_RANK": "1279"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "704",
+    "WORLD_RANK": "1367"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,09999999",
+    "RANK": "791",
+    "WORLD_RANK": "1525"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,01",
+    "RANK": "827",
+    "WORLD_RANK": "1607"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "861",
+    "WORLD_RANK": "1832"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "901",
+    "WORLD_RANK": "1872"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "911",
+    "WORLD_RANK": "1882"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "919",
+    "WORLD_RANK": "1890"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "943",
+    "WORLD_RANK": "1914"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "944",
+    "WORLD_RANK": "1915"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "991",
+    "WORLD_RANK": "1962"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "122",
+    "WORLD_RANK": "229"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,25",
+    "RANK": "338",
+    "WORLD_RANK": "618"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,72",
+    "RANK": "461",
+    "WORLD_RANK": "860"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "541",
+    "WORLD_RANK": "1026"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "569",
+    "WORLD_RANK": "1054"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "720",
+    "WORLD_RANK": "1383"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,02",
+    "RANK": "821",
+    "WORLD_RANK": "1594"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,010035783",
+    "RANK": "826",
+    "WORLD_RANK": "1606"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000008",
+    "RANK": "838",
+    "WORLD_RANK": "1625"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "996",
+    "WORLD_RANK": "1967"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "950",
+    "WORLD_RANK": "1921"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1012",
+    "WORLD_RANK": "1983"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,75",
+    "RANK": "190",
+    "WORLD_RANK": "334"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "22",
+    "RANK": "1",
+    "WORLD_RANK": "22"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "7,5",
+    "RANK": "5",
+    "WORLD_RANK": "118"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "6,691524295",
+    "RANK": "6",
+    "WORLD_RANK": "144"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "6,4",
+    "RANK": "8",
+    "WORLD_RANK": "151"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "10",
+    "WORLD_RANK": "218"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "14",
+    "WORLD_RANK": "222"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "15",
+    "WORLD_RANK": "223"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "4",
+    "RANK": "16",
+    "WORLD_RANK": "303"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,44",
+    "RANK": "17",
+    "WORLD_RANK": "375"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,1",
+    "RANK": "22",
+    "WORLD_RANK": "422"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3",
+    "RANK": "23",
+    "WORLD_RANK": "451"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,45",
+    "RANK": "28",
+    "WORLD_RANK": "582"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,9",
+    "RANK": "32",
+    "WORLD_RANK": "793"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,8",
+    "RANK": "33",
+    "WORLD_RANK": "819"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,8",
+    "RANK": "34",
+    "WORLD_RANK": "820"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,8",
+    "RANK": "36",
+    "WORLD_RANK": "822"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,7",
+    "RANK": "37",
+    "WORLD_RANK": "872"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,6",
+    "RANK": "40",
+    "WORLD_RANK": "926"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,5",
+    "RANK": "42",
+    "WORLD_RANK": "1006"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "45",
+    "WORLD_RANK": "1132"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "49",
+    "WORLD_RANK": "1136"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "57",
+    "WORLD_RANK": "1354"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "58",
+    "WORLD_RANK": "1355"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "59",
+    "WORLD_RANK": "1356"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,1",
+    "RANK": "66",
+    "WORLD_RANK": "1491"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,1",
+    "RANK": "69",
+    "WORLD_RANK": "1494"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,003940708",
+    "RANK": "73",
+    "WORLD_RANK": "1614"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "75",
+    "WORLD_RANK": "1766"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "76",
+    "WORLD_RANK": "1767"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "78",
+    "WORLD_RANK": "1769"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "79",
+    "WORLD_RANK": "1770"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "80",
+    "WORLD_RANK": "1771"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "81",
+    "WORLD_RANK": "1772"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "82",
+    "WORLD_RANK": "1773"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "83",
+    "WORLD_RANK": "1774"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "86",
+    "WORLD_RANK": "1777"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,700000048",
+    "RANK": "463",
+    "WORLD_RANK": "865"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,650000047",
+    "RANK": "489",
+    "WORLD_RANK": "905"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "647",
+    "WORLD_RANK": "1254"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "856",
+    "WORLD_RANK": "1827"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "922",
+    "WORLD_RANK": "1893"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "999",
+    "WORLD_RANK": "1970"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "866",
+    "WORLD_RANK": "1837"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "207",
+    "WORLD_RANK": "359"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,5",
+    "RANK": "32",
+    "WORLD_RANK": "50"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,503999709",
+    "RANK": "527",
+    "WORLD_RANK": "980"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,425000063",
+    "RANK": "55",
+    "WORLD_RANK": "83"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "432",
+    "WORLD_RANK": "798"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,423000085",
+    "RANK": "584",
+    "WORLD_RANK": "1111"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "681",
+    "WORLD_RANK": "1307"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "28,15623918",
+    "RANK": "12",
+    "WORLD_RANK": "17"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,4",
+    "RANK": "75",
+    "WORLD_RANK": "126"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,3",
+    "RANK": "88",
+    "WORLD_RANK": "154"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,821240007",
+    "RANK": "129",
+    "WORLD_RANK": "238"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,8",
+    "RANK": "131",
+    "WORLD_RANK": "240"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,3",
+    "RANK": "150",
+    "WORLD_RANK": "275"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,2",
+    "RANK": "152",
+    "WORLD_RANK": "279"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,6",
+    "RANK": "204",
+    "WORLD_RANK": "351"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "214",
+    "WORLD_RANK": "366"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,35",
+    "RANK": "225",
+    "WORLD_RANK": "385"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "253",
+    "WORLD_RANK": "462"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,70000001",
+    "RANK": "291",
+    "WORLD_RANK": "526"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "325",
+    "WORLD_RANK": "594"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "406",
+    "WORLD_RANK": "756"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "430",
+    "WORLD_RANK": "796"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,85",
+    "RANK": "439",
+    "WORLD_RANK": "809"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "502",
+    "WORLD_RANK": "931"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "517",
+    "WORLD_RANK": "946"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,499999814",
+    "RANK": "573",
+    "WORLD_RANK": "1060"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,250000038",
+    "RANK": "666",
+    "WORLD_RANK": "1289"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,225000109",
+    "RANK": "695",
+    "WORLD_RANK": "1328"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "706",
+    "WORLD_RANK": "1369"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "788",
+    "WORLD_RANK": "1522"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,015696538",
+    "RANK": "824",
+    "WORLD_RANK": "1598"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,015000069",
+    "RANK": "825",
+    "WORLD_RANK": "1599"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "915",
+    "WORLD_RANK": "1886"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "960",
+    "WORLD_RANK": "1931"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "994",
+    "WORLD_RANK": "1965"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1002",
+    "WORLD_RANK": "1973"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "312",
+    "WORLD_RANK": "573"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "564",
+    "WORLD_RANK": "1049"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "567",
+    "WORLD_RANK": "1052"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,001021071",
+    "RANK": "830",
+    "WORLD_RANK": "1617"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "894",
+    "WORLD_RANK": "1865"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "928",
+    "WORLD_RANK": "1899"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,28",
+    "RANK": "47",
+    "WORLD_RANK": "1276"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "684",
+    "WORLD_RANK": "1310"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "685",
+    "WORLD_RANK": "1311"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,200000001",
+    "RANK": "701",
+    "WORLD_RANK": "1341"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,79",
+    "RANK": "453",
+    "WORLD_RANK": "836"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,83884884",
+    "RANK": "39",
+    "WORLD_RANK": "63"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "50",
+    "RANK": "7",
+    "WORLD_RANK": "11"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,85",
+    "RANK": "100",
+    "WORLD_RANK": "171"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,6",
+    "RANK": "134",
+    "WORLD_RANK": "246"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "772",
+    "WORLD_RANK": "1506"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "307",
+    "WORLD_RANK": "568"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "3",
+    "RANK": "18",
+    "WORLD_RANK": "449"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "216",
+    "WORLD_RANK": "368"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,45",
+    "RANK": "321",
+    "WORLD_RANK": "584"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,248000023",
+    "RANK": "339",
+    "WORLD_RANK": "620"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,17",
+    "RANK": "352",
+    "WORLD_RANK": "642"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "375",
+    "WORLD_RANK": "725"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "394",
+    "WORLD_RANK": "744"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,69",
+    "RANK": "485",
+    "WORLD_RANK": "895"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "536",
+    "WORLD_RANK": "1021"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "551",
+    "WORLD_RANK": "1036"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,36",
+    "RANK": "613",
+    "WORLD_RANK": "1185"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,35600001",
+    "RANK": "614",
+    "WORLD_RANK": "1186"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "638",
+    "WORLD_RANK": "1245"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,23",
+    "RANK": "692",
+    "WORLD_RANK": "1324"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "980",
+    "WORLD_RANK": "1951"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,64999999",
+    "RANK": "494",
+    "WORLD_RANK": "910"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "516",
+    "WORLD_RANK": "945"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,5",
+    "RANK": "109",
+    "WORLD_RANK": "191"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,500000002",
+    "RANK": "306",
+    "WORLD_RANK": "558"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,519370717",
+    "RANK": "526",
+    "WORLD_RANK": "978"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "125",
+    "WORLD_RANK": "232"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,315",
+    "RANK": "632",
+    "WORLD_RANK": "1224"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "22,5",
+    "RANK": "14",
+    "WORLD_RANK": "19"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "381",
+    "WORLD_RANK": "731"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "951",
+    "WORLD_RANK": "1922"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "958",
+    "WORLD_RANK": "1929"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "995",
+    "WORLD_RANK": "1966"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,85",
+    "RANK": "282",
+    "WORLD_RANK": "502"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "9",
+    "RANK": "3",
+    "WORLD_RANK": "91"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,5",
+    "RANK": "43",
+    "WORLD_RANK": "1007"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,012833715",
+    "RANK": "72",
+    "WORLD_RANK": "1602"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,168000009",
+    "RANK": "115",
+    "WORLD_RANK": "204"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,6",
+    "RANK": "202",
+    "WORLD_RANK": "349"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,3",
+    "RANK": "231",
+    "WORLD_RANK": "396"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "247",
+    "WORLD_RANK": "456"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,62",
+    "RANK": "297",
+    "WORLD_RANK": "539"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,3",
+    "RANK": "336",
+    "WORLD_RANK": "612"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "368",
+    "WORLD_RANK": "718"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "391",
+    "WORLD_RANK": "741"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "513",
+    "WORLD_RANK": "942"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,45",
+    "RANK": "581",
+    "WORLD_RANK": "1094"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,289813334",
+    "RANK": "662",
+    "WORLD_RANK": "1273"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "705",
+    "WORLD_RANK": "1368"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "711",
+    "WORLD_RANK": "1374"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "771",
+    "WORLD_RANK": "1505"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,099999999",
+    "RANK": "789",
+    "WORLD_RANK": "1523"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,099999992",
+    "RANK": "790",
+    "WORLD_RANK": "1524"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "877",
+    "WORLD_RANK": "1848"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "938",
+    "WORLD_RANK": "1909"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "974",
+    "WORLD_RANK": "1945"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1001",
+    "WORLD_RANK": "1972"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1014",
+    "WORLD_RANK": "1985"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "552",
+    "WORLD_RANK": "1037"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "905",
+    "WORLD_RANK": "1876"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,4",
+    "RANK": "22",
+    "WORLD_RANK": "590"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "889",
+    "WORLD_RANK": "1860"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "961",
+    "WORLD_RANK": "1932"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "170",
+    "WORLD_RANK": "311"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,05",
+    "RANK": "806",
+    "WORLD_RANK": "1566"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,049999991",
+    "RANK": "810",
+    "WORLD_RANK": "1570"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,069420703",
+    "RANK": "7",
+    "WORLD_RANK": "1551"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,071999996",
+    "RANK": "796",
+    "WORLD_RANK": "1546"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,238499776",
+    "RANK": "690",
+    "WORLD_RANK": "1320"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "501",
+    "WORLD_RANK": "930"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,02949994",
+    "RANK": "816",
+    "WORLD_RANK": "1587"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,07",
+    "RANK": "54",
+    "WORLD_RANK": "1549"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "194",
+    "WORLD_RANK": "341"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "429",
+    "WORLD_RANK": "795"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "857",
+    "WORLD_RANK": "1828"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "859",
+    "WORLD_RANK": "1830"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "123",
+    "WORLD_RANK": "230"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "198",
+    "WORLD_RANK": "345"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "385",
+    "WORLD_RANK": "735"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "393",
+    "WORLD_RANK": "743"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "407",
+    "WORLD_RANK": "757"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,582253649",
+    "RANK": "519",
+    "WORLD_RANK": "949"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "892",
+    "WORLD_RANK": "1863"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "565",
+    "WORLD_RANK": "1050"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,48",
+    "RANK": "574",
+    "WORLD_RANK": "1070"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,4",
+    "RANK": "145",
+    "WORLD_RANK": "267"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "255",
+    "WORLD_RANK": "464"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,1",
+    "RANK": "362",
+    "WORLD_RANK": "664"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "469",
+    "WORLD_RANK": "879"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,42",
+    "RANK": "585",
+    "WORLD_RANK": "1112"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,228600017",
+    "RANK": "694",
+    "WORLD_RANK": "1326"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "702",
+    "WORLD_RANK": "1365"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,145000003",
+    "RANK": "746",
+    "WORLD_RANK": "1436"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000003",
+    "RANK": "762",
+    "WORLD_RANK": "1475"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "768",
+    "WORLD_RANK": "1502"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,8",
+    "RANK": "188",
+    "WORLD_RANK": "332"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "449",
+    "WORLD_RANK": "831"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "544",
+    "WORLD_RANK": "1029"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,10000001",
+    "RANK": "759",
+    "WORLD_RANK": "1472"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "563",
+    "WORLD_RANK": "1048"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "3,3",
+    "RANK": "1",
+    "WORLD_RANK": "388"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "2,5",
+    "RANK": "2",
+    "WORLD_RANK": "559"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "1,55",
+    "RANK": "3",
+    "WORLD_RANK": "965"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "1,35",
+    "RANK": "4",
+    "WORLD_RANK": "1188"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "1",
+    "RANK": "6",
+    "WORLD_RANK": "1637"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "4",
+    "RANK": "1",
+    "WORLD_RANK": "304"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,6",
+    "RANK": "2",
+    "WORLD_RANK": "927"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,25",
+    "RANK": "4",
+    "WORLD_RANK": "1296"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,2",
+    "RANK": "5",
+    "WORLD_RANK": "1360"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,13",
+    "RANK": "6",
+    "WORLD_RANK": "1450"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1",
+    "RANK": "8",
+    "WORLD_RANK": "1778"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1",
+    "RANK": "9",
+    "WORLD_RANK": "1779"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1000",
+    "WORLD_RANK": "1971"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "913",
+    "WORLD_RANK": "1884"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,24",
+    "RANK": "689",
+    "WORLD_RANK": "1319"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,3",
+    "RANK": "148",
+    "WORLD_RANK": "273"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "177",
+    "WORLD_RANK": "318"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,00000001",
+    "RANK": "246",
+    "WORLD_RANK": "433"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,828000075",
+    "RANK": "284",
+    "WORLD_RANK": "505"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "323",
+    "WORLD_RANK": "592"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "412",
+    "WORLD_RANK": "762"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,88000005",
+    "RANK": "435",
+    "WORLD_RANK": "804"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,600000012",
+    "RANK": "499",
+    "WORLD_RANK": "921"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,250000002",
+    "RANK": "670",
+    "WORLD_RANK": "1293"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,150000022",
+    "RANK": "737",
+    "WORLD_RANK": "1425"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "971",
+    "WORLD_RANK": "1942"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "988",
+    "WORLD_RANK": "1959"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,55",
+    "RANK": "523",
+    "WORLD_RANK": "969"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,620000021",
+    "RANK": "498",
+    "WORLD_RANK": "916"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "650",
+    "WORLD_RANK": "1257"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "870",
+    "WORLD_RANK": "1841"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000018",
+    "RANK": "756",
+    "WORLD_RANK": "1469"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "11",
+    "WORLD_RANK": "219"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "254",
+    "WORLD_RANK": "463"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "965",
+    "WORLD_RANK": "1936"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,31",
+    "RANK": "633",
+    "WORLD_RANK": "1226"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,650000004",
+    "RANK": "53",
+    "WORLD_RANK": "81"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,1",
+    "RANK": "161",
+    "WORLD_RANK": "293"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,629249916",
+    "RANK": "199",
+    "WORLD_RANK": "346"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,349999999",
+    "RANK": "331",
+    "WORLD_RANK": "602"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "248",
+    "WORLD_RANK": "457"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000004",
+    "RANK": "843",
+    "WORLD_RANK": "1630"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,2",
+    "RANK": "50",
+    "WORLD_RANK": "1351"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "366",
+    "WORLD_RANK": "716"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "118",
+    "WORLD_RANK": "225"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "477",
+    "WORLD_RANK": "887"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "12",
+    "WORLD_RANK": "220"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,3",
+    "RANK": "20",
+    "WORLD_RANK": "390"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "9",
+    "RANK": "2",
+    "WORLD_RANK": "90"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,8",
+    "RANK": "35",
+    "WORLD_RANK": "821"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "48",
+    "WORLD_RANK": "1135"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,220000007",
+    "RANK": "696",
+    "WORLD_RANK": "1330"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "470",
+    "WORLD_RANK": "880"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "400",
+    "RANK": "2",
+    "WORLD_RANK": "2"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,35",
+    "RANK": "616",
+    "WORLD_RANK": "1195"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,85",
+    "RANK": "440",
+    "WORLD_RANK": "810"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,306712002",
+    "RANK": "634",
+    "WORLD_RANK": "1227"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,964987016",
+    "RANK": "419",
+    "WORLD_RANK": "776"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "900",
+    "WORLD_RANK": "1871"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,5",
+    "RANK": "10",
+    "WORLD_RANK": "1010"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,99",
+    "RANK": "99",
+    "WORLD_RANK": "168"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "973",
+    "WORLD_RANK": "1944"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "779",
+    "WORLD_RANK": "1513"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,1",
+    "RANK": "243",
+    "WORLD_RANK": "423"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,907999999",
+    "RANK": "279",
+    "WORLD_RANK": "493"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "408",
+    "WORLD_RANK": "758"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "865",
+    "WORLD_RANK": "1836"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,07121897",
+    "RANK": "797",
+    "WORLD_RANK": "1547"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "46",
+    "WORLD_RANK": "1133"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,13",
+    "RANK": "65",
+    "WORLD_RANK": "1449"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "74",
+    "WORLD_RANK": "1765"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "561",
+    "WORLD_RANK": "1046"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "652",
+    "WORLD_RANK": "1259"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,2",
+    "RANK": "153",
+    "WORLD_RANK": "280"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "14",
+    "RANK": "23",
+    "WORLD_RANK": "39"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "388",
+    "WORLD_RANK": "738"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "428",
+    "WORLD_RANK": "794"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000037",
+    "RANK": "831",
+    "WORLD_RANK": "1618"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "968",
+    "WORLD_RANK": "1939"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,83",
+    "RANK": "69",
+    "WORLD_RANK": "116"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "781",
+    "WORLD_RANK": "1515"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "31",
+    "RANK": "9",
+    "WORLD_RANK": "14"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,4",
+    "RANK": "41",
+    "WORLD_RANK": "65"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,7",
+    "RANK": "38",
+    "WORLD_RANK": "873"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "55",
+    "WORLD_RANK": "1352"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "250",
+    "WORLD_RANK": "459"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,8",
+    "RANK": "8",
+    "WORLD_RANK": "823"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,03",
+    "RANK": "21",
+    "WORLD_RANK": "1585"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,519000023",
+    "RANK": "205",
+    "WORLD_RANK": "354"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1",
+    "RANK": "10",
+    "WORLD_RANK": "1780"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9",
+    "RANK": "61",
+    "WORLD_RANK": "94"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "208",
+    "WORLD_RANK": "360"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,667",
+    "RANK": "39",
+    "WORLD_RANK": "901"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,370000005",
+    "RANK": "611",
+    "WORLD_RANK": "1180"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,32",
+    "RANK": "87",
+    "WORLD_RANK": "153"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000007",
+    "RANK": "841",
+    "WORLD_RANK": "1628"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "977",
+    "WORLD_RANK": "1948"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "874",
+    "WORLD_RANK": "1845"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "764",
+    "WORLD_RANK": "1498"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "270",
+    "WORLD_RANK": "479"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "431",
+    "WORLD_RANK": "797"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,499999993",
+    "RANK": "572",
+    "WORLD_RANK": "1059"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "600",
+    "WORLD_RANK": "1160"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "729",
+    "WORLD_RANK": "1392"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,35",
+    "RANK": "619",
+    "WORLD_RANK": "1198"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IRL",
+    "VALUE": "1,5",
+    "RANK": "3",
+    "WORLD_RANK": "1008"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,99000007",
+    "RANK": "418",
+    "WORLD_RANK": "771"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "880",
+    "WORLD_RANK": "1851"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "864",
+    "WORLD_RANK": "1835"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "639",
+    "WORLD_RANK": "1246"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "75",
+    "RANK": "1",
+    "WORLD_RANK": "8"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "14,6",
+    "RANK": "2",
+    "WORLD_RANK": "36"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "11,1",
+    "RANK": "3",
+    "WORLD_RANK": "59"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "11",
+    "RANK": "4",
+    "WORLD_RANK": "61"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "8,75",
+    "RANK": "5",
+    "WORLD_RANK": "98"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "8,6",
+    "RANK": "6",
+    "WORLD_RANK": "100"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "8,5",
+    "RANK": "7",
+    "WORLD_RANK": "103"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "7",
+    "RANK": "8",
+    "WORLD_RANK": "133"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "5,9",
+    "RANK": "9",
+    "WORLD_RANK": "170"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "5",
+    "RANK": "10",
+    "WORLD_RANK": "215"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "5",
+    "RANK": "11",
+    "WORLD_RANK": "216"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "5",
+    "RANK": "12",
+    "WORLD_RANK": "217"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "4,58",
+    "RANK": "13",
+    "WORLD_RANK": "248"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "4,2",
+    "RANK": "14",
+    "WORLD_RANK": "278"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "4",
+    "RANK": "15",
+    "WORLD_RANK": "302"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "3,36",
+    "RANK": "16",
+    "WORLD_RANK": "383"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,7",
+    "RANK": "19",
+    "WORLD_RANK": "528"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,69",
+    "RANK": "20",
+    "WORLD_RANK": "533"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,6",
+    "RANK": "21",
+    "WORLD_RANK": "544"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,35",
+    "RANK": "23",
+    "WORLD_RANK": "601"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,1",
+    "RANK": "25",
+    "WORLD_RANK": "658"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,1",
+    "RANK": "26",
+    "WORLD_RANK": "659"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,1",
+    "RANK": "27",
+    "WORLD_RANK": "660"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2",
+    "RANK": "28",
+    "WORLD_RANK": "694"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2",
+    "RANK": "29",
+    "WORLD_RANK": "695"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2",
+    "RANK": "30",
+    "WORLD_RANK": "696"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2",
+    "RANK": "31",
+    "WORLD_RANK": "697"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,793524108",
+    "RANK": "32",
+    "WORLD_RANK": "835"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,773852467",
+    "RANK": "33",
+    "WORLD_RANK": "840"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,7",
+    "RANK": "34",
+    "WORLD_RANK": "869"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,7",
+    "RANK": "35",
+    "WORLD_RANK": "870"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,5",
+    "RANK": "36",
+    "WORLD_RANK": "1002"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,5",
+    "RANK": "38",
+    "WORLD_RANK": "1004"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,4",
+    "RANK": "41",
+    "WORLD_RANK": "1131"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,38",
+    "RANK": "42",
+    "WORLD_RANK": "1175"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,331951452",
+    "RANK": "43",
+    "WORLD_RANK": "1207"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,33",
+    "RANK": "44",
+    "WORLD_RANK": "1208"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,3",
+    "RANK": "45",
+    "WORLD_RANK": "1236"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,3",
+    "RANK": "46",
+    "WORLD_RANK": "1237"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,165000013",
+    "RANK": "51",
+    "WORLD_RANK": "1416"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,1",
+    "RANK": "52",
+    "WORLD_RANK": "1489"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,1",
+    "RANK": "53",
+    "WORLD_RANK": "1490"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "56",
+    "WORLD_RANK": "1739"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "57",
+    "WORLD_RANK": "1740"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "58",
+    "WORLD_RANK": "1741"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "59",
+    "WORLD_RANK": "1742"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "60",
+    "WORLD_RANK": "1743"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "62",
+    "WORLD_RANK": "1745"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "63",
+    "WORLD_RANK": "1746"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "64",
+    "WORLD_RANK": "1747"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "65",
+    "WORLD_RANK": "1748"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "66",
+    "WORLD_RANK": "1749"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "67",
+    "WORLD_RANK": "1750"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "68",
+    "WORLD_RANK": "1751"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "69",
+    "WORLD_RANK": "1752"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "70",
+    "WORLD_RANK": "1753"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "71",
+    "WORLD_RANK": "1754"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "72",
+    "WORLD_RANK": "1755"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "73",
+    "WORLD_RANK": "1756"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "658",
+    "WORLD_RANK": "1265"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,019000012",
+    "RANK": "823",
+    "WORLD_RANK": "1596"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1015",
+    "WORLD_RANK": "1986"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "167",
+    "WORLD_RANK": "308"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,45",
+    "RANK": "582",
+    "WORLD_RANK": "1095"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "885",
+    "WORLD_RANK": "1856"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "998",
+    "WORLD_RANK": "1969"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,1",
+    "RANK": "92",
+    "WORLD_RANK": "159"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,500000031",
+    "RANK": "136",
+    "WORLD_RANK": "250"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "178",
+    "WORLD_RANK": "319"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,25",
+    "RANK": "233",
+    "WORLD_RANK": "399"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "342",
+    "WORLD_RANK": "630"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,94",
+    "RANK": "425",
+    "WORLD_RANK": "784"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "481",
+    "WORLD_RANK": "891"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "506",
+    "WORLD_RANK": "935"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,586370025",
+    "RANK": "518",
+    "WORLD_RANK": "948"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "607",
+    "WORLD_RANK": "1167"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "785",
+    "WORLD_RANK": "1519"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "886",
+    "WORLD_RANK": "1857"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "930",
+    "WORLD_RANK": "1901"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8",
+    "RANK": "68",
+    "WORLD_RANK": "114"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,62",
+    "RANK": "296",
+    "WORLD_RANK": "538"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,1",
+    "RANK": "68",
+    "WORLD_RANK": "1493"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "310",
+    "WORLD_RANK": "571"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,15",
+    "RANK": "31",
+    "WORLD_RANK": "647"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "2,289897178",
+    "RANK": "24",
+    "WORLD_RANK": "614"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,2",
+    "RANK": "49",
+    "WORLD_RANK": "1350"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,117",
+    "RANK": "358",
+    "WORLD_RANK": "653"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "128",
+    "WORLD_RANK": "235"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,145000001",
+    "RANK": "357",
+    "WORLD_RANK": "651"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "317",
+    "WORLD_RANK": "578"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "447",
+    "WORLD_RANK": "829"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,004000491",
+    "RANK": "828",
+    "WORLD_RANK": "1613"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,999458337",
+    "RANK": "417",
+    "WORLD_RANK": "768"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,908000008",
+    "RANK": "427",
+    "WORLD_RANK": "790"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "882",
+    "WORLD_RANK": "1853"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "909",
+    "WORLD_RANK": "1880"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "946",
+    "WORLD_RANK": "1917"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "956",
+    "WORLD_RANK": "1927"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "22",
+    "RANK": "16",
+    "WORLD_RANK": "23"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,50000004",
+    "RANK": "31",
+    "WORLD_RANK": "49"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,49735",
+    "RANK": "143",
+    "WORLD_RANK": "259"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "182",
+    "WORLD_RANK": "323"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,4",
+    "RANK": "222",
+    "WORLD_RANK": "378"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "390",
+    "WORLD_RANK": "740"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "404",
+    "WORLD_RANK": "754"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "597",
+    "WORLD_RANK": "1157"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,150000017",
+    "RANK": "738",
+    "WORLD_RANK": "1426"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,031499901",
+    "RANK": "814",
+    "WORLD_RANK": "1582"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000008",
+    "RANK": "837",
+    "WORLD_RANK": "1624"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "881",
+    "WORLD_RANK": "1852"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "963",
+    "WORLD_RANK": "1934"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,158000003",
+    "RANK": "735",
+    "WORLD_RANK": "1420"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "972",
+    "WORLD_RANK": "1943"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "987",
+    "WORLD_RANK": "1958"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "380",
+    "WORLD_RANK": "730"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,393",
+    "RANK": "609",
+    "WORLD_RANK": "1169"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,931000013",
+    "RANK": "426",
+    "WORLD_RANK": "785"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "917",
+    "WORLD_RANK": "1888"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "126",
+    "RANK": "4",
+    "WORLD_RANK": "5"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,9",
+    "RANK": "83",
+    "WORLD_RANK": "140"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6",
+    "RANK": "98",
+    "WORLD_RANK": "167"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,7",
+    "RANK": "104",
+    "WORLD_RANK": "180"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,4",
+    "RANK": "146",
+    "WORLD_RANK": "268"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,25",
+    "RANK": "232",
+    "WORLD_RANK": "398"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "341",
+    "WORLD_RANK": "629"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "405",
+    "WORLD_RANK": "755"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "472",
+    "WORLD_RANK": "882"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "562",
+    "WORLD_RANK": "1047"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,23",
+    "RANK": "693",
+    "WORLD_RANK": "1325"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "703",
+    "WORLD_RANK": "1366"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,12",
+    "RANK": "748",
+    "WORLD_RANK": "1456"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "786",
+    "WORLD_RANK": "1520"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "926",
+    "WORLD_RANK": "1897"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "939",
+    "WORLD_RANK": "1910"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "8",
+    "RANK": "4",
+    "WORLD_RANK": "108"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "6,5",
+    "RANK": "7",
+    "WORLD_RANK": "148"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5,81",
+    "RANK": "9",
+    "WORLD_RANK": "173"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,4",
+    "RANK": "18",
+    "WORLD_RANK": "377"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,1",
+    "RANK": "21",
+    "WORLD_RANK": "421"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,5",
+    "RANK": "27",
+    "WORLD_RANK": "564"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,44",
+    "RANK": "29",
+    "WORLD_RANK": "585"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,25",
+    "RANK": "30",
+    "WORLD_RANK": "616"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,492149825",
+    "RANK": "44",
+    "WORLD_RANK": "1062"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "52",
+    "WORLD_RANK": "1139"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,3",
+    "RANK": "53",
+    "WORLD_RANK": "1240"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "60",
+    "WORLD_RANK": "1357"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "61",
+    "WORLD_RANK": "1358"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "62",
+    "WORLD_RANK": "1359"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,133",
+    "RANK": "64",
+    "WORLD_RANK": "1446"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,05",
+    "RANK": "70",
+    "WORLD_RANK": "1563"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "77",
+    "WORLD_RANK": "1768"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "84",
+    "WORLD_RANK": "1775"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,000001019",
+    "RANK": "117",
+    "WORLD_RANK": "210"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "535",
+    "WORLD_RANK": "1020"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "879",
+    "WORLD_RANK": "1850"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "992",
+    "WORLD_RANK": "1963"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "891",
+    "WORLD_RANK": "1862"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "8",
+    "RANK": "1",
+    "WORLD_RANK": "109"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,85",
+    "RANK": "24",
+    "WORLD_RANK": "501"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,21",
+    "RANK": "54",
+    "WORLD_RANK": "1337"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,2",
+    "RANK": "56",
+    "WORLD_RANK": "1353"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,1333",
+    "RANK": "63",
+    "WORLD_RANK": "1445"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,016995733",
+    "RANK": "71",
+    "WORLD_RANK": "1597"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1",
+    "RANK": "85",
+    "WORLD_RANK": "1776"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,25",
+    "RANK": "234",
+    "WORLD_RANK": "400"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "22,5",
+    "RANK": "15",
+    "WORLD_RANK": "20"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "13,3",
+    "RANK": "25",
+    "WORLD_RANK": "41"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,75",
+    "RANK": "40",
+    "WORLD_RANK": "64"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "45",
+    "WORLD_RANK": "72"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,600000056",
+    "RANK": "54",
+    "WORLD_RANK": "82"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,1",
+    "RANK": "58",
+    "WORLD_RANK": "89"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8,6",
+    "RANK": "63",
+    "WORLD_RANK": "101"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8",
+    "RANK": "66",
+    "WORLD_RANK": "112"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,5",
+    "RANK": "73",
+    "WORLD_RANK": "122"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7",
+    "RANK": "78",
+    "WORLD_RANK": "135"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7",
+    "RANK": "79",
+    "WORLD_RANK": "136"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7",
+    "RANK": "81",
+    "WORLD_RANK": "138"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7",
+    "RANK": "82",
+    "WORLD_RANK": "139"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,6",
+    "RANK": "85",
+    "WORLD_RANK": "146"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6",
+    "RANK": "96",
+    "WORLD_RANK": "165"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6",
+    "RANK": "97",
+    "WORLD_RANK": "166"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,700000022",
+    "RANK": "102",
+    "WORLD_RANK": "176"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,5",
+    "RANK": "108",
+    "WORLD_RANK": "190"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,25",
+    "RANK": "113",
+    "WORLD_RANK": "202"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "120",
+    "WORLD_RANK": "227"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,5",
+    "RANK": "138",
+    "WORLD_RANK": "254"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,5",
+    "RANK": "141",
+    "WORLD_RANK": "257"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,3",
+    "RANK": "149",
+    "WORLD_RANK": "274"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,199999973",
+    "RANK": "157",
+    "WORLD_RANK": "284"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,1",
+    "RANK": "160",
+    "WORLD_RANK": "292"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "165",
+    "WORLD_RANK": "306"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "180",
+    "WORLD_RANK": "321"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,75",
+    "RANK": "189",
+    "WORLD_RANK": "333"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "191",
+    "WORLD_RANK": "338"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "193",
+    "WORLD_RANK": "340"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "196",
+    "WORLD_RANK": "343"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "197",
+    "WORLD_RANK": "344"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "206",
+    "WORLD_RANK": "358"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "218",
+    "WORLD_RANK": "370"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "219",
+    "WORLD_RANK": "371"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,3",
+    "RANK": "229",
+    "WORLD_RANK": "394"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,2",
+    "RANK": "237",
+    "WORLD_RANK": "408"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,000000028",
+    "RANK": "244",
+    "WORLD_RANK": "431"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,00000001",
+    "RANK": "245",
+    "WORLD_RANK": "432"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "257",
+    "WORLD_RANK": "466"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "258",
+    "WORLD_RANK": "467"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "265",
+    "WORLD_RANK": "474"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "273",
+    "WORLD_RANK": "482"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "276",
+    "WORLD_RANK": "485"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,6",
+    "RANK": "299",
+    "WORLD_RANK": "546"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "309",
+    "WORLD_RANK": "570"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "311",
+    "WORLD_RANK": "572"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "327",
+    "WORLD_RANK": "596"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "329",
+    "WORLD_RANK": "598"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "330",
+    "WORLD_RANK": "599"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,30000001",
+    "RANK": "333",
+    "WORLD_RANK": "608"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "343",
+    "WORLD_RANK": "631"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "345",
+    "WORLD_RANK": "633"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "371",
+    "WORLD_RANK": "721"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "372",
+    "WORLD_RANK": "722"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "389",
+    "WORLD_RANK": "739"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "410",
+    "WORLD_RANK": "760"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "411",
+    "WORLD_RANK": "761"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "413",
+    "WORLD_RANK": "763"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,96",
+    "RANK": "420",
+    "WORLD_RANK": "777"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,95000001",
+    "RANK": "421",
+    "WORLD_RANK": "779"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,95",
+    "RANK": "422",
+    "WORLD_RANK": "781"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "450",
+    "WORLD_RANK": "832"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "452",
+    "WORLD_RANK": "834"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,700000053",
+    "RANK": "462",
+    "WORLD_RANK": "864"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,700000014",
+    "RANK": "464",
+    "WORLD_RANK": "866"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,700000005",
+    "RANK": "465",
+    "WORLD_RANK": "867"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "468",
+    "WORLD_RANK": "878"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "473",
+    "WORLD_RANK": "883"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "475",
+    "WORLD_RANK": "885"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "478",
+    "WORLD_RANK": "888"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,66",
+    "RANK": "488",
+    "WORLD_RANK": "904"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,65",
+    "RANK": "491",
+    "WORLD_RANK": "907"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,649999813",
+    "RANK": "495",
+    "WORLD_RANK": "911"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,64",
+    "RANK": "496",
+    "WORLD_RANK": "912"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "500",
+    "WORLD_RANK": "929"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "504",
+    "WORLD_RANK": "933"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,55",
+    "RANK": "522",
+    "WORLD_RANK": "968"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,50000001",
+    "RANK": "529",
+    "WORLD_RANK": "982"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,500000001",
+    "RANK": "530",
+    "WORLD_RANK": "983"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "537",
+    "WORLD_RANK": "1022"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "546",
+    "WORLD_RANK": "1031"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "550",
+    "WORLD_RANK": "1035"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,47",
+    "RANK": "575",
+    "WORLD_RANK": "1074"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,464999866",
+    "RANK": "576",
+    "WORLD_RANK": "1075"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,43",
+    "RANK": "583",
+    "WORLD_RANK": "1107"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,40000001",
+    "RANK": "586",
+    "WORLD_RANK": "1119"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "588",
+    "WORLD_RANK": "1148"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "591",
+    "WORLD_RANK": "1151"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "604",
+    "WORLD_RANK": "1164"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "605",
+    "WORLD_RANK": "1165"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "606",
+    "WORLD_RANK": "1166"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "608",
+    "WORLD_RANK": "1168"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,35",
+    "RANK": "617",
+    "WORLD_RANK": "1196"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,340000074",
+    "RANK": "620",
+    "WORLD_RANK": "1200"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,32",
+    "RANK": "630",
+    "WORLD_RANK": "1219"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,300000009",
+    "RANK": "636",
+    "WORLD_RANK": "1230"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "641",
+    "WORLD_RANK": "1248"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "645",
+    "WORLD_RANK": "1252"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "646",
+    "WORLD_RANK": "1253"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "653",
+    "WORLD_RANK": "1260"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "654",
+    "WORLD_RANK": "1261"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "671",
+    "WORLD_RANK": "1297"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "674",
+    "WORLD_RANK": "1300"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "675",
+    "WORLD_RANK": "1301"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "680",
+    "WORLD_RANK": "1306"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "682",
+    "WORLD_RANK": "1308"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,24",
+    "RANK": "688",
+    "WORLD_RANK": "1318"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,230000003",
+    "RANK": "691",
+    "WORLD_RANK": "1323"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,22",
+    "RANK": "697",
+    "WORLD_RANK": "1332"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,219999999",
+    "RANK": "698",
+    "WORLD_RANK": "1333"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "717",
+    "WORLD_RANK": "1380"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "725",
+    "WORLD_RANK": "1388"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "728",
+    "WORLD_RANK": "1391"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,199999998",
+    "RANK": "730",
+    "WORLD_RANK": "1393"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,150000004",
+    "RANK": "740",
+    "WORLD_RANK": "1428"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,109999935",
+    "RANK": "752",
+    "WORLD_RANK": "1461"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,10000009",
+    "RANK": "753",
+    "WORLD_RANK": "1466"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000072",
+    "RANK": "754",
+    "WORLD_RANK": "1467"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000026",
+    "RANK": "755",
+    "WORLD_RANK": "1468"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000015",
+    "RANK": "757",
+    "WORLD_RANK": "1470"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000009",
+    "RANK": "760",
+    "WORLD_RANK": "1473"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "766",
+    "WORLD_RANK": "1500"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "767",
+    "WORLD_RANK": "1501"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "769",
+    "WORLD_RANK": "1503"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "782",
+    "WORLD_RANK": "1516"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,09999999",
+    "RANK": "792",
+    "WORLD_RANK": "1526"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,07999983",
+    "RANK": "795",
+    "WORLD_RANK": "1544"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,060000061",
+    "RANK": "803",
+    "WORLD_RANK": "1557"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,041",
+    "RANK": "813",
+    "WORLD_RANK": "1578"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,0025",
+    "RANK": "829",
+    "WORLD_RANK": "1616"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000024",
+    "RANK": "834",
+    "WORLD_RANK": "1621"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000002",
+    "RANK": "847",
+    "WORLD_RANK": "1634"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "849",
+    "WORLD_RANK": "1820"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "851",
+    "WORLD_RANK": "1822"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "853",
+    "WORLD_RANK": "1824"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "862",
+    "WORLD_RANK": "1833"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "863",
+    "WORLD_RANK": "1834"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "868",
+    "WORLD_RANK": "1839"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "869",
+    "WORLD_RANK": "1840"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "872",
+    "WORLD_RANK": "1843"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "875",
+    "WORLD_RANK": "1846"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "876",
+    "WORLD_RANK": "1847"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "878",
+    "WORLD_RANK": "1849"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "883",
+    "WORLD_RANK": "1854"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "888",
+    "WORLD_RANK": "1859"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "890",
+    "WORLD_RANK": "1861"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "895",
+    "WORLD_RANK": "1866"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "899",
+    "WORLD_RANK": "1870"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "904",
+    "WORLD_RANK": "1875"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "907",
+    "WORLD_RANK": "1878"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "908",
+    "WORLD_RANK": "1879"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "916",
+    "WORLD_RANK": "1887"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "918",
+    "WORLD_RANK": "1889"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "929",
+    "WORLD_RANK": "1900"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "934",
+    "WORLD_RANK": "1905"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "940",
+    "WORLD_RANK": "1911"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "947",
+    "WORLD_RANK": "1918"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "948",
+    "WORLD_RANK": "1919"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "954",
+    "WORLD_RANK": "1925"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "959",
+    "WORLD_RANK": "1930"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "978",
+    "WORLD_RANK": "1949"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "990",
+    "WORLD_RANK": "1961"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "993",
+    "WORLD_RANK": "1964"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1003",
+    "WORLD_RANK": "1974"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1004",
+    "WORLD_RANK": "1975"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1005",
+    "WORLD_RANK": "1976"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1010",
+    "WORLD_RANK": "1981"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1011",
+    "WORLD_RANK": "1982"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1017",
+    "WORLD_RANK": "1988"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "0,999999997",
+    "RANK": "1019",
+    "WORLD_RANK": "1993"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "0,999999996",
+    "RANK": "1020",
+    "WORLD_RANK": "1994"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "0,999999982",
+    "RANK": "1021",
+    "WORLD_RANK": "1995"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,030801554",
+    "RANK": "55",
+    "WORLD_RANK": "1583"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "5",
+    "RANK": "13",
+    "WORLD_RANK": "221"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "549",
+    "WORLD_RANK": "1034"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "714",
+    "WORLD_RANK": "1377"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,6",
+    "RANK": "105",
+    "WORLD_RANK": "182"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "263",
+    "WORLD_RANK": "472"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "379",
+    "WORLD_RANK": "729"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,94",
+    "RANK": "424",
+    "WORLD_RANK": "783"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,85",
+    "RANK": "441",
+    "WORLD_RANK": "811"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "787",
+    "WORLD_RANK": "1521"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,299999999",
+    "RANK": "659",
+    "WORLD_RANK": "1266"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,682399963",
+    "RANK": "486",
+    "WORLD_RANK": "898"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,1",
+    "RANK": "363",
+    "WORLD_RANK": "665"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,20000005",
+    "RANK": "700",
+    "WORLD_RANK": "1340"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "912",
+    "WORLD_RANK": "1883"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,425319302",
+    "RANK": "40",
+    "WORLD_RANK": "1110"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1",
+    "RANK": "61",
+    "WORLD_RANK": "1744"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,2",
+    "RANK": "57",
+    "WORLD_RANK": "87"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,25",
+    "RANK": "76",
+    "WORLD_RANK": "128"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7",
+    "RANK": "80",
+    "WORLD_RANK": "137"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,35",
+    "RANK": "86",
+    "WORLD_RANK": "152"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,6",
+    "RANK": "107",
+    "WORLD_RANK": "184"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "126",
+    "WORLD_RANK": "233"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,6",
+    "RANK": "135",
+    "WORLD_RANK": "247"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "172",
+    "WORLD_RANK": "313"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "174",
+    "WORLD_RANK": "315"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "175",
+    "WORLD_RANK": "316"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "176",
+    "WORLD_RANK": "317"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,999999967",
+    "RANK": "185",
+    "WORLD_RANK": "326"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,6",
+    "RANK": "302",
+    "WORLD_RANK": "549"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "319",
+    "WORLD_RANK": "580"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "350",
+    "WORLD_RANK": "638"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,104999998",
+    "RANK": "359",
+    "WORLD_RANK": "654"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,1",
+    "RANK": "364",
+    "WORLD_RANK": "666"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "397",
+    "WORLD_RANK": "747"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,94500004",
+    "RANK": "423",
+    "WORLD_RANK": "782"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,75",
+    "RANK": "456",
+    "WORLD_RANK": "851"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "503",
+    "WORLD_RANK": "932"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "509",
+    "WORLD_RANK": "938"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "510",
+    "WORLD_RANK": "939"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "515",
+    "WORLD_RANK": "944"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "540",
+    "WORLD_RANK": "1025"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "548",
+    "WORLD_RANK": "1033"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "568",
+    "WORLD_RANK": "1053"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,450000004",
+    "RANK": "579",
+    "WORLD_RANK": "1085"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "601",
+    "WORLD_RANK": "1161"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,32",
+    "RANK": "631",
+    "WORLD_RANK": "1220"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,150000004",
+    "RANK": "741",
+    "WORLD_RANK": "1429"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,15",
+    "RANK": "743",
+    "WORLD_RANK": "1433"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000001",
+    "RANK": "763",
+    "WORLD_RANK": "1476"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000003",
+    "RANK": "845",
+    "WORLD_RANK": "1632"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000001",
+    "RANK": "848",
+    "WORLD_RANK": "1635"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "858",
+    "WORLD_RANK": "1829"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "860",
+    "WORLD_RANK": "1831"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "884",
+    "WORLD_RANK": "1855"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "887",
+    "WORLD_RANK": "1858"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "921",
+    "WORLD_RANK": "1892"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "933",
+    "WORLD_RANK": "1904"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "949",
+    "WORLD_RANK": "1920"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1016",
+    "WORLD_RANK": "1987"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,740000074",
+    "RANK": "458",
+    "WORLD_RANK": "854"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "398",
+    "WORLD_RANK": "748"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "25",
+    "WORLD_RANK": "1784"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "3",
+    "RANK": "17",
+    "WORLD_RANK": "448"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,7",
+    "RANK": "103",
+    "WORLD_RANK": "179"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "15",
+    "RANK": "21",
+    "WORLD_RANK": "34"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,2",
+    "RANK": "156",
+    "WORLD_RANK": "283"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,75",
+    "RANK": "288",
+    "WORLD_RANK": "521"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "559",
+    "WORLD_RANK": "1044"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "676",
+    "WORLD_RANK": "1302"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "396",
+    "WORLD_RANK": "746"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "590",
+    "WORLD_RANK": "1150"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,350000001",
+    "RANK": "615",
+    "WORLD_RANK": "1187"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000011",
+    "RANK": "758",
+    "WORLD_RANK": "1471"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "648",
+    "WORLD_RANK": "1255"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "451",
+    "WORLD_RANK": "833"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "373",
+    "WORLD_RANK": "723"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "713",
+    "WORLD_RANK": "1376"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "3,385989133",
+    "RANK": "19",
+    "WORLD_RANK": "380"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,5",
+    "RANK": "41",
+    "WORLD_RANK": "1005"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "47",
+    "WORLD_RANK": "1134"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "50",
+    "WORLD_RANK": "1137"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "1,4",
+    "RANK": "51",
+    "WORLD_RANK": "1138"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "773",
+    "WORLD_RANK": "1507"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "2,5",
+    "RANK": "5",
+    "WORLD_RANK": "565"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,094957032",
+    "RANK": "19",
+    "WORLD_RANK": "1531"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,6",
+    "RANK": "301",
+    "WORLD_RANK": "548"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,12",
+    "RANK": "17",
+    "WORLD_RANK": "1455"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "22",
+    "WORLD_RANK": "1781"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "23",
+    "WORLD_RANK": "1782"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,43",
+    "RANK": "110",
+    "WORLD_RANK": "192"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "783",
+    "WORLD_RANK": "1517"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,049999985",
+    "RANK": "811",
+    "WORLD_RANK": "1571"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,800000018",
+    "RANK": "443",
+    "WORLD_RANK": "818"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8,754999983",
+    "RANK": "62",
+    "WORLD_RANK": "97"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,480000298",
+    "RANK": "144",
+    "WORLD_RANK": "261"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,000000132",
+    "RANK": "163",
+    "WORLD_RANK": "297"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "173",
+    "WORLD_RANK": "314"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,6",
+    "RANK": "201",
+    "WORLD_RANK": "348"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "326",
+    "WORLD_RANK": "595"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "347",
+    "WORLD_RANK": "635"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "466",
+    "WORLD_RANK": "876"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "479",
+    "WORLD_RANK": "889"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,65",
+    "RANK": "490",
+    "WORLD_RANK": "906"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "547",
+    "WORLD_RANK": "1032"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "595",
+    "WORLD_RANK": "1155"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "651",
+    "WORLD_RANK": "1258"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "657",
+    "WORLD_RANK": "1264"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "775",
+    "WORLD_RANK": "1509"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "778",
+    "WORLD_RANK": "1512"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000011",
+    "RANK": "836",
+    "WORLD_RANK": "1623"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "969",
+    "WORLD_RANK": "1940"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,450000021",
+    "RANK": "578",
+    "WORLD_RANK": "1084"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,061",
+    "RANK": "801",
+    "WORLD_RANK": "1555"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "VALUE": "1,5",
+    "RANK": "1",
+    "WORLD_RANK": "1014"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "VALUE": "1",
+    "RANK": "3",
+    "WORLD_RANK": "1810"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12",
+    "RANK": "35",
+    "WORLD_RANK": "56"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,2",
+    "RANK": "238",
+    "WORLD_RANK": "409"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,068",
+    "RANK": "799",
+    "WORLD_RANK": "1552"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,850000001",
+    "RANK": "437",
+    "WORLD_RANK": "806"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,149999985",
+    "RANK": "356",
+    "WORLD_RANK": "650"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "256",
+    "WORLD_RANK": "465"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "655",
+    "WORLD_RANK": "1262"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "171",
+    "WORLD_RANK": "312"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,999999989",
+    "RANK": "416",
+    "WORLD_RANK": "766"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,438",
+    "RANK": "33",
+    "WORLD_RANK": "51"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,3",
+    "RANK": "111",
+    "WORLD_RANK": "198"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "168",
+    "WORLD_RANK": "309"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "274",
+    "WORLD_RANK": "483"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "376",
+    "WORLD_RANK": "726"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,34",
+    "RANK": "623",
+    "WORLD_RANK": "1204"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "724",
+    "WORLD_RANK": "1387"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,044",
+    "RANK": "812",
+    "WORLD_RANK": "1575"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000003",
+    "RANK": "846",
+    "WORLD_RANK": "1633"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "500",
+    "RANK": "1",
+    "WORLD_RANK": "1"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "183",
+    "RANK": "3",
+    "WORLD_RANK": "4"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "100",
+    "RANK": "5",
+    "WORLD_RANK": "6"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "70",
+    "RANK": "6",
+    "WORLD_RANK": "9"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "30",
+    "RANK": "10",
+    "WORLD_RANK": "15"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "29,30000033",
+    "RANK": "11",
+    "WORLD_RANK": "16"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "25",
+    "RANK": "13",
+    "WORLD_RANK": "18"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "20",
+    "RANK": "17",
+    "WORLD_RANK": "24"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "17,5",
+    "RANK": "18",
+    "WORLD_RANK": "26"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "16,8",
+    "RANK": "19",
+    "WORLD_RANK": "28"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "15",
+    "RANK": "20",
+    "WORLD_RANK": "33"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "15",
+    "RANK": "22",
+    "WORLD_RANK": "35"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "13,8",
+    "RANK": "24",
+    "WORLD_RANK": "40"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "13",
+    "RANK": "26",
+    "WORLD_RANK": "44"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,99999998",
+    "RANK": "27",
+    "WORLD_RANK": "45"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,6",
+    "RANK": "29",
+    "WORLD_RANK": "47"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,59",
+    "RANK": "30",
+    "WORLD_RANK": "48"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,3",
+    "RANK": "34",
+    "WORLD_RANK": "52"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12",
+    "RANK": "36",
+    "WORLD_RANK": "57"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "11,7",
+    "RANK": "37",
+    "WORLD_RANK": "58"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "11",
+    "RANK": "38",
+    "WORLD_RANK": "62"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,2",
+    "RANK": "42",
+    "WORLD_RANK": "66"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10,00000013",
+    "RANK": "44",
+    "WORLD_RANK": "68"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "46",
+    "WORLD_RANK": "73"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "47",
+    "WORLD_RANK": "74"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "48",
+    "WORLD_RANK": "75"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "49",
+    "WORLD_RANK": "76"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "50",
+    "WORLD_RANK": "77"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "10",
+    "RANK": "51",
+    "WORLD_RANK": "78"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9,8",
+    "RANK": "52",
+    "WORLD_RANK": "80"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9",
+    "RANK": "59",
+    "WORLD_RANK": "92"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "9",
+    "RANK": "60",
+    "WORLD_RANK": "93"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8",
+    "RANK": "67",
+    "WORLD_RANK": "113"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,5",
+    "RANK": "70",
+    "WORLD_RANK": "119"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,4",
+    "RANK": "74",
+    "WORLD_RANK": "125"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,28",
+    "RANK": "89",
+    "WORLD_RANK": "155"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,1",
+    "RANK": "90",
+    "WORLD_RANK": "157"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,1",
+    "RANK": "91",
+    "WORLD_RANK": "158"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,1",
+    "RANK": "93",
+    "WORLD_RANK": "160"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6",
+    "RANK": "95",
+    "WORLD_RANK": "164"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,6",
+    "RANK": "106",
+    "WORLD_RANK": "183"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,2",
+    "RANK": "114",
+    "WORLD_RANK": "203"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,1",
+    "RANK": "116",
+    "WORLD_RANK": "207"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "119",
+    "WORLD_RANK": "226"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "127",
+    "WORLD_RANK": "234"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,8",
+    "RANK": "130",
+    "WORLD_RANK": "239"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,7",
+    "RANK": "132",
+    "WORLD_RANK": "243"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,6",
+    "RANK": "133",
+    "WORLD_RANK": "245"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,500000024",
+    "RANK": "137",
+    "WORLD_RANK": "251"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,5",
+    "RANK": "140",
+    "WORLD_RANK": "256"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,5",
+    "RANK": "142",
+    "WORLD_RANK": "258"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,15",
+    "RANK": "158",
+    "WORLD_RANK": "287"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,1",
+    "RANK": "159",
+    "WORLD_RANK": "291"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "166",
+    "WORLD_RANK": "307"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "169",
+    "WORLD_RANK": "310"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "181",
+    "WORLD_RANK": "322"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,800000037",
+    "RANK": "187",
+    "WORLD_RANK": "330"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "195",
+    "WORLD_RANK": "342"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,6",
+    "RANK": "203",
+    "WORLD_RANK": "350"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "209",
+    "WORLD_RANK": "361"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "210",
+    "WORLD_RANK": "362"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "211",
+    "WORLD_RANK": "363"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "212",
+    "WORLD_RANK": "364"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "215",
+    "WORLD_RANK": "367"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "220",
+    "WORLD_RANK": "372"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,45",
+    "RANK": "221",
+    "WORLD_RANK": "374"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,3",
+    "RANK": "227",
+    "WORLD_RANK": "392"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,3",
+    "RANK": "230",
+    "WORLD_RANK": "395"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,25",
+    "RANK": "235",
+    "WORLD_RANK": "401"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,21",
+    "RANK": "236",
+    "WORLD_RANK": "405"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,2",
+    "RANK": "239",
+    "WORLD_RANK": "410"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,2",
+    "RANK": "240",
+    "WORLD_RANK": "411"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "249",
+    "WORLD_RANK": "458"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "252",
+    "WORLD_RANK": "461"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "259",
+    "WORLD_RANK": "468"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "260",
+    "WORLD_RANK": "469"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "262",
+    "WORLD_RANK": "471"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "266",
+    "WORLD_RANK": "475"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "267",
+    "WORLD_RANK": "476"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "268",
+    "WORLD_RANK": "477"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "271",
+    "WORLD_RANK": "480"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "272",
+    "WORLD_RANK": "481"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "275",
+    "WORLD_RANK": "484"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,92",
+    "RANK": "278",
+    "WORLD_RANK": "492"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,85",
+    "RANK": "283",
+    "WORLD_RANK": "503"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,8",
+    "RANK": "285",
+    "WORLD_RANK": "511"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,750000028",
+    "RANK": "287",
+    "WORLD_RANK": "518"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,75",
+    "RANK": "290",
+    "WORLD_RANK": "523"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,7",
+    "RANK": "292",
+    "WORLD_RANK": "530"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,7",
+    "RANK": "294",
+    "WORLD_RANK": "532"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,62",
+    "RANK": "298",
+    "WORLD_RANK": "540"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,59",
+    "RANK": "303",
+    "WORLD_RANK": "550"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "313",
+    "WORLD_RANK": "574"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "314",
+    "WORLD_RANK": "575"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "316",
+    "WORLD_RANK": "577"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "318",
+    "WORLD_RANK": "579"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,470000131",
+    "RANK": "320",
+    "WORLD_RANK": "581"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "328",
+    "WORLD_RANK": "597"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,25",
+    "RANK": "337",
+    "WORLD_RANK": "617"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "340",
+    "WORLD_RANK": "628"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "344",
+    "WORLD_RANK": "632"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "346",
+    "WORLD_RANK": "634"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "348",
+    "WORLD_RANK": "636"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "349",
+    "WORLD_RANK": "637"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,2",
+    "RANK": "351",
+    "WORLD_RANK": "639"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,17",
+    "RANK": "353",
+    "WORLD_RANK": "643"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,15",
+    "RANK": "354",
+    "WORLD_RANK": "648"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,15",
+    "RANK": "355",
+    "WORLD_RANK": "649"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,054",
+    "RANK": "365",
+    "WORLD_RANK": "670"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "367",
+    "WORLD_RANK": "717"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "370",
+    "WORLD_RANK": "720"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "383",
+    "WORLD_RANK": "733"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "384",
+    "WORLD_RANK": "734"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "386",
+    "WORLD_RANK": "736"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "387",
+    "WORLD_RANK": "737"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "392",
+    "WORLD_RANK": "742"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "395",
+    "WORLD_RANK": "745"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "399",
+    "WORLD_RANK": "749"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "400",
+    "WORLD_RANK": "750"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "402",
+    "WORLD_RANK": "752"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "409",
+    "WORLD_RANK": "759"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "414",
+    "WORLD_RANK": "764"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "415",
+    "WORLD_RANK": "765"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,9",
+    "RANK": "433",
+    "WORLD_RANK": "799"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,899999999",
+    "RANK": "434",
+    "WORLD_RANK": "800"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,85",
+    "RANK": "438",
+    "WORLD_RANK": "808"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,85",
+    "RANK": "442",
+    "WORLD_RANK": "812"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "444",
+    "WORLD_RANK": "826"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "445",
+    "WORLD_RANK": "827"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,75",
+    "RANK": "455",
+    "WORLD_RANK": "850"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,73",
+    "RANK": "459",
+    "WORLD_RANK": "858"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,73",
+    "RANK": "460",
+    "WORLD_RANK": "859"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "467",
+    "WORLD_RANK": "877"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "471",
+    "WORLD_RANK": "881"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "474",
+    "WORLD_RANK": "884"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "476",
+    "WORLD_RANK": "886"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,699999996",
+    "RANK": "483",
+    "WORLD_RANK": "893"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,65",
+    "RANK": "492",
+    "WORLD_RANK": "908"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,65",
+    "RANK": "493",
+    "WORLD_RANK": "909"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "505",
+    "WORLD_RANK": "934"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "508",
+    "WORLD_RANK": "937"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "511",
+    "WORLD_RANK": "940"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "514",
+    "WORLD_RANK": "943"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,529543784",
+    "RANK": "524",
+    "WORLD_RANK": "972"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,500000562",
+    "RANK": "528",
+    "WORLD_RANK": "981"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "532",
+    "WORLD_RANK": "1017"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "534",
+    "WORLD_RANK": "1019"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "538",
+    "WORLD_RANK": "1023"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "539",
+    "WORLD_RANK": "1024"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "542",
+    "WORLD_RANK": "1027"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "543",
+    "WORLD_RANK": "1028"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "553",
+    "WORLD_RANK": "1038"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "555",
+    "WORLD_RANK": "1040"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "558",
+    "WORLD_RANK": "1043"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "560",
+    "WORLD_RANK": "1045"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "566",
+    "WORLD_RANK": "1051"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,499999999",
+    "RANK": "571",
+    "WORLD_RANK": "1058"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,455",
+    "RANK": "577",
+    "WORLD_RANK": "1081"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,45",
+    "RANK": "580",
+    "WORLD_RANK": "1093"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,40000001",
+    "RANK": "587",
+    "WORLD_RANK": "1120"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "589",
+    "WORLD_RANK": "1149"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "592",
+    "WORLD_RANK": "1152"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "593",
+    "WORLD_RANK": "1153"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "596",
+    "WORLD_RANK": "1156"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "602",
+    "WORLD_RANK": "1162"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,36",
+    "RANK": "612",
+    "WORLD_RANK": "1184"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,35",
+    "RANK": "618",
+    "WORLD_RANK": "1197"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,340000002",
+    "RANK": "621",
+    "WORLD_RANK": "1201"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,34",
+    "RANK": "622",
+    "WORLD_RANK": "1203"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,33",
+    "RANK": "625",
+    "WORLD_RANK": "1211"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,329999964",
+    "RANK": "627",
+    "WORLD_RANK": "1213"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,321",
+    "RANK": "628",
+    "WORLD_RANK": "1215"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,30208999",
+    "RANK": "635",
+    "WORLD_RANK": "1229"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,300000001",
+    "RANK": "637",
+    "WORLD_RANK": "1231"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "640",
+    "WORLD_RANK": "1247"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "642",
+    "WORLD_RANK": "1249"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "643",
+    "WORLD_RANK": "1250"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "644",
+    "WORLD_RANK": "1251"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,299999969",
+    "RANK": "661",
+    "WORLD_RANK": "1268"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,28",
+    "RANK": "663",
+    "WORLD_RANK": "1277"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,250000008",
+    "RANK": "668",
+    "WORLD_RANK": "1291"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "672",
+    "WORLD_RANK": "1298"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "673",
+    "WORLD_RANK": "1299"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "677",
+    "WORLD_RANK": "1303"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "678",
+    "WORLD_RANK": "1304"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "679",
+    "WORLD_RANK": "1305"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,24999999",
+    "RANK": "686",
+    "WORLD_RANK": "1312"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,24",
+    "RANK": "687",
+    "WORLD_RANK": "1317"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "707",
+    "WORLD_RANK": "1370"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "708",
+    "WORLD_RANK": "1371"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "709",
+    "WORLD_RANK": "1372"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "710",
+    "WORLD_RANK": "1373"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "712",
+    "WORLD_RANK": "1375"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "716",
+    "WORLD_RANK": "1379"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "719",
+    "WORLD_RANK": "1382"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "727",
+    "WORLD_RANK": "1390"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,17",
+    "RANK": "733",
+    "WORLD_RANK": "1414"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,15",
+    "RANK": "744",
+    "WORLD_RANK": "1434"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,14298",
+    "RANK": "747",
+    "WORLD_RANK": "1438"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,12",
+    "RANK": "749",
+    "WORLD_RANK": "1457"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,100000005",
+    "RANK": "761",
+    "WORLD_RANK": "1474"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "765",
+    "WORLD_RANK": "1499"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "770",
+    "WORLD_RANK": "1504"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "777",
+    "WORLD_RANK": "1511"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "780",
+    "WORLD_RANK": "1514"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "784",
+    "WORLD_RANK": "1518"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,088000003",
+    "RANK": "794",
+    "WORLD_RANK": "1535"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,060352423",
+    "RANK": "802",
+    "WORLD_RANK": "1556"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,06",
+    "RANK": "804",
+    "WORLD_RANK": "1558"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,05",
+    "RANK": "805",
+    "WORLD_RANK": "1565"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,05",
+    "RANK": "807",
+    "WORLD_RANK": "1567"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,05",
+    "RANK": "808",
+    "WORLD_RANK": "1568"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,020000042",
+    "RANK": "818",
+    "WORLD_RANK": "1590"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,02",
+    "RANK": "819",
+    "WORLD_RANK": "1592"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,02",
+    "RANK": "820",
+    "WORLD_RANK": "1593"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,019999962",
+    "RANK": "822",
+    "WORLD_RANK": "1595"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000028",
+    "RANK": "832",
+    "WORLD_RANK": "1619"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000007",
+    "RANK": "840",
+    "WORLD_RANK": "1627"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000004",
+    "RANK": "842",
+    "WORLD_RANK": "1629"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "850",
+    "WORLD_RANK": "1821"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "854",
+    "WORLD_RANK": "1825"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "897",
+    "WORLD_RANK": "1868"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "914",
+    "WORLD_RANK": "1885"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "920",
+    "WORLD_RANK": "1891"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "925",
+    "WORLD_RANK": "1896"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "927",
+    "WORLD_RANK": "1898"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "931",
+    "WORLD_RANK": "1902"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "932",
+    "WORLD_RANK": "1903"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "936",
+    "WORLD_RANK": "1907"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "941",
+    "WORLD_RANK": "1912"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "942",
+    "WORLD_RANK": "1913"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "945",
+    "WORLD_RANK": "1916"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "952",
+    "WORLD_RANK": "1923"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "953",
+    "WORLD_RANK": "1924"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "957",
+    "WORLD_RANK": "1928"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "962",
+    "WORLD_RANK": "1933"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "964",
+    "WORLD_RANK": "1935"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "967",
+    "WORLD_RANK": "1938"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "970",
+    "WORLD_RANK": "1941"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "975",
+    "WORLD_RANK": "1946"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "976",
+    "WORLD_RANK": "1947"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "981",
+    "WORLD_RANK": "1952"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "983",
+    "WORLD_RANK": "1954"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "984",
+    "WORLD_RANK": "1955"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "985",
+    "WORLD_RANK": "1956"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "986",
+    "WORLD_RANK": "1957"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1006",
+    "WORLD_RANK": "1977"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1009",
+    "WORLD_RANK": "1980"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1013",
+    "WORLD_RANK": "1984"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "0,999999997",
+    "RANK": "1018",
+    "WORLD_RANK": "1992"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6,8",
+    "RANK": "84",
+    "WORLD_RANK": "143"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5",
+    "RANK": "121",
+    "WORLD_RANK": "228"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,999999968",
+    "RANK": "184",
+    "WORLD_RANK": "325"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,7",
+    "RANK": "192",
+    "WORLD_RANK": "339"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,7",
+    "RANK": "480",
+    "WORLD_RANK": "890"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,639999983",
+    "RANK": "497",
+    "WORLD_RANK": "913"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,34",
+    "RANK": "624",
+    "WORLD_RANK": "1205"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,33",
+    "RANK": "626",
+    "WORLD_RANK": "1212"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,320000001",
+    "RANK": "629",
+    "WORLD_RANK": "1216"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "726",
+    "WORLD_RANK": "1389"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,15",
+    "RANK": "742",
+    "WORLD_RANK": "1432"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,12",
+    "RANK": "750",
+    "WORLD_RANK": "1458"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,029999998",
+    "RANK": "815",
+    "WORLD_RANK": "1586"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "867",
+    "WORLD_RANK": "1838"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "982",
+    "WORLD_RANK": "1953"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8,3",
+    "RANK": "64",
+    "WORLD_RANK": "105"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "8",
+    "RANK": "65",
+    "WORLD_RANK": "111"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,2",
+    "RANK": "241",
+    "WORLD_RANK": "412"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "315",
+    "WORLD_RANK": "576"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "401",
+    "WORLD_RANK": "751"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,150000004",
+    "RANK": "739",
+    "WORLD_RANK": "1427"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,05",
+    "RANK": "809",
+    "WORLD_RANK": "1569"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "896",
+    "WORLD_RANK": "1867"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "898",
+    "WORLD_RANK": "1869"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "902",
+    "WORLD_RANK": "1873"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "979",
+    "WORLD_RANK": "1950"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "179",
+    "WORLD_RANK": "320"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "570",
+    "WORLD_RANK": "1055"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "774",
+    "WORLD_RANK": "1508"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "7,5",
+    "RANK": "72",
+    "WORLD_RANK": "121"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,20000001",
+    "RANK": "151",
+    "WORLD_RANK": "277"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,5",
+    "RANK": "308",
+    "WORLD_RANK": "569"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,330000013",
+    "RANK": "332",
+    "WORLD_RANK": "605"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,1",
+    "RANK": "361",
+    "WORLD_RANK": "663"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "369",
+    "WORLD_RANK": "719"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "374",
+    "WORLD_RANK": "724"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "377",
+    "WORLD_RANK": "727"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,529",
+    "RANK": "525",
+    "WORLD_RANK": "973"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,250000004",
+    "RANK": "669",
+    "WORLD_RANK": "1292"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,066",
+    "RANK": "800",
+    "WORLD_RANK": "1553"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000004",
+    "RANK": "844",
+    "WORLD_RANK": "1631"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "554",
+    "WORLD_RANK": "1039"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,169998685",
+    "RANK": "242",
+    "WORLD_RANK": "414"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,10000001",
+    "RANK": "360",
+    "WORLD_RANK": "656"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "594",
+    "WORLD_RANK": "1154"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,099996344",
+    "RANK": "793",
+    "WORLD_RANK": "1527"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "873",
+    "WORLD_RANK": "1844"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,07",
+    "RANK": "798",
+    "WORLD_RANK": "1550"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "989",
+    "WORLD_RANK": "1960"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "955",
+    "WORLD_RANK": "1926"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,7",
+    "RANK": "293",
+    "WORLD_RANK": "531"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,16",
+    "RANK": "734",
+    "WORLD_RANK": "1419"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "923",
+    "WORLD_RANK": "1894"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,4",
+    "RANK": "147",
+    "WORLD_RANK": "269"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "213",
+    "WORLD_RANK": "365"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,5",
+    "RANK": "217",
+    "WORLD_RANK": "369"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,4",
+    "RANK": "599",
+    "WORLD_RANK": "1159"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "718",
+    "WORLD_RANK": "1381"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "722",
+    "WORLD_RANK": "1385"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,119500003",
+    "RANK": "751",
+    "WORLD_RANK": "1459"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,1",
+    "RANK": "776",
+    "WORLD_RANK": "1510"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000028",
+    "RANK": "833",
+    "WORLD_RANK": "1620"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "855",
+    "WORLD_RANK": "1826"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "903",
+    "WORLD_RANK": "1874"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "937",
+    "WORLD_RANK": "1908"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "GBR",
+    "VALUE": "1,45",
+    "RANK": "39",
+    "WORLD_RANK": "1092"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,370000008",
+    "RANK": "224",
+    "WORLD_RANK": "382"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "382",
+    "WORLD_RANK": "732"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,390000006",
+    "RANK": "610",
+    "WORLD_RANK": "1170"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,4",
+    "RANK": "324",
+    "WORLD_RANK": "593"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "264",
+    "WORLD_RANK": "473"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,2",
+    "RANK": "155",
+    "WORLD_RANK": "282"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,62",
+    "RANK": "295",
+    "WORLD_RANK": "537"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,44",
+    "RANK": "322",
+    "WORLD_RANK": "586"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,850000009",
+    "RANK": "436",
+    "WORLD_RANK": "805"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "512",
+    "WORLD_RANK": "941"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,559999822",
+    "RANK": "521",
+    "WORLD_RANK": "963"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1008",
+    "WORLD_RANK": "1979"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "39",
+    "RANK": "8",
+    "WORLD_RANK": "12"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "6",
+    "RANK": "94",
+    "WORLD_RANK": "163"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4,2",
+    "RANK": "154",
+    "WORLD_RANK": "281"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "4",
+    "RANK": "183",
+    "WORLD_RANK": "324"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "269",
+    "WORLD_RANK": "478"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,75",
+    "RANK": "289",
+    "WORLD_RANK": "522"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,6",
+    "RANK": "300",
+    "WORLD_RANK": "547"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "378",
+    "WORLD_RANK": "728"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,3",
+    "RANK": "656",
+    "WORLD_RANK": "1263"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,218",
+    "RANK": "699",
+    "WORLD_RANK": "1335"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "966",
+    "WORLD_RANK": "1937"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "997",
+    "WORLD_RANK": "1968"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "EST",
+    "VALUE": "8,4",
+    "RANK": "1",
+    "WORLD_RANK": "104"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "EST",
+    "VALUE": "1,5",
+    "RANK": "2",
+    "WORLD_RANK": "1000"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,4",
+    "RANK": "223",
+    "WORLD_RANK": "379"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "5",
+    "RANK": "2",
+    "WORLD_RANK": "224"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "3",
+    "RANK": "3",
+    "WORLD_RANK": "452"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "2,74",
+    "RANK": "4",
+    "WORLD_RANK": "524"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "2,45",
+    "RANK": "6",
+    "WORLD_RANK": "583"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "2,293313891",
+    "RANK": "7",
+    "WORLD_RANK": "613"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,5",
+    "RANK": "9",
+    "WORLD_RANK": "1009"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,4",
+    "RANK": "11",
+    "WORLD_RANK": "1140"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,4",
+    "RANK": "12",
+    "WORLD_RANK": "1141"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,4",
+    "RANK": "13",
+    "WORLD_RANK": "1142"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,3",
+    "RANK": "15",
+    "WORLD_RANK": "1242"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,2",
+    "RANK": "16",
+    "WORLD_RANK": "1361"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,1",
+    "RANK": "18",
+    "WORLD_RANK": "1495"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,092857681",
+    "RANK": "20",
+    "WORLD_RANK": "1532"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "24",
+    "WORLD_RANK": "1783"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "26",
+    "WORLD_RANK": "1785"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "27",
+    "WORLD_RANK": "1786"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,78",
+    "RANK": "26",
+    "WORLD_RANK": "513"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1,3",
+    "RANK": "14",
+    "WORLD_RANK": "1241"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "261",
+    "WORLD_RANK": "470"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2,3",
+    "RANK": "334",
+    "WORLD_RANK": "610"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,6",
+    "RANK": "507",
+    "WORLD_RANK": "936"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,152556446",
+    "RANK": "736",
+    "WORLD_RANK": "1421"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,170000002",
+    "RANK": "732",
+    "WORLD_RANK": "1411"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "IND",
+    "VALUE": "2,8",
+    "RANK": "25",
+    "WORLD_RANK": "510"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "906",
+    "WORLD_RANK": "1877"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "721",
+    "WORLD_RANK": "1384"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "12,9",
+    "RANK": "28",
+    "WORLD_RANK": "46"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "852",
+    "WORLD_RANK": "1823"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "871",
+    "WORLD_RANK": "1842"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,84",
+    "RANK": "186",
+    "WORLD_RANK": "329"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,780000005",
+    "RANK": "454",
+    "WORLD_RANK": "838"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "1007",
+    "WORLD_RANK": "1978"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,15",
+    "RANK": "745",
+    "WORLD_RANK": "1435"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "935",
+    "WORLD_RANK": "1906"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,261266527",
+    "RANK": "665",
+    "WORLD_RANK": "1283"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,000000007",
+    "RANK": "839",
+    "WORLD_RANK": "1626"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,67",
+    "RANK": "487",
+    "WORLD_RANK": "900"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3",
+    "RANK": "277",
+    "WORLD_RANK": "486"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "5,83600008",
+    "RANK": "101",
+    "WORLD_RANK": "172"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "2",
+    "RANK": "403",
+    "WORLD_RANK": "753"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,25",
+    "RANK": "683",
+    "WORLD_RANK": "1309"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "715",
+    "WORLD_RANK": "1378"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,020408163",
+    "RANK": "817",
+    "WORLD_RANK": "1589"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "924",
+    "WORLD_RANK": "1895"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "910",
+    "WORLD_RANK": "1881"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "3,331999995",
+    "RANK": "226",
+    "WORLD_RANK": "386"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ISR",
+    "VALUE": "1",
+    "RANK": "28",
+    "WORLD_RANK": "1787"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,5",
+    "RANK": "531",
+    "WORLD_RANK": "1016"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "VALUE": "1",
+    "RANK": "7",
+    "WORLD_RANK": "1638"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "VALUE": "1",
+    "RANK": "2",
+    "WORLD_RANK": "1809"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,8",
+    "RANK": "448",
+    "WORLD_RANK": "830"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1,2",
+    "RANK": "723",
+    "WORLD_RANK": "1386"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "USA",
+    "VALUE": "1",
+    "RANK": "893",
+    "WORLD_RANK": "1864"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "ISO3_code": "IND",
+    "Location": "India",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "1470295.711",
+    "TPopulation1July": "1476625.576"
+  },
+  {
+    "ISO3_code": "ISR",
+    "Location": "Israel",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "9582.136",
+    "TPopulation1July": "9647.689"
+  },
+  {
+    "ISO3_code": "SAU",
+    "Location": "Saudi Arabia",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "34868.384",
+    "TPopulation1July": "35165.787"
+  },
+  {
+    "ISO3_code": "ARE",
+    "Location": "United Arab Emirates",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "11476.873",
+    "TPopulation1July": "11574.682"
+  },
+  {
+    "ISO3_code": "EST",
+    "Location": "Estonia",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "1334.598",
+    "TPopulation1July": "1331.062"
+  },
+  {
+    "ISO3_code": "IRL",
+    "Location": "Ireland",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "5333.468",
+    "TPopulation1July": "5356.95"
+  },
+  {
+    "ISO3_code": "GBR",
+    "Location": "United Kingdom",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "69749.323",
+    "TPopulation1July": "69931.528"
+  },
+  {
+    "ISO3_code": "USA",
+    "Location": "United States of America",
+    "Time": "2026",
+    "Variant": "Medium",
+    "TPopulation1Jan": "348178.045",
+    "TPopulation1July": "349035.494"
+  }
+]

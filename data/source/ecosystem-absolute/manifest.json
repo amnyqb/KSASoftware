@@ -1,0 +1,87 @@
+{
+  "retrieved": "2026-12-14",
+  "files": [
+    {
+      "file": "wipo-unicorn-numeric-records.json",
+      "url": "https://www.wipo.int/gii-ranking/data/raw_UnicornVal_2026.csv",
+      "retrieved": "2026-12-14",
+      "sha256": "aea08ef6ba20362850ae6d273bec26f7018fe3d18cb671b2205e9de0e582007b",
+      "upstream_sha256": "c418143b59596f53c1779afe76a85452237afe9aceb5bb76d308a83e3dd31bef"
+    },
+    {
+      "file": "wipo-saudi-uae-attribution-audit.json",
+      "url": "https://www.wipo.int/gii-ranking/data/raw_UnicornVal_2026.csv",
+      "retrieved": "2026-12-14",
+      "sha256": "df4aa16cce753b2886024e58b53d3eb6fb61dded393511fd64ebb290ee50d0c9"
+    },
+    {
+      "file": "dealroom-funding-SAU-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=3293",
+      "retrieved": "2026-12-14",
+      "sha256": "b28505e3859c9764a3fa3eecb33f8fe40494ae22090276c09f2aaf3b2903679d",
+      "upstream_sha256": "0e2347e372e65c3e741ceff80a4a8bc1bc851a231553b652d996021d4a62e4d1"
+    },
+    {
+      "file": "dealroom-funding-USA-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=233",
+      "retrieved": "2026-12-14",
+      "sha256": "d09a58d4ca0263a049d5ea80cde0ec6898ef1e9d1208e5246d813ef3a9b34359",
+      "upstream_sha256": "9cffb650a4c1a2c9937f59adea7840c4ccfda044654076af800cdc42655dddb9"
+    },
+    {
+      "file": "dealroom-funding-GBR-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=93",
+      "retrieved": "2026-12-14",
+      "sha256": "020fb4a3b0fec1524c1d594dc83db7ebb9cb1f4fbc4e24ce7d5e6e079ac3fb7a",
+      "upstream_sha256": "4bb3ef99df1fb6ea5821898083918d1aaf96a8134518e66f76e5a059675e4f2d"
+    },
+    {
+      "file": "dealroom-funding-IND-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=973",
+      "retrieved": "2026-12-14",
+      "sha256": "862c40bbcb4cc9b0d19b0e97d33f17cac2c963fdfcc19dd03bc12a3044ae1db4",
+      "upstream_sha256": "05947b2ade51d5e2b99d3118972eb72e3e626a9e93aa1f84326b8311a03ab382"
+    },
+    {
+      "file": "dealroom-funding-IRL-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=703",
+      "retrieved": "2026-12-14",
+      "sha256": "79f58666bcb0c26bb9ad5bce71846ebade95d138827fbba3c94e3be4a757e3e9",
+      "upstream_sha256": "e9eeb6a8cc79999dab6b560b74d992319193e43397722001587e9bc3c48ee0ed"
+    },
+    {
+      "file": "dealroom-funding-EST-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=1003",
+      "retrieved": "2026-12-14",
+      "sha256": "8f8e9a8f32fea7ea22f256f7d833ebdf6b21b22b2c3950bae51d646b9417b30c",
+      "upstream_sha256": "fd3b1d58e36d4cf4f65426416efa13e579462b7b9456b956ec5b9377c75898cc"
+    },
+    {
+      "file": "dealroom-funding-ISR-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=423",
+      "retrieved": "2026-12-14",
+      "sha256": "7a46221d6b9bee0735390590861de4d88a7668f12da73588ddc33afab19b8a1c",
+      "upstream_sha256": "5e845f38f4f8a0978cf7a3f7e380579d9fe46ac5b74824c4ccb297fda5f94b29"
+    },
+    {
+      "file": "dealroom-funding-ARE-2025.json",
+      "url": "https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=2893",
+      "retrieved": "2026-12-14",
+      "sha256": "09c1c65c87e0e5af706bc4919e4a455b6d6a4e86293246a84c986db5a440c8d7",
+      "upstream_sha256": "c46bded58206f0910b3194cc7659d2078a0a7092e4af0b2282573d3dbfcc75b3"
+    },
+    {
+      "file": "dealroom-funded-company-bands.json",
+      "url": "https://dealroom.co/countries/",
+      "retrieved": "2026-12-14",
+      "sha256": "dba7e683dd4da3b09f9cc7e9676ed2190e3b027f74f04388b8b35936096e56d5"
+    },
+    {
+      "file": "un-population-2026-jan-july.json",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "retrieved": "2026-12-14",
+      "sha256": "17d29a0472515919569309de9a30e32dd782898a7a9db0964b15102214030f80"
+    }
+  ],
+  "un_population_upstream_sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc"
+}

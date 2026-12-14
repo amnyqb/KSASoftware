@@ -1,8 +1,8 @@
 # Startup and software-ecosystem benchmarks across eight countries
 
-**Evidence checked 13 December 2026.** Comparable data are available for Saudi Arabia, UAE, Estonia, Ireland, Israel, India, the UK and the US. This page adds **four measures from one edition of WIPO’s Global Innovation Index database**, using the published raw indicator values and their definitions. It complements the existing [computer-service exports and IT-related value-added comparison](software-international-benchmark.md).
+**Evidence checked 14 December 2026.** Comparable data are available for Saudi Arabia, UAE, Estonia, Ireland, Israel, India, the UK and the US. This page combines **absolute counts and funding with population-normalized figures**, alongside four raw indicators from WIPO’s Global Innovation Index database. Definitions and periods remain separate. It complements the existing [computer-service exports and IT-related value-added comparison](software-international-benchmark.md).
 
-The venture and unicorn measures cover **all sectors**, not software-only firms. Purchased software spending measures demand, not startup output or GDP contribution. These four series retain separate periods; no combined score or causal relationship is inferred.
+The WIPO venture and unicorn measures cover **all sectors**; Dealroom funding uses its **tech** definition. Neither is a software-only series. Purchased software spending measures demand, not startup output or GDP contribution. These four series retain separate periods; no combined score or causal relationship is inferred.
 
 ## Definitions, period and comparability
 
@@ -14,6 +14,49 @@ The venture and unicorn measures cover **all sectors**, not software-only firms.
 | GII 6.2.3: software spending / GDP (%) | 2025 for all eight economies | Estimated purchases/leases of packaged software, including systems, databases, tools, utilities and applications | Excludes internal software development; may include foreign suppliers; source uses sales and macro/trade estimates, not an audited domestic-output series |
 
 Source for all definitions and values: [WIPO GII 2026 database](https://www.wipo.int/edocs/pubdocs/en/wipo-pub-2000-2026-tech1.xlsx) and [official definitions, sections 4.2 and 6.2](https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html). Underlying providers are PitchBook/IMF for venture activity, CB Insights with complementary sources/IMF for unicorns, and S&P Global Market Intelligence for software demand. These are publication-level standardized indicators, not a new independently collected company census.
+
+## Absolute counts and funding alongside normalization
+
+The table below answers three different questions: how many private-unicorn entries WIPO lists in **January 2026**, how many funded companies Dealroom tracks in a **14 December 2026** profile snapshot, and how much verified tech venture investment Dealroom records during **calendar 2025**. These are broader ecosystem measures, not software-only counts. Every country uses the same source and definition within each column.
+
+| Economy | WIPO-listed private unicorns (Jan 2026) | Unicorns / million residents (Jan 2026) | Tracked funded companies (14 Dec 2026) | Funded companies / million residents (mid-2026) | VC funding (2025, US$bn) | VC funding / resident (2025, US$) |
+|---|---:|---:|---:|---:|---:|---:|
+| Saudi Arabia | 3 | 0.086 | 586 | 16.664 | 1.497 | 40.49 |
+| United States | 1,021 | 2.932 | 91,760 | 262.896 | 283.518 | 829.52 |
+| United Kingdom | 73 | 1.047 | 17,513 | 250.431 | 26.079 | 375.31 |
+| India | 86 | 0.058 | 8,772 | 5.941 | 13.222 | 9.03 |
+| Ireland | 10 | 1.875 | 1,523 | 284.304 | 1.027 | 187.26 |
+| Estonia | 2 | 1.499 | 649 | 487.581 | 0.222 | 162.46 |
+| Israel | 28 | 2.922 | 4,200 | 435.337 | 6.776 | 669.38 |
+| United Arab Emirates | 7 | 0.610 | 1,108 | 95.726 | 3.062 | 265.96 |
+
+Detailed lookup: [absolute and normalized CSV](../data/ecosystem-absolute-and-normalized.csv), including all three funded-company bands, total private-unicorn valuations, original WIPO valuation/GDP ratios, source round counts, population denominators and funding/GDP where same-year GDP is available. UAE's 2025 GDP is missing in the pinned WDI vintage, so its funding/GDP field remains blank.
+
+### Private-unicorn counts
+
+![Unicorn counts and counts per million residents](../images/ecosystem-unicorn-counts.svg)
+
+Counts are tallied directly from [WIPO's underlying January 2026 company roster](https://www.wipo.int/gii-ranking/data/raw_UnicornVal_2026.csv), not inferred from published valuation/GDP ratios. We retain all provider-listed private-unicorn entries at its billion-dollar threshold, including entries recorded at exactly US$1bn and four US entries infinitesimally below it in the numeric source (within US$18, treated as source precision). We count provider-listed records without imposing a new strict numeric threshold. These are dated provider classifications, not independently re-audited valuations or counts of every historical billion-dollar outcome. The numeric extract covers 1,230 entries across these eight countries. [Pinned numeric records](../data/source/ecosystem-absolute/wipo-unicorn-numeric-records.json), [WIPO definitions](https://www.wipo.int/web-publications/global-innovation-index-2026/en/appendix-iii-sources-and-definitions.html).
+
+**Saudi/UAE attribution matters:** WIPO's Saudi roster contains Ninja, Tamara and GI WaaS (3 entries); it assigns Tabby to UAE (7 entries). Tabby's [own announcement identifies Saudi headquarters](https://tabby.ai/en-AE/newsroom/series-f). We preserve WIPO's country baseline for comparability and flag that attribution may lag company announcements. Moving **only Tabby** would change Saudi Arabia from **3 to 4**, and UAE from **7 to 6**. That is a sensitivity check, not a complete updated census or an adjustment to WIPO's published valuation/GDP series. [Ten-entry attribution audit](../data/source/ecosystem-absolute/wipo-saudi-uae-attribution-audit.json).
+
+### Tracked funded-company counts
+
+![Funded company counts and counts per million residents](../images/ecosystem-startup-counts.svg)
+
+Here “startup count” means **Dealroom-tracked funded company stock**, including later-stage breakouts and scaleups. It sums the same three funding bands for each country: **US$100K–15M**, **US$15–100M**, and **US$100M+** raised. It is not a count of all startups, active-only companies or annual births; unfunded and sub-US$100K firms are outside these bands. The separate **“Unicorns and/or US$100M+ revenue”** bucket overlaps the funded population and is excluded from the sum and from the private-unicorn count above.
+
+Profiles count companies **founded OR headquartered** in a country. Cross-country attribution can overlap, so do not sum these columns into a world total or divide them into headquarters-only funding to infer a cohort conversion rate. Source links for every row: [Saudi Arabia](https://dealroom.co/countries/saudi-arabia/), [US](https://dealroom.co/countries/united-states/), [UK](https://dealroom.co/countries/united-kingdom/), [India](https://dealroom.co/countries/india/), [Ireland](https://dealroom.co/countries/ireland/), [Estonia](https://dealroom.co/countries/estonia/), [Israel](https://dealroom.co/countries/israel/), [UAE](https://dealroom.co/countries/uae/). [Pinned bands and geography](../data/source/ecosystem-absolute/dealroom-funded-company-bands.json).
+
+### Total venture funding
+
+![Total venture funding and funding per resident](../images/ecosystem-vc-funding-totals.svg)
+
+All eight totals use Dealroom's public funding-chart data with **2025 start/end year, headquarters geography, verified tech VC, all round types and a zero minimum amount**. The provider's tech definition excludes mature and outside-tech firms. These are the provider's covered investments into companies, not VC-fund manager fundraising, sales or GDP contribution. Source totals are rounded to US$ million. The returned rows aggregate funding-size buckets; their number is **not** the number of funding rounds. We retain the separately supplied round count for auditing. [Saudi source query](https://dealroom.co/api/dealroom-funding-summary?region=Global&start_year=2025&end_year=2025&min_amount=0&group_by=year&stack_by=roundSize&round_type=all&vc_definition=tech&location=3293), [all eight source queries, pinned payloads and hashes](../data/source/ecosystem-absolute/manifest.json).
+
+Saudi funding is **US$1.497bn**, or **US$40.49 per resident**, in this common-provider series. It differs from the existing SVC/MAGNiTT **US$1.720bn** Saudi figure because coverage and definitions differ; neither value is spliced into the other provider's deal count or growth series. Keep both series explicitly labeled.
+
+**Normalization:** unicorn counts use UN WPP2024 medium-projection population on **1 January 2026**; December funded-company stocks use the annual **1 July 2026** projection, not an exact December population estimate. Funding uses the pinned **2025 WDI population**; funding/GDP uses **2025 current-dollar GDP** where available. UN projections and WDI estimates are different vintages and can differ, particularly for Saudi Arabia; compare within each metric rather than interpreting cross-column denominators as population growth. [UN source/provenance](../data/source/un-population-provenance.json), [selected January/July observations](../data/source/ecosystem-absolute/un-population-2026-jan-july.json), [WDI population](https://data.worldbank.org/indicator/SP.POP.TOTL), [WDI GDP](https://data.worldbank.org/indicator/NY.GDP.MKTP.CD).
 
 ## Venture activity: scale versus intensity
 
@@ -64,11 +107,12 @@ For Saudi Arabia and UAE, the existing [2025 SVC/MAGNiTT comparison](software-st
 
 ## What remains unavailable on a harmonized basis here
 
-This release does not establish **software-only VC dollars, software startup births/survival, current active-private unicorn counts, software-specific exits or founder recycling** across all eight countries. Those fields remain unknown; broad indicators are not relabeled as software measures. The selected WIPO extract publishes normalized valuation, not the company-level counts and exact denominator needed to reconstruct absolute unicorn values. We do not reverse-engineer them from a different GDP vintage.
-
-We inspected Dealroom country profiles and its unicorn catalogue, but they include multiple cohorts: current/founded-country attribution, historical billion-dollar outcomes and a combined valuation-or-revenue threshold. They also differ across profile panels. These cannot be merged silently into WIPO’s private-company snapshot. The earlier Saudi watchlist likewise is a selected set of dated events, not a national count. A full absolute-count comparison needs one clearly defined, dated roster covering all eight and a separate software classification.
+This release does not establish **software-only VC dollars, a census of all startups, software startup births/survival, current December active-private unicorn counts, software-specific exits or founder recycling** across all eight countries. Those fields remain unknown. The new absolute counts use the separately available WIPO January roster and Dealroom funded-company bands; they do not reverse-engineer company counts from GDP ratios or treat historical unicorn/revenue categories as current private unicorns. The earlier Saudi watchlist remains a selected set of dated events.
 
 ## Sources and reproduction
+
+- [Absolute-data source extracts and definitions](../data/source/ecosystem-absolute/README.md), [manifest](../data/source/ecosystem-absolute/manifest.json) and [14 December update](updates/2026-12-14-absolute-ecosystem-benchmarks.md).
+- `python analysis/plot_ecosystem_absolute.py` rebuilds the absolute/normalized CSV and three paired charts; `python analysis/verify_ecosystem_absolute.py` checks counts, source filters, population joins, missingness, values and reproducibility.
 
 - [Pinned 32-cell extract](../data/source/ecosystem-benchmarks/wipo-gii-2026-selected.json), [download/extract hashes and selection](../data/source/ecosystem-benchmarks/manifest.json), [extraction instructions and method notes](../data/source/ecosystem-benchmarks/README.md).
 - `python analysis/plot_ecosystem_benchmarks.py` regenerates the eight-country CSV and three charts offline using Python 3 standard library.

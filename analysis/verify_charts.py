@@ -9,6 +9,7 @@ import xml.etree.ElementTree as ET
 
 root = Path(__file__).resolve().parents[1]
 generators = {
+    "plot_ecosystem_absolute.py": {"images/ecosystem-unicorn-counts.svg", "images/ecosystem-startup-counts.svg", "images/ecosystem-vc-funding-totals.svg"},
     "plot_ecosystem_benchmarks.py": {"images/ecosystem-vc-benchmarks.svg", "images/ecosystem-unicorn-benchmarks.svg", "images/ecosystem-software-demand.svg"},
     "plot_github_benchmark.py": {"charts/github-accounts.svg", "charts/github-density.svg"},
     "plot_talent.py": {"images/ai-related-graduates.svg", "images/gcc-ict-graduates.svg"},

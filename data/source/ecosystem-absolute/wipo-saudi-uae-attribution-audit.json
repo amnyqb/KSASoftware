@@ -1,0 +1,102 @@
+[
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Andalusia Labs",
+    "INDUSTRY": "Enterprise Tech",
+    "LOCATION": "Abu Dhabi",
+    "VALUE": "1",
+    "RANK": "5",
+    "WORLD_RANK": "1636"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Tabby",
+    "INDUSTRY": "Financial Services",
+    "LOCATION": "Dubai",
+    "VALUE": "3,3",
+    "RANK": "1",
+    "WORLD_RANK": "388"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Vista Global",
+    "INDUSTRY": "Industrials",
+    "LOCATION": "Dubai",
+    "VALUE": "2,5",
+    "RANK": "2",
+    "WORLD_RANK": "559"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Kitopi",
+    "INDUSTRY": "Consumer & Retail",
+    "LOCATION": "Dubai",
+    "VALUE": "1,55",
+    "RANK": "3",
+    "WORLD_RANK": "965"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Xpanceo",
+    "INDUSTRY": "Enterprise Tech",
+    "LOCATION": "Dubai",
+    "VALUE": "1,35",
+    "RANK": "4",
+    "WORLD_RANK": "1188"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "Dubizzle Group",
+    "INDUSTRY": "Consumer & Retail",
+    "LOCATION": "Dubai",
+    "VALUE": "1",
+    "RANK": "6",
+    "WORLD_RANK": "1637"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "FIRM": "Ninja",
+    "INDUSTRY": "Consumer Products and Services (B2C)",
+    "LOCATION": "Riyadh",
+    "VALUE": "1,5",
+    "RANK": "1",
+    "WORLD_RANK": "1014"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "FIRM": "Tamara",
+    "INDUSTRY": "Financial Services",
+    "LOCATION": "Riyadh",
+    "VALUE": "1",
+    "RANK": "3",
+    "WORLD_RANK": "1810"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "ARE",
+    "FIRM": "The Open Platform",
+    "INDUSTRY": "Enterprise Tech",
+    "LOCATION": "",
+    "VALUE": "1",
+    "RANK": "7",
+    "WORLD_RANK": "1638"
+  },
+  {
+    "GIIYR": "2026",
+    "ISO3": "SAU",
+    "FIRM": "GI WaaS",
+    "INDUSTRY": "Information Technology",
+    "LOCATION": "",
+    "VALUE": "1",
+    "RANK": "2",
+    "WORLD_RANK": "1809"
+  }
+]
